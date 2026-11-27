@@ -2,6 +2,8 @@
 
 Install any of these 100 workflow frameworks or 100 libraries individually. Each package contains its own Blyx implementation, API guide, license and example. The framework packages run domain-specific event protocols. The library packages provide reusable calculation and validation functions. [Browse frameworks](https://www.blyx-lang.space/frameworks) · [Browse libraries](https://www.blyx-lang.space/libraries) · [Blyx Nest](https://nest.blyx-lang.space)
 
+Each of the 200 packages now has its own public GitHub repository and release. [Open the directory of individual projects](CATALOG.md).
+
 ## Reject an out-of-date approval
 
 An editor approves revision 3 after the author has submitted revision 4. The review framework keeps the newer draft in review. Try the built-in trace, then supply events of your own. Install the Nest client and Blyx CLI with their native-build prerequisites first. [Nest installation](https://nest.blyx-lang.space/install.html) · [Blyx compiler](https://www.blyx-lang.space/download)

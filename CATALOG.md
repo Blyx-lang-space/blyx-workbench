@@ -1,301 +1,305 @@
-# Package guide
+# Blyx package repositories
+
+Choose a framework to drive a workflow or a library to calculate a result. Each project has its own repository, tagged source, runnable example, tests and editor snippets.
+
+[Frameworks](https://www.blyx-lang.space/frameworks) · [Libraries](https://www.blyx-lang.space/libraries) · [Registry](https://nest.blyx-lang.space/)
 
 ## Publishing and collaboration
 
-| Package | Purpose |
-|---|---|
-| [Edition Review](packages/edition_review/README.md) | Keep editorial approval tied to the submitted revision even when an author edits during review. |
-| [Embargo Clock](packages/embargo_clock/README.md) | Release an embargoed story only after its scheduled timestamp and support postponement. |
-| [Locale Bundle](packages/locale_bundle/README.md) | Collect a declared number of translated segments and hold publication while segments remain. |
-| [Alias Cutover](packages/alias_cutover/README.md) | Keep a canonical URL active until the replacement target passes a probe for the same revision. |
-| [Comment Appeals](packages/comment_appeals/README.md) | Preserve a moderation case ID across hiding, appeal, review and restoration. |
-| [Edit Lease](packages/edit_lease/README.md) | Control an exclusive editing window with renewal, expiry and explicit release using logical timestamps. |
-| [Newsletter Proof](packages/newsletter_proof/README.md) | Invalidate a newsletter proof after a revision and bind the send request to the approved proof. |
-| [Media Rights](packages/media_rights/README.md) | Track the expiry of a licensed asset and direct the host to withdraw an expired public copy. |
-| [Chapter Lock](packages/chapter_lock/README.md) | Prevent a book export from racing a new chapter edit by sealing a numbered manuscript snapshot. |
-| [Caption Review](packages/caption_review/README.md) | Track outstanding subtitle corrections and return a corrected track for listening approval. |
+| Framework repository | Purpose | Install and download |
+|---|---|---|
+| [Edition Review](https://github.com/Rahulchaube1/blyx-edition-review) | Keep editorial approval tied to the submitted revision even when an author edits during review. | [Nest](https://nest.blyx-lang.space/packages/edition_review.html) · [Release](https://github.com/Rahulchaube1/blyx-edition-review/releases/tag/v0.1.1) |
+| [Embargo Clock](https://github.com/Rahulchaube1/blyx-embargo-clock) | Release an embargoed story only after its scheduled timestamp and support postponement. | [Nest](https://nest.blyx-lang.space/packages/embargo_clock.html) · [Release](https://github.com/Rahulchaube1/blyx-embargo-clock/releases/tag/v0.1.1) |
+| [Locale Bundle](https://github.com/Rahulchaube1/blyx-locale-bundle) | Collect a declared number of translated segments and hold publication while segments remain. | [Nest](https://nest.blyx-lang.space/packages/locale_bundle.html) · [Release](https://github.com/Rahulchaube1/blyx-locale-bundle/releases/tag/v0.1.1) |
+| [Alias Cutover](https://github.com/Rahulchaube1/blyx-alias-cutover) | Keep a canonical URL active until the replacement target passes a probe for the same revision. | [Nest](https://nest.blyx-lang.space/packages/alias_cutover.html) · [Release](https://github.com/Rahulchaube1/blyx-alias-cutover/releases/tag/v0.1.1) |
+| [Comment Appeals](https://github.com/Rahulchaube1/blyx-comment-appeals) | Preserve a moderation case ID across hiding, appeal, review and restoration. | [Nest](https://nest.blyx-lang.space/packages/comment_appeals.html) · [Release](https://github.com/Rahulchaube1/blyx-comment-appeals/releases/tag/v0.1.1) |
+| [Edit Lease](https://github.com/Rahulchaube1/blyx-edit-lease) | Control an exclusive editing window with renewal, expiry and explicit release using logical timestamps. | [Nest](https://nest.blyx-lang.space/packages/edit_lease.html) · [Release](https://github.com/Rahulchaube1/blyx-edit-lease/releases/tag/v0.1.1) |
+| [Newsletter Proof](https://github.com/Rahulchaube1/blyx-newsletter-proof) | Invalidate a newsletter proof after a revision and bind the send request to the approved proof. | [Nest](https://nest.blyx-lang.space/packages/newsletter_proof.html) · [Release](https://github.com/Rahulchaube1/blyx-newsletter-proof/releases/tag/v0.1.1) |
+| [Media Rights](https://github.com/Rahulchaube1/blyx-media-rights) | Track the expiry of a licensed asset and direct the host to withdraw an expired public copy. | [Nest](https://nest.blyx-lang.space/packages/media_rights.html) · [Release](https://github.com/Rahulchaube1/blyx-media-rights/releases/tag/v0.1.1) |
+| [Chapter Lock](https://github.com/Rahulchaube1/blyx-chapter-lock) | Prevent a book export from racing a new chapter edit by sealing a numbered manuscript snapshot. | [Nest](https://nest.blyx-lang.space/packages/chapter_lock.html) · [Release](https://github.com/Rahulchaube1/blyx-chapter-lock/releases/tag/v0.1.1) |
+| [Caption Review](https://github.com/Rahulchaube1/blyx-caption-review) | Track outstanding subtitle corrections and return a corrected track for listening approval. | [Nest](https://nest.blyx-lang.space/packages/caption_review.html) · [Release](https://github.com/Rahulchaube1/blyx-caption-review/releases/tag/v0.1.1) |
 
 ## Commerce and fulfillment
 
-| Package | Purpose |
-|---|---|
-| [Cart Reserve](packages/cart_reserve/README.md) | Reserve a fixed cart quantity, release unneeded units and commit the exact remainder. |
-| [Split Tender](packages/split_tender/README.md) | Collect installments in minor units and prevent capture above the outstanding order balance. |
-| [Return Triage](packages/return_triage/README.md) | Route inspected returns to stock, repair, or disposal while preserving the return authorization ID. |
-| [Parcel Claim](packages/parcel_claim/README.md) | Hold a lost-parcel claim during carrier investigation and cancel compensation when delivery wins the race. |
-| [Auction Close](packages/auction_close/README.md) | Drive a single-item ascending auction with a reserve, strictly increasing bids and a settlement handoff. |
-| [Gift Balance](packages/gift_balance/README.md) | Redeem a prepaid balance multiple times, decline overdrafts, and close an exhausted card. |
-| [Backorder Fill](packages/backorder_fill/README.md) | Release a backordered line only after cumulative inbound receipts satisfy its shortage. |
-| [Coupon Pool](packages/coupon_pool/README.md) | Manage a finite campaign redemption pool with replenishment and explicit suspension. |
-| [Subscription Grace](packages/subscription_grace/README.md) | Control renewal, grace-period expiration and reactivation by comparing absolute billing deadlines. |
-| [Exchange Stock](packages/exchange_stock/README.md) | Keep a replacement item reserved until receipt of the matching returned item. |
+| Framework repository | Purpose | Install and download |
+|---|---|---|
+| [Cart Reserve](https://github.com/Rahulchaube1/blyx-cart-reserve) | Reserve a fixed cart quantity, release unneeded units and commit the exact remainder. | [Nest](https://nest.blyx-lang.space/packages/cart_reserve.html) · [Release](https://github.com/Rahulchaube1/blyx-cart-reserve/releases/tag/v0.1.1) |
+| [Split Tender](https://github.com/Rahulchaube1/blyx-split-tender) | Collect installments in minor units and prevent capture above the outstanding order balance. | [Nest](https://nest.blyx-lang.space/packages/split_tender.html) · [Release](https://github.com/Rahulchaube1/blyx-split-tender/releases/tag/v0.1.1) |
+| [Return Triage](https://github.com/Rahulchaube1/blyx-return-triage) | Route inspected returns to stock, repair, or disposal while preserving the return authorization ID. | [Nest](https://nest.blyx-lang.space/packages/return_triage.html) · [Release](https://github.com/Rahulchaube1/blyx-return-triage/releases/tag/v0.1.1) |
+| [Parcel Claim](https://github.com/Rahulchaube1/blyx-parcel-claim) | Hold a lost-parcel claim during carrier investigation and cancel compensation when delivery wins the race. | [Nest](https://nest.blyx-lang.space/packages/parcel_claim.html) · [Release](https://github.com/Rahulchaube1/blyx-parcel-claim/releases/tag/v0.1.1) |
+| [Auction Close](https://github.com/Rahulchaube1/blyx-auction-close) | Drive a single-item ascending auction with a reserve, strictly increasing bids and a settlement handoff. | [Nest](https://nest.blyx-lang.space/packages/auction_close.html) · [Release](https://github.com/Rahulchaube1/blyx-auction-close/releases/tag/v0.1.1) |
+| [Gift Balance](https://github.com/Rahulchaube1/blyx-gift-balance) | Redeem a prepaid balance multiple times, decline overdrafts, and close an exhausted card. | [Nest](https://nest.blyx-lang.space/packages/gift_balance.html) · [Release](https://github.com/Rahulchaube1/blyx-gift-balance/releases/tag/v0.1.1) |
+| [Backorder Fill](https://github.com/Rahulchaube1/blyx-backorder-fill) | Release a backordered line only after cumulative inbound receipts satisfy its shortage. | [Nest](https://nest.blyx-lang.space/packages/backorder_fill.html) · [Release](https://github.com/Rahulchaube1/blyx-backorder-fill/releases/tag/v0.1.1) |
+| [Coupon Pool](https://github.com/Rahulchaube1/blyx-coupon-pool) | Manage a finite campaign redemption pool with replenishment and explicit suspension. | [Nest](https://nest.blyx-lang.space/packages/coupon_pool.html) · [Release](https://github.com/Rahulchaube1/blyx-coupon-pool/releases/tag/v0.1.1) |
+| [Subscription Grace](https://github.com/Rahulchaube1/blyx-subscription-grace) | Control renewal, grace-period expiration and reactivation by comparing absolute billing deadlines. | [Nest](https://nest.blyx-lang.space/packages/subscription_grace.html) · [Release](https://github.com/Rahulchaube1/blyx-subscription-grace/releases/tag/v0.1.1) |
+| [Exchange Stock](https://github.com/Rahulchaube1/blyx-exchange-stock) | Keep a replacement item reserved until receipt of the matching returned item. | [Nest](https://nest.blyx-lang.space/packages/exchange_stock.html) · [Release](https://github.com/Rahulchaube1/blyx-exchange-stock/releases/tag/v0.1.1) |
 
 ## Data systems and queues
 
-| Package | Purpose |
-|---|---|
-| [Outbox Delivery](packages/outbox_delivery/README.md) | Coordinate durable outbox insertion, delivery and acknowledgement with a stable message ID. |
-| [Savepoint Batch](packages/savepoint_batch/README.md) | Control a nested transaction using a savepoint depth and reject outer commit before nested scopes close. |
-| [Schema Shadow](packages/schema_shadow/README.md) | Protect a shadow-table cutover until the declared row backfill and an explicit consistency check finish. |
-| [Stream Watermark](packages/stream_watermark/README.md) | Advance an event-time watermark monotonically and route late arrivals for correction. |
-| [Deadletter Replay](packages/deadletter_replay/README.md) | Replay a dead-letter batch with an explicit per-message attempt budget and manual escalation. |
-| [Snapshot Fence](packages/snapshot_fence/README.md) | Buffer changes during snapshot export and release the change feed only at a matching snapshot fence. |
-| [Replica Promote](packages/replica_promote/README.md) | Fence a replica promotion against its required log offset before announcing a new primary. |
-| [Compaction Swap](packages/compaction_swap/README.md) | Retain old table segments until the replacement file has the expected record count and readers drain. |
-| [Microbatch Seal](packages/microbatch_seal/README.md) | Close a microbatch on its target row count or an early flush and release only after sink confirmation. |
-| [Segment Roll](packages/segment_roll/README.md) | Roll bounded log segments without losing the append that triggered rotation. |
+| Framework repository | Purpose | Install and download |
+|---|---|---|
+| [Outbox Delivery](https://github.com/Rahulchaube1/blyx-outbox-delivery) | Coordinate durable outbox insertion, delivery and acknowledgement with a stable message ID. | [Nest](https://nest.blyx-lang.space/packages/outbox_delivery.html) · [Release](https://github.com/Rahulchaube1/blyx-outbox-delivery/releases/tag/v0.1.1) |
+| [Savepoint Batch](https://github.com/Rahulchaube1/blyx-savepoint-batch) | Control a nested transaction using a savepoint depth and reject outer commit before nested scopes close. | [Nest](https://nest.blyx-lang.space/packages/savepoint_batch.html) · [Release](https://github.com/Rahulchaube1/blyx-savepoint-batch/releases/tag/v0.1.1) |
+| [Schema Shadow](https://github.com/Rahulchaube1/blyx-schema-shadow) | Protect a shadow-table cutover until the declared row backfill and an explicit consistency check finish. | [Nest](https://nest.blyx-lang.space/packages/schema_shadow.html) · [Release](https://github.com/Rahulchaube1/blyx-schema-shadow/releases/tag/v0.1.1) |
+| [Stream Watermark](https://github.com/Rahulchaube1/blyx-stream-watermark) | Advance an event-time watermark monotonically and route late arrivals for correction. | [Nest](https://nest.blyx-lang.space/packages/stream_watermark.html) · [Release](https://github.com/Rahulchaube1/blyx-stream-watermark/releases/tag/v0.1.1) |
+| [Deadletter Replay](https://github.com/Rahulchaube1/blyx-deadletter-replay) | Replay a dead-letter batch with an explicit per-message attempt budget and manual escalation. | [Nest](https://nest.blyx-lang.space/packages/deadletter_replay.html) · [Release](https://github.com/Rahulchaube1/blyx-deadletter-replay/releases/tag/v0.1.1) |
+| [Snapshot Fence](https://github.com/Rahulchaube1/blyx-snapshot-fence) | Buffer changes during snapshot export and release the change feed only at a matching snapshot fence. | [Nest](https://nest.blyx-lang.space/packages/snapshot_fence.html) · [Release](https://github.com/Rahulchaube1/blyx-snapshot-fence/releases/tag/v0.1.1) |
+| [Replica Promote](https://github.com/Rahulchaube1/blyx-replica-promote) | Fence a replica promotion against its required log offset before announcing a new primary. | [Nest](https://nest.blyx-lang.space/packages/replica_promote.html) · [Release](https://github.com/Rahulchaube1/blyx-replica-promote/releases/tag/v0.1.1) |
+| [Compaction Swap](https://github.com/Rahulchaube1/blyx-compaction-swap) | Retain old table segments until the replacement file has the expected record count and readers drain. | [Nest](https://nest.blyx-lang.space/packages/compaction_swap.html) · [Release](https://github.com/Rahulchaube1/blyx-compaction-swap/releases/tag/v0.1.1) |
+| [Microbatch Seal](https://github.com/Rahulchaube1/blyx-microbatch-seal) | Close a microbatch on its target row count or an early flush and release only after sink confirmation. | [Nest](https://nest.blyx-lang.space/packages/microbatch_seal.html) · [Release](https://github.com/Rahulchaube1/blyx-microbatch-seal/releases/tag/v0.1.1) |
+| [Segment Roll](https://github.com/Rahulchaube1/blyx-segment-roll) | Roll bounded log segments without losing the append that triggered rotation. | [Nest](https://nest.blyx-lang.space/packages/segment_roll.html) · [Release](https://github.com/Rahulchaube1/blyx-segment-roll/releases/tag/v0.1.1) |
 
 ## Reliability and delivery
 
-| Package | Purpose |
-|---|---|
-| [Canary Traffic](packages/canary_traffic/README.md) | Gate ordered traffic increases on the health of the current rollout percentage. |
-| [Breaker Probe](packages/breaker_probe/README.md) | Open a circuit after a configured number of consecutive failures and admit a single recovery probe. |
-| [Drain Workers](packages/drain_workers/README.md) | Stop new admissions before draining the known count of active workers and terminating a deployment. |
-| [Backup Chain](packages/backup_chain/README.md) | Require a base snapshot and contiguous increments before sealing a restorable backup chain. |
-| [Maintenance Slot](packages/maintenance_slot/README.md) | Track the maintenance window deadline, prevent late starts and flag overrun on completion. |
-| [Incident Silence](packages/incident_silence/README.md) | Suppress repeated notifications until a quiet period expires while allowing severity escalation. |
-| [Artifact Promote](packages/artifact_promote/README.md) | Promote exactly the artifact digest token that passed staging and block substituted build IDs. |
-| [Mirror Repair](packages/mirror_repair/README.md) | Schedule missing mirror blocks and disclose availability only after a consistency probe. |
-| [Reboot Ring](packages/reboot_ring/README.md) | Admit nodes to a rolling reboot one at a time and wait for each health check before the next node. |
-| [Restore Drill](packages/restore_drill/README.md) | Verify restored row counts and run a read probe before declaring a recovery drill successful. |
+| Framework repository | Purpose | Install and download |
+|---|---|---|
+| [Canary Traffic](https://github.com/Rahulchaube1/blyx-canary-traffic) | Gate ordered traffic increases on the health of the current rollout percentage. | [Nest](https://nest.blyx-lang.space/packages/canary_traffic.html) · [Release](https://github.com/Rahulchaube1/blyx-canary-traffic/releases/tag/v0.1.1) |
+| [Breaker Probe](https://github.com/Rahulchaube1/blyx-breaker-probe) | Open a circuit after a configured number of consecutive failures and admit a single recovery probe. | [Nest](https://nest.blyx-lang.space/packages/breaker_probe.html) · [Release](https://github.com/Rahulchaube1/blyx-breaker-probe/releases/tag/v0.1.1) |
+| [Drain Workers](https://github.com/Rahulchaube1/blyx-drain-workers) | Stop new admissions before draining the known count of active workers and terminating a deployment. | [Nest](https://nest.blyx-lang.space/packages/drain_workers.html) · [Release](https://github.com/Rahulchaube1/blyx-drain-workers/releases/tag/v0.1.1) |
+| [Backup Chain](https://github.com/Rahulchaube1/blyx-backup-chain) | Require a base snapshot and contiguous increments before sealing a restorable backup chain. | [Nest](https://nest.blyx-lang.space/packages/backup_chain.html) · [Release](https://github.com/Rahulchaube1/blyx-backup-chain/releases/tag/v0.1.1) |
+| [Maintenance Slot](https://github.com/Rahulchaube1/blyx-maintenance-slot) | Track the maintenance window deadline, prevent late starts and flag overrun on completion. | [Nest](https://nest.blyx-lang.space/packages/maintenance_slot.html) · [Release](https://github.com/Rahulchaube1/blyx-maintenance-slot/releases/tag/v0.1.1) |
+| [Incident Silence](https://github.com/Rahulchaube1/blyx-incident-silence) | Suppress repeated notifications until a quiet period expires while allowing severity escalation. | [Nest](https://nest.blyx-lang.space/packages/incident_silence.html) · [Release](https://github.com/Rahulchaube1/blyx-incident-silence/releases/tag/v0.1.1) |
+| [Artifact Promote](https://github.com/Rahulchaube1/blyx-artifact-promote) | Promote exactly the artifact digest token that passed staging and block substituted build IDs. | [Nest](https://nest.blyx-lang.space/packages/artifact_promote.html) · [Release](https://github.com/Rahulchaube1/blyx-artifact-promote/releases/tag/v0.1.1) |
+| [Mirror Repair](https://github.com/Rahulchaube1/blyx-mirror-repair) | Schedule missing mirror blocks and disclose availability only after a consistency probe. | [Nest](https://nest.blyx-lang.space/packages/mirror_repair.html) · [Release](https://github.com/Rahulchaube1/blyx-mirror-repair/releases/tag/v0.1.1) |
+| [Reboot Ring](https://github.com/Rahulchaube1/blyx-reboot-ring) | Admit nodes to a rolling reboot one at a time and wait for each health check before the next node. | [Nest](https://nest.blyx-lang.space/packages/reboot_ring.html) · [Release](https://github.com/Rahulchaube1/blyx-reboot-ring/releases/tag/v0.1.1) |
+| [Restore Drill](https://github.com/Rahulchaube1/blyx-restore-drill) | Verify restored row counts and run a read probe before declaring a recovery drill successful. | [Nest](https://nest.blyx-lang.space/packages/restore_drill.html) · [Release](https://github.com/Rahulchaube1/blyx-restore-drill/releases/tag/v0.1.1) |
 
 ## Audio, images and video
 
-| Package | Purpose |
-|---|---|
-| [Take Punch](packages/take_punch/README.md) | Punch a recording in and out on a monotonic sample clock and retain the captured duration. |
-| [Silence Gate](packages/silence_gate/README.md) | Use separate open and close amplitude thresholds to prevent chatter in an audio gate. |
-| [Video Keycut](packages/video_keycut/README.md) | Snap a requested cut forward to the next eligible keyframe and preserve the resulting sample boundary. |
-| [Proxy Encode](packages/proxy_encode/README.md) | Bind a low-resolution editing proxy to an original asset ID and support regeneration after rejection. |
-| [Sprite Sheet](packages/sprite_sheet/README.md) | Assign frames into a fixed-capacity sprite atlas and reject an incomplete finalization. |
-| [Subtitle Clock](packages/subtitle_clock/README.md) | Accept nonoverlapping cues in timestamp order and mark the last closed cue for export. |
-| [Loudness Pass](packages/loudness_pass/README.md) | Require a measured peak from a first pass before applying a bounded mastering target. |
-| [Frame Reorder](packages/frame_reorder/README.md) | Deliver frames on the expected sequence number and signal missing ranges to the decoder. |
-| [Panorama Stitch](packages/panorama_stitch/README.md) | Track overlapping frame pairs and require a solved alignment before blending. |
-| [Audio Preroll](packages/audio_preroll/README.md) | Prime a playback buffer and recover from underrun without emitting premature play commands. |
+| Framework repository | Purpose | Install and download |
+|---|---|---|
+| [Take Punch](https://github.com/Rahulchaube1/blyx-take-punch) | Punch a recording in and out on a monotonic sample clock and retain the captured duration. | [Nest](https://nest.blyx-lang.space/packages/take_punch.html) · [Release](https://github.com/Rahulchaube1/blyx-take-punch/releases/tag/v0.1.1) |
+| [Silence Gate](https://github.com/Rahulchaube1/blyx-silence-gate) | Use separate open and close amplitude thresholds to prevent chatter in an audio gate. | [Nest](https://nest.blyx-lang.space/packages/silence_gate.html) · [Release](https://github.com/Rahulchaube1/blyx-silence-gate/releases/tag/v0.1.1) |
+| [Video Keycut](https://github.com/Rahulchaube1/blyx-video-keycut) | Snap a requested cut forward to the next eligible keyframe and preserve the resulting sample boundary. | [Nest](https://nest.blyx-lang.space/packages/video_keycut.html) · [Release](https://github.com/Rahulchaube1/blyx-video-keycut/releases/tag/v0.1.1) |
+| [Proxy Encode](https://github.com/Rahulchaube1/blyx-proxy-encode) | Bind a low-resolution editing proxy to an original asset ID and support regeneration after rejection. | [Nest](https://nest.blyx-lang.space/packages/proxy_encode.html) · [Release](https://github.com/Rahulchaube1/blyx-proxy-encode/releases/tag/v0.1.1) |
+| [Sprite Sheet](https://github.com/Rahulchaube1/blyx-sprite-sheet) | Assign frames into a fixed-capacity sprite atlas and reject an incomplete finalization. | [Nest](https://nest.blyx-lang.space/packages/sprite_sheet.html) · [Release](https://github.com/Rahulchaube1/blyx-sprite-sheet/releases/tag/v0.1.1) |
+| [Subtitle Clock](https://github.com/Rahulchaube1/blyx-subtitle-clock) | Accept nonoverlapping cues in timestamp order and mark the last closed cue for export. | [Nest](https://nest.blyx-lang.space/packages/subtitle_clock.html) · [Release](https://github.com/Rahulchaube1/blyx-subtitle-clock/releases/tag/v0.1.1) |
+| [Loudness Pass](https://github.com/Rahulchaube1/blyx-loudness-pass) | Require a measured peak from a first pass before applying a bounded mastering target. | [Nest](https://nest.blyx-lang.space/packages/loudness_pass.html) · [Release](https://github.com/Rahulchaube1/blyx-loudness-pass/releases/tag/v0.1.1) |
+| [Frame Reorder](https://github.com/Rahulchaube1/blyx-frame-reorder) | Deliver frames on the expected sequence number and signal missing ranges to the decoder. | [Nest](https://nest.blyx-lang.space/packages/frame_reorder.html) · [Release](https://github.com/Rahulchaube1/blyx-frame-reorder/releases/tag/v0.1.1) |
+| [Panorama Stitch](https://github.com/Rahulchaube1/blyx-panorama-stitch) | Track overlapping frame pairs and require a solved alignment before blending. | [Nest](https://nest.blyx-lang.space/packages/panorama_stitch.html) · [Release](https://github.com/Rahulchaube1/blyx-panorama-stitch/releases/tag/v0.1.1) |
+| [Audio Preroll](https://github.com/Rahulchaube1/blyx-audio-preroll) | Prime a playback buffer and recover from underrun without emitting premature play commands. | [Nest](https://nest.blyx-lang.space/packages/audio_preroll.html) · [Release](https://github.com/Rahulchaube1/blyx-audio-preroll/releases/tag/v0.1.1) |
 
 ## Maps, environment and scientific acquisition
 
-| Package | Purpose |
-|---|---|
-| [Crs Handoff](packages/crs_handoff/README.md) | Require the expected coordinate-system identifier before allowing a vector-layer merge. |
-| [Tile Pyramid](packages/tile_pyramid/README.md) | Publish pyramid levels in descending zoom order and close only after zoom zero is complete. |
-| [Sensor Warmup](packages/sensor_warmup/README.md) | Hold measurements during a sensor warm-up countdown and restart calibration after a reset. |
-| [Survey Transect](packages/survey_transect/README.md) | Visit field waypoints in order and distinguish revisits from the next required station. |
-| [Gauge Hysteresis](packages/gauge_hysteresis/README.md) | Raise and clear a flood-gauge advisory with a lower reset band using integer level units. |
-| [Survey Closure](packages/survey_closure/README.md) | Hold a survey traverse for remeasurement if its reported closure error exceeds the selected tolerance. |
-| [Dark Frame Stack](packages/dark_frame_stack/README.md) | Acquire a required stack of dark frames and repeat the acquisition when a light leak is detected. |
-| [Sample Custody](packages/sample_custody/README.md) | Track custody of a field sample across dispatch and receipt with a matching seal number. |
-| [Instrument Zero](packages/instrument_zero/README.md) | Apply a zero-offset correction only after repeated reference measurements agree within one count. |
-| [Grid Resample](packages/grid_resample/README.md) | Track remaining destination rows during raster reprojection and require an explicit nodata audit before release. |
+| Framework repository | Purpose | Install and download |
+|---|---|---|
+| [Crs Handoff](https://github.com/Rahulchaube1/blyx-crs-handoff) | Require the expected coordinate-system identifier before allowing a vector-layer merge. | [Nest](https://nest.blyx-lang.space/packages/crs_handoff.html) · [Release](https://github.com/Rahulchaube1/blyx-crs-handoff/releases/tag/v0.1.1) |
+| [Tile Pyramid](https://github.com/Rahulchaube1/blyx-tile-pyramid) | Publish pyramid levels in descending zoom order and close only after zoom zero is complete. | [Nest](https://nest.blyx-lang.space/packages/tile_pyramid.html) · [Release](https://github.com/Rahulchaube1/blyx-tile-pyramid/releases/tag/v0.1.1) |
+| [Sensor Warmup](https://github.com/Rahulchaube1/blyx-sensor-warmup) | Hold measurements during a sensor warm-up countdown and restart calibration after a reset. | [Nest](https://nest.blyx-lang.space/packages/sensor_warmup.html) · [Release](https://github.com/Rahulchaube1/blyx-sensor-warmup/releases/tag/v0.1.1) |
+| [Survey Transect](https://github.com/Rahulchaube1/blyx-survey-transect) | Visit field waypoints in order and distinguish revisits from the next required station. | [Nest](https://nest.blyx-lang.space/packages/survey_transect.html) · [Release](https://github.com/Rahulchaube1/blyx-survey-transect/releases/tag/v0.1.1) |
+| [Gauge Hysteresis](https://github.com/Rahulchaube1/blyx-gauge-hysteresis) | Raise and clear a flood-gauge advisory with a lower reset band using integer level units. | [Nest](https://nest.blyx-lang.space/packages/gauge_hysteresis.html) · [Release](https://github.com/Rahulchaube1/blyx-gauge-hysteresis/releases/tag/v0.1.1) |
+| [Survey Closure](https://github.com/Rahulchaube1/blyx-survey-closure) | Hold a survey traverse for remeasurement if its reported closure error exceeds the selected tolerance. | [Nest](https://nest.blyx-lang.space/packages/survey_closure.html) · [Release](https://github.com/Rahulchaube1/blyx-survey-closure/releases/tag/v0.1.1) |
+| [Dark Frame Stack](https://github.com/Rahulchaube1/blyx-dark-frame-stack) | Acquire a required stack of dark frames and repeat the acquisition when a light leak is detected. | [Nest](https://nest.blyx-lang.space/packages/dark_frame_stack.html) · [Release](https://github.com/Rahulchaube1/blyx-dark-frame-stack/releases/tag/v0.1.1) |
+| [Sample Custody](https://github.com/Rahulchaube1/blyx-sample-custody) | Track custody of a field sample across dispatch and receipt with a matching seal number. | [Nest](https://nest.blyx-lang.space/packages/sample_custody.html) · [Release](https://github.com/Rahulchaube1/blyx-sample-custody/releases/tag/v0.1.1) |
+| [Instrument Zero](https://github.com/Rahulchaube1/blyx-instrument-zero) | Apply a zero-offset correction only after repeated reference measurements agree within one count. | [Nest](https://nest.blyx-lang.space/packages/instrument_zero.html) · [Release](https://github.com/Rahulchaube1/blyx-instrument-zero/releases/tag/v0.1.1) |
+| [Grid Resample](https://github.com/Rahulchaube1/blyx-grid-resample) | Track remaining destination rows during raster reprojection and require an explicit nodata audit before release. | [Nest](https://nest.blyx-lang.space/packages/grid_resample.html) · [Release](https://github.com/Rahulchaube1/blyx-grid-resample/releases/tag/v0.1.1) |
 
 ## Machine learning and evaluation
 
-| Package | Purpose |
-|---|---|
-| [Fold Holdout](packages/fold_holdout/README.md) | Fence training and scoring by fold ID so a late training completion cannot score the wrong holdout. |
-| [Label Consensus](packages/label_consensus/README.md) | Require a second independent host-provided label to agree or route the sample for adjudication. |
-| [Early Plateau](packages/early_plateau/README.md) | Track consecutive unimproved evaluations against a caller-selected patience budget. |
-| [Feature Freeze](packages/feature_freeze/README.md) | Bind a model fit to one feature schema and request re-encoding when a serving schema differs. |
-| [Gradient Barrier](packages/gradient_barrier/README.md) | Coordinate a fixed count of host-deduplicated gradient contributions before a single optimizer step. |
-| [Checkpoint Elect](packages/checkpoint_elect/README.md) | Keep the best model checkpoint under integer loss minimization and restore it on a stop request. |
-| [Annotation Budget](packages/annotation_budget/README.md) | Reserve a bounded labeling budget, route affordable tasks and close the campaign when funds run out. |
-| [Inference Batch](packages/inference_batch/README.md) | Seal variable-size inference requests by a token budget and carry the first oversized arrival to the next batch. |
-| [Distill Cache](packages/distill_cache/README.md) | Seal teacher predictions at a pinned teacher revision and invalidate stale targets when it changes. |
-| [Embedding Reindex](packages/embedding_reindex/README.md) | Build and verify a new embedding index without routing queries to partially ingested vectors. |
+| Framework repository | Purpose | Install and download |
+|---|---|---|
+| [Fold Holdout](https://github.com/Rahulchaube1/blyx-fold-holdout) | Fence training and scoring by fold ID so a late training completion cannot score the wrong holdout. | [Nest](https://nest.blyx-lang.space/packages/fold_holdout.html) · [Release](https://github.com/Rahulchaube1/blyx-fold-holdout/releases/tag/v0.1.1) |
+| [Label Consensus](https://github.com/Rahulchaube1/blyx-label-consensus) | Require a second independent host-provided label to agree or route the sample for adjudication. | [Nest](https://nest.blyx-lang.space/packages/label_consensus.html) · [Release](https://github.com/Rahulchaube1/blyx-label-consensus/releases/tag/v0.1.1) |
+| [Early Plateau](https://github.com/Rahulchaube1/blyx-early-plateau) | Track consecutive unimproved evaluations against a caller-selected patience budget. | [Nest](https://nest.blyx-lang.space/packages/early_plateau.html) · [Release](https://github.com/Rahulchaube1/blyx-early-plateau/releases/tag/v0.1.1) |
+| [Feature Freeze](https://github.com/Rahulchaube1/blyx-feature-freeze) | Bind a model fit to one feature schema and request re-encoding when a serving schema differs. | [Nest](https://nest.blyx-lang.space/packages/feature_freeze.html) · [Release](https://github.com/Rahulchaube1/blyx-feature-freeze/releases/tag/v0.1.1) |
+| [Gradient Barrier](https://github.com/Rahulchaube1/blyx-gradient-barrier) | Coordinate a fixed count of host-deduplicated gradient contributions before a single optimizer step. | [Nest](https://nest.blyx-lang.space/packages/gradient_barrier.html) · [Release](https://github.com/Rahulchaube1/blyx-gradient-barrier/releases/tag/v0.1.1) |
+| [Checkpoint Elect](https://github.com/Rahulchaube1/blyx-checkpoint-elect) | Keep the best model checkpoint under integer loss minimization and restore it on a stop request. | [Nest](https://nest.blyx-lang.space/packages/checkpoint_elect.html) · [Release](https://github.com/Rahulchaube1/blyx-checkpoint-elect/releases/tag/v0.1.1) |
+| [Annotation Budget](https://github.com/Rahulchaube1/blyx-annotation-budget) | Reserve a bounded labeling budget, route affordable tasks and close the campaign when funds run out. | [Nest](https://nest.blyx-lang.space/packages/annotation_budget.html) · [Release](https://github.com/Rahulchaube1/blyx-annotation-budget/releases/tag/v0.1.1) |
+| [Inference Batch](https://github.com/Rahulchaube1/blyx-inference-batch) | Seal variable-size inference requests by a token budget and carry the first oversized arrival to the next batch. | [Nest](https://nest.blyx-lang.space/packages/inference_batch.html) · [Release](https://github.com/Rahulchaube1/blyx-inference-batch/releases/tag/v0.1.1) |
+| [Distill Cache](https://github.com/Rahulchaube1/blyx-distill-cache) | Seal teacher predictions at a pinned teacher revision and invalidate stale targets when it changes. | [Nest](https://nest.blyx-lang.space/packages/distill_cache.html) · [Release](https://github.com/Rahulchaube1/blyx-distill-cache/releases/tag/v0.1.1) |
+| [Embedding Reindex](https://github.com/Rahulchaube1/blyx-embedding-reindex) | Build and verify a new embedding index without routing queries to partially ingested vectors. | [Nest](https://nest.blyx-lang.space/packages/embedding_reindex.html) · [Release](https://github.com/Rahulchaube1/blyx-embedding-reindex/releases/tag/v0.1.1) |
 
 ## Document production and accessibility
 
-| Package | Purpose |
-|---|---|
-| [Pdf Signature Set](packages/pdf_signature_set/README.md) | Collect signature fields for a PDF packet and prevent flattening while fields remain empty. |
-| [Print Imposition](packages/print_imposition/README.md) | Complete paired front and back impressions before counting a duplex sheet as finished. |
-| [Ocr Review](packages/ocr_review/README.md) | Route pages below a caller-provided confidence cutoff to human correction before indexing. |
-| [Outline Depth](packages/outline_depth/README.md) | Enforce one-level heading descent while allowing returns to outer levels when constructing an outline. |
-| [Accessible Images](packages/accessible_images/README.md) | Track unresolved image alternatives and count explicitly decorative images as reviewed. |
-| [Translation Memory](packages/translation_memory/README.md) | Associate one segment revision with a translation candidate and reject stale approval after source edits. |
-| [Mail Merge Batch](packages/mail_merge_batch/README.md) | Track unsent records through merge, exclusion and validated spooling of an output batch. |
-| [Sheet Recalc](packages/sheet_recalc/README.md) | Fence cached spreadsheet results to the revision that triggered recalculation. |
-| [Archive Verify](packages/archive_verify/README.md) | Compare uncompressed member counts and request integrity checks before accepting a document archive. |
-| [Footnote Bind](packages/footnote_bind/README.md) | Resolve forward footnote references and block typesetting while the outstanding count is positive. |
+| Framework repository | Purpose | Install and download |
+|---|---|---|
+| [Pdf Signature Set](https://github.com/Rahulchaube1/blyx-pdf-signature-set) | Collect signature fields for a PDF packet and prevent flattening while fields remain empty. | [Nest](https://nest.blyx-lang.space/packages/pdf_signature_set.html) · [Release](https://github.com/Rahulchaube1/blyx-pdf-signature-set/releases/tag/v0.1.1) |
+| [Print Imposition](https://github.com/Rahulchaube1/blyx-print-imposition) | Complete paired front and back impressions before counting a duplex sheet as finished. | [Nest](https://nest.blyx-lang.space/packages/print_imposition.html) · [Release](https://github.com/Rahulchaube1/blyx-print-imposition/releases/tag/v0.1.1) |
+| [Ocr Review](https://github.com/Rahulchaube1/blyx-ocr-review) | Route pages below a caller-provided confidence cutoff to human correction before indexing. | [Nest](https://nest.blyx-lang.space/packages/ocr_review.html) · [Release](https://github.com/Rahulchaube1/blyx-ocr-review/releases/tag/v0.1.1) |
+| [Outline Depth](https://github.com/Rahulchaube1/blyx-outline-depth) | Enforce one-level heading descent while allowing returns to outer levels when constructing an outline. | [Nest](https://nest.blyx-lang.space/packages/outline_depth.html) · [Release](https://github.com/Rahulchaube1/blyx-outline-depth/releases/tag/v0.1.1) |
+| [Accessible Images](https://github.com/Rahulchaube1/blyx-accessible-images) | Track unresolved image alternatives and count explicitly decorative images as reviewed. | [Nest](https://nest.blyx-lang.space/packages/accessible_images.html) · [Release](https://github.com/Rahulchaube1/blyx-accessible-images/releases/tag/v0.1.1) |
+| [Translation Memory](https://github.com/Rahulchaube1/blyx-translation-memory) | Associate one segment revision with a translation candidate and reject stale approval after source edits. | [Nest](https://nest.blyx-lang.space/packages/translation_memory.html) · [Release](https://github.com/Rahulchaube1/blyx-translation-memory/releases/tag/v0.1.1) |
+| [Mail Merge Batch](https://github.com/Rahulchaube1/blyx-mail-merge-batch) | Track unsent records through merge, exclusion and validated spooling of an output batch. | [Nest](https://nest.blyx-lang.space/packages/mail_merge_batch.html) · [Release](https://github.com/Rahulchaube1/blyx-mail-merge-batch/releases/tag/v0.1.1) |
+| [Sheet Recalc](https://github.com/Rahulchaube1/blyx-sheet-recalc) | Fence cached spreadsheet results to the revision that triggered recalculation. | [Nest](https://nest.blyx-lang.space/packages/sheet_recalc.html) · [Release](https://github.com/Rahulchaube1/blyx-sheet-recalc/releases/tag/v0.1.1) |
+| [Archive Verify](https://github.com/Rahulchaube1/blyx-archive-verify) | Compare uncompressed member counts and request integrity checks before accepting a document archive. | [Nest](https://nest.blyx-lang.space/packages/archive_verify.html) · [Release](https://github.com/Rahulchaube1/blyx-archive-verify/releases/tag/v0.1.1) |
+| [Footnote Bind](https://github.com/Rahulchaube1/blyx-footnote-bind) | Resolve forward footnote references and block typesetting while the outstanding count is positive. | [Nest](https://nest.blyx-lang.space/packages/footnote_bind.html) · [Release](https://github.com/Rahulchaube1/blyx-footnote-bind/releases/tag/v0.1.1) |
 
 ## Logistics, utilities and production
 
-| Package | Purpose |
-|---|---|
-| [Dock Appointments](packages/dock_appointments/README.md) | Keep a loading bay available until its booked arrival time and account for late arrivals. |
-| [Pallet Break](packages/pallet_break/README.md) | Pick whole cases from a pallet and direct residual loose units to repacking. |
-| [Meter Rollover](packages/meter_rollover/README.md) | Detect dial rollover and report monotonically increasing meter readings or rollover corrections. |
-| [Charge Session](packages/charge_session/README.md) | Schedule a battery charging session to a target percentage with pause, resume and completion. |
-| [Inspection Lot](packages/inspection_lot/README.md) | Release, reject or rework a lot based on observed defects and its configured acceptance limit. |
-| [Kit Assembly](packages/kit_assembly/README.md) | Prevent packaging an incomplete kit and permit discovery of additional required components. |
-| [Dispatch Manifest](packages/dispatch_manifest/README.md) | Seal one route manifest only after all listed stops have been scanned or explicitly removed. |
-| [Rental Turnaround](packages/rental_turnaround/README.md) | Bind returned equipment to its rental ID and require cleaning or repair before reissue. |
-| [Tank Replenish](packages/tank_replenish/README.md) | Request a refill below a low-water mark and close the order only after level recovery. |
-| [Cycle Count](packages/cycle_count/README.md) | Freeze a bin for a blind stock count and require reconciliation for discrepancies. |
+| Framework repository | Purpose | Install and download |
+|---|---|---|
+| [Dock Appointments](https://github.com/Rahulchaube1/blyx-dock-appointments) | Keep a loading bay available until its booked arrival time and account for late arrivals. | [Nest](https://nest.blyx-lang.space/packages/dock_appointments.html) · [Release](https://github.com/Rahulchaube1/blyx-dock-appointments/releases/tag/v0.1.1) |
+| [Pallet Break](https://github.com/Rahulchaube1/blyx-pallet-break) | Pick whole cases from a pallet and direct residual loose units to repacking. | [Nest](https://nest.blyx-lang.space/packages/pallet_break.html) · [Release](https://github.com/Rahulchaube1/blyx-pallet-break/releases/tag/v0.1.1) |
+| [Meter Rollover](https://github.com/Rahulchaube1/blyx-meter-rollover) | Detect dial rollover and report monotonically increasing meter readings or rollover corrections. | [Nest](https://nest.blyx-lang.space/packages/meter_rollover.html) · [Release](https://github.com/Rahulchaube1/blyx-meter-rollover/releases/tag/v0.1.1) |
+| [Charge Session](https://github.com/Rahulchaube1/blyx-charge-session) | Schedule a battery charging session to a target percentage with pause, resume and completion. | [Nest](https://nest.blyx-lang.space/packages/charge_session.html) · [Release](https://github.com/Rahulchaube1/blyx-charge-session/releases/tag/v0.1.1) |
+| [Inspection Lot](https://github.com/Rahulchaube1/blyx-inspection-lot) | Release, reject or rework a lot based on observed defects and its configured acceptance limit. | [Nest](https://nest.blyx-lang.space/packages/inspection_lot.html) · [Release](https://github.com/Rahulchaube1/blyx-inspection-lot/releases/tag/v0.1.1) |
+| [Kit Assembly](https://github.com/Rahulchaube1/blyx-kit-assembly) | Prevent packaging an incomplete kit and permit discovery of additional required components. | [Nest](https://nest.blyx-lang.space/packages/kit_assembly.html) · [Release](https://github.com/Rahulchaube1/blyx-kit-assembly/releases/tag/v0.1.1) |
+| [Dispatch Manifest](https://github.com/Rahulchaube1/blyx-dispatch-manifest) | Seal one route manifest only after all listed stops have been scanned or explicitly removed. | [Nest](https://nest.blyx-lang.space/packages/dispatch_manifest.html) · [Release](https://github.com/Rahulchaube1/blyx-dispatch-manifest/releases/tag/v0.1.1) |
+| [Rental Turnaround](https://github.com/Rahulchaube1/blyx-rental-turnaround) | Bind returned equipment to its rental ID and require cleaning or repair before reissue. | [Nest](https://nest.blyx-lang.space/packages/rental_turnaround.html) · [Release](https://github.com/Rahulchaube1/blyx-rental-turnaround/releases/tag/v0.1.1) |
+| [Tank Replenish](https://github.com/Rahulchaube1/blyx-tank-replenish) | Request a refill below a low-water mark and close the order only after level recovery. | [Nest](https://nest.blyx-lang.space/packages/tank_replenish.html) · [Release](https://github.com/Rahulchaube1/blyx-tank-replenish/releases/tag/v0.1.1) |
+| [Cycle Count](https://github.com/Rahulchaube1/blyx-cycle-count) | Freeze a bin for a blind stock count and require reconciliation for discrepancies. | [Nest](https://nest.blyx-lang.space/packages/cycle_count.html) · [Release](https://github.com/Rahulchaube1/blyx-cycle-count/releases/tag/v0.1.1) |
 
 ## Interactive software, games and device clients
 
-| Package | Purpose |
-|---|---|
-| [Drag Capture](packages/drag_capture/README.md) | Keep pointer capture with its originating pointer during drag, cancel and drop. |
-| [Undo Cursor](packages/undo_cursor/README.md) | Bound undo traversal by the number of applied edits and clear history at a committed savepoint. |
-| [Scene Stream](packages/scene_stream/README.md) | Load a destination game scene before detaching the current scene and discard stale load callbacks. |
-| [Focus Trap](packages/focus_trap/README.md) | Cycle keyboard focus around a modal boundary and release focus on dismissal. |
-| [Game Rounds](packages/game_rounds/README.md) | Advance a fixed-length round counter through scoring, disputes and finalization. |
-| [Device Pairing](packages/device_pairing/README.md) | Match a nonsecret device discovery ID across discovery, user selection and connection callbacks. |
-| [Offline Drafts](packages/offline_drafts/README.md) | Accumulate offline edits and keep dirty status until the uploaded revision is acknowledged. |
-| [Gesture Hold](packages/gesture_hold/README.md) | Recognize a long press on a logical clock and suppress it after sufficient movement or early release. |
-| [Animation Scrub](packages/animation_scrub/README.md) | Fence asynchronous preview callbacks to the most recently selected animation frame. |
-| [Level Checkpoint](packages/level_checkpoint/README.md) | Track forward game progress while allowing respawns only at a previously committed checkpoint. |
+| Framework repository | Purpose | Install and download |
+|---|---|---|
+| [Drag Capture](https://github.com/Rahulchaube1/blyx-drag-capture) | Keep pointer capture with its originating pointer during drag, cancel and drop. | [Nest](https://nest.blyx-lang.space/packages/drag_capture.html) · [Release](https://github.com/Rahulchaube1/blyx-drag-capture/releases/tag/v0.1.1) |
+| [Undo Cursor](https://github.com/Rahulchaube1/blyx-undo-cursor) | Bound undo traversal by the number of applied edits and clear history at a committed savepoint. | [Nest](https://nest.blyx-lang.space/packages/undo_cursor.html) · [Release](https://github.com/Rahulchaube1/blyx-undo-cursor/releases/tag/v0.1.1) |
+| [Scene Stream](https://github.com/Rahulchaube1/blyx-scene-stream) | Load a destination game scene before detaching the current scene and discard stale load callbacks. | [Nest](https://nest.blyx-lang.space/packages/scene_stream.html) · [Release](https://github.com/Rahulchaube1/blyx-scene-stream/releases/tag/v0.1.1) |
+| [Focus Trap](https://github.com/Rahulchaube1/blyx-focus-trap) | Cycle keyboard focus around a modal boundary and release focus on dismissal. | [Nest](https://nest.blyx-lang.space/packages/focus_trap.html) · [Release](https://github.com/Rahulchaube1/blyx-focus-trap/releases/tag/v0.1.1) |
+| [Game Rounds](https://github.com/Rahulchaube1/blyx-game-rounds) | Advance a fixed-length round counter through scoring, disputes and finalization. | [Nest](https://nest.blyx-lang.space/packages/game_rounds.html) · [Release](https://github.com/Rahulchaube1/blyx-game-rounds/releases/tag/v0.1.1) |
+| [Device Pairing](https://github.com/Rahulchaube1/blyx-device-pairing) | Match a nonsecret device discovery ID across discovery, user selection and connection callbacks. | [Nest](https://nest.blyx-lang.space/packages/device_pairing.html) · [Release](https://github.com/Rahulchaube1/blyx-device-pairing/releases/tag/v0.1.1) |
+| [Offline Drafts](https://github.com/Rahulchaube1/blyx-offline-drafts) | Accumulate offline edits and keep dirty status until the uploaded revision is acknowledged. | [Nest](https://nest.blyx-lang.space/packages/offline_drafts.html) · [Release](https://github.com/Rahulchaube1/blyx-offline-drafts/releases/tag/v0.1.1) |
+| [Gesture Hold](https://github.com/Rahulchaube1/blyx-gesture-hold) | Recognize a long press on a logical clock and suppress it after sufficient movement or early release. | [Nest](https://nest.blyx-lang.space/packages/gesture_hold.html) · [Release](https://github.com/Rahulchaube1/blyx-gesture-hold/releases/tag/v0.1.1) |
+| [Animation Scrub](https://github.com/Rahulchaube1/blyx-animation-scrub) | Fence asynchronous preview callbacks to the most recently selected animation frame. | [Nest](https://nest.blyx-lang.space/packages/animation_scrub.html) · [Release](https://github.com/Rahulchaube1/blyx-animation-scrub/releases/tag/v0.1.1) |
+| [Level Checkpoint](https://github.com/Rahulchaube1/blyx-level-checkpoint) | Track forward game progress while allowing respawns only at a previously committed checkpoint. | [Nest](https://nest.blyx-lang.space/packages/level_checkpoint.html) · [Release](https://github.com/Rahulchaube1/blyx-level-checkpoint/releases/tag/v0.1.1) |
 
 ## Sequence and table processing
 
-| Package | Purpose |
-|---|---|
-| [Lower Bound Pos](packages/lower_bound_pos/README.md) | Locate the first element greater than or equal to a key in an ascending numeric vector. Returns the length when insertion belongs at the end. |
-| [Run Mode](packages/run_mode/README.md) | Return the most frequent value in a sorted nonempty vector, choosing the smallest value on ties. Empty input returns zero. |
-| [Common Prefix Len](packages/common_prefix_len/README.md) | Find the length of the shared leading sequence of two numeric ID streams before producing a diff. |
-| [Ordered Subsequence](packages/ordered_subsequence/README.md) | Test whether a series of required events appears in order, allowing unrelated events in between. |
-| [Sorted Overlap Count](packages/sorted_overlap_count/README.md) | Count the multiset intersection of two sorted vectors while honoring repeated keys on both sides. |
-| [First Inversion](packages/first_inversion/README.md) | Return the zero-based index of the first row that breaks ascending order, or minus one when sorted. |
-| [Stable Rank](packages/stable_rank/README.md) | Return the zero-based ascending rank of one row, breaking ties by its original index. Invalid indices return minus one. |
-| [Majority Index](packages/majority_index/README.md) | Find an index containing a strict majority using cancellation and a verification pass. Return minus one if none exists. |
-| [Max Slice Sum](packages/max_slice_sum/README.md) | Find the largest contiguous sum in a numeric signal, allowing the empty slice with sum zero. |
-| [Balance Index](packages/balance_index/README.md) | Find the first index where the sum of earlier values equals the sum of later values. Return minus one if none exists. |
+| Library repository | Purpose | Install and download |
+|---|---|---|
+| [Lower Bound Pos](https://github.com/Rahulchaube1/blyx-lower-bound-pos) | Locate the first element greater than or equal to a key in an ascending numeric vector. Returns the length when insertion belongs at the end. | [Nest](https://nest.blyx-lang.space/packages/lower_bound_pos.html) · [Release](https://github.com/Rahulchaube1/blyx-lower-bound-pos/releases/tag/v0.1.1) |
+| [Run Mode](https://github.com/Rahulchaube1/blyx-run-mode) | Return the most frequent value in a sorted nonempty vector, choosing the smallest value on ties. Empty input returns zero. | [Nest](https://nest.blyx-lang.space/packages/run_mode.html) · [Release](https://github.com/Rahulchaube1/blyx-run-mode/releases/tag/v0.1.1) |
+| [Common Prefix Len](https://github.com/Rahulchaube1/blyx-common-prefix-len) | Find the length of the shared leading sequence of two numeric ID streams before producing a diff. | [Nest](https://nest.blyx-lang.space/packages/common_prefix_len.html) · [Release](https://github.com/Rahulchaube1/blyx-common-prefix-len/releases/tag/v0.1.1) |
+| [Ordered Subsequence](https://github.com/Rahulchaube1/blyx-ordered-subsequence) | Test whether a series of required events appears in order, allowing unrelated events in between. | [Nest](https://nest.blyx-lang.space/packages/ordered_subsequence.html) · [Release](https://github.com/Rahulchaube1/blyx-ordered-subsequence/releases/tag/v0.1.1) |
+| [Sorted Overlap Count](https://github.com/Rahulchaube1/blyx-sorted-overlap-count) | Count the multiset intersection of two sorted vectors while honoring repeated keys on both sides. | [Nest](https://nest.blyx-lang.space/packages/sorted_overlap_count.html) · [Release](https://github.com/Rahulchaube1/blyx-sorted-overlap-count/releases/tag/v0.1.1) |
+| [First Inversion](https://github.com/Rahulchaube1/blyx-first-inversion) | Return the zero-based index of the first row that breaks ascending order, or minus one when sorted. | [Nest](https://nest.blyx-lang.space/packages/first_inversion.html) · [Release](https://github.com/Rahulchaube1/blyx-first-inversion/releases/tag/v0.1.1) |
+| [Stable Rank](https://github.com/Rahulchaube1/blyx-stable-rank) | Return the zero-based ascending rank of one row, breaking ties by its original index. Invalid indices return minus one. | [Nest](https://nest.blyx-lang.space/packages/stable_rank.html) · [Release](https://github.com/Rahulchaube1/blyx-stable-rank/releases/tag/v0.1.1) |
+| [Majority Index](https://github.com/Rahulchaube1/blyx-majority-index) | Find an index containing a strict majority using cancellation and a verification pass. Return minus one if none exists. | [Nest](https://nest.blyx-lang.space/packages/majority_index.html) · [Release](https://github.com/Rahulchaube1/blyx-majority-index/releases/tag/v0.1.1) |
+| [Max Slice Sum](https://github.com/Rahulchaube1/blyx-max-slice-sum) | Find the largest contiguous sum in a numeric signal, allowing the empty slice with sum zero. | [Nest](https://nest.blyx-lang.space/packages/max_slice_sum.html) · [Release](https://github.com/Rahulchaube1/blyx-max-slice-sum/releases/tag/v0.1.1) |
+| [Balance Index](https://github.com/Rahulchaube1/blyx-balance-index) | Find the first index where the sum of earlier values equals the sum of later values. Return minus one if none exists. | [Nest](https://nest.blyx-lang.space/packages/balance_index.html) · [Release](https://github.com/Rahulchaube1/blyx-balance-index/releases/tag/v0.1.1) |
 
 ## Audio and image processing
 
-| Package | Purpose |
-|---|---|
-| [Zero Cross Count](packages/zero_cross_count/README.md) | Count sign changes in sampled audio, ignoring zero-valued plateaus. |
-| [Signal Energy](packages/signal_energy/README.md) | Sum squared amplitudes of a finite signal block for comparing energy across equal-length windows. |
-| [Peak Sample Index](packages/peak_sample_index/README.md) | Locate the first sample of greatest absolute magnitude, preserving the index for waveform annotation. Empty input returns minus one. |
-| [Lag Product](packages/lag_product/README.md) | Compute the unnormalized autocorrelation sum at a nonnegative integer lag. A missing overlap contributes zero. |
-| [Fir Point](packages/fir_point/README.md) | Evaluate one causal FIR output using taps in lag order and zero padding at the start of a signal. |
-| [Median Three](packages/median_three/README.md) | Remove isolated impulses from a three-sample window by selecting its median, including ties. |
-| [Pcm Sign Extend](packages/pcm_sign_extend/README.md) | Interpret an unsigned 16-bit PCM word as a signed sample. Values outside the word range return minus 32769. |
-| [Pixel Luma](packages/pixel_luma/README.md) | Compute integer BT.601-style luma using fixed weights 77, 150 and 29 with nearest rounding. RGB channels must be bytes. |
-| [Alpha Over Gray](packages/alpha_over_gray/README.md) | Composite one straight-alpha grayscale sample over an opaque background with nearest byte rounding. |
-| [Row Stride Align](packages/row_stride_align/README.md) | Calculate padded scanline storage in bytes for a packed pixel format at a byte alignment. |
+| Library repository | Purpose | Install and download |
+|---|---|---|
+| [Zero Cross Count](https://github.com/Rahulchaube1/blyx-zero-cross-count) | Count sign changes in sampled audio, ignoring zero-valued plateaus. | [Nest](https://nest.blyx-lang.space/packages/zero_cross_count.html) · [Release](https://github.com/Rahulchaube1/blyx-zero-cross-count/releases/tag/v0.1.1) |
+| [Signal Energy](https://github.com/Rahulchaube1/blyx-signal-energy) | Sum squared amplitudes of a finite signal block for comparing energy across equal-length windows. | [Nest](https://nest.blyx-lang.space/packages/signal_energy.html) · [Release](https://github.com/Rahulchaube1/blyx-signal-energy/releases/tag/v0.1.1) |
+| [Peak Sample Index](https://github.com/Rahulchaube1/blyx-peak-sample-index) | Locate the first sample of greatest absolute magnitude, preserving the index for waveform annotation. Empty input returns minus one. | [Nest](https://nest.blyx-lang.space/packages/peak_sample_index.html) · [Release](https://github.com/Rahulchaube1/blyx-peak-sample-index/releases/tag/v0.1.1) |
+| [Lag Product](https://github.com/Rahulchaube1/blyx-lag-product) | Compute the unnormalized autocorrelation sum at a nonnegative integer lag. A missing overlap contributes zero. | [Nest](https://nest.blyx-lang.space/packages/lag_product.html) · [Release](https://github.com/Rahulchaube1/blyx-lag-product/releases/tag/v0.1.1) |
+| [Fir Point](https://github.com/Rahulchaube1/blyx-fir-point) | Evaluate one causal FIR output using taps in lag order and zero padding at the start of a signal. | [Nest](https://nest.blyx-lang.space/packages/fir_point.html) · [Release](https://github.com/Rahulchaube1/blyx-fir-point/releases/tag/v0.1.1) |
+| [Median Three](https://github.com/Rahulchaube1/blyx-median-three) | Remove isolated impulses from a three-sample window by selecting its median, including ties. | [Nest](https://nest.blyx-lang.space/packages/median_three.html) · [Release](https://github.com/Rahulchaube1/blyx-median-three/releases/tag/v0.1.1) |
+| [Pcm Sign Extend](https://github.com/Rahulchaube1/blyx-pcm-sign-extend) | Interpret an unsigned 16-bit PCM word as a signed sample. Values outside the word range return minus 32769. | [Nest](https://nest.blyx-lang.space/packages/pcm_sign_extend.html) · [Release](https://github.com/Rahulchaube1/blyx-pcm-sign-extend/releases/tag/v0.1.1) |
+| [Pixel Luma](https://github.com/Rahulchaube1/blyx-pixel-luma) | Compute integer BT.601-style luma using fixed weights 77, 150 and 29 with nearest rounding. RGB channels must be bytes. | [Nest](https://nest.blyx-lang.space/packages/pixel_luma.html) · [Release](https://github.com/Rahulchaube1/blyx-pixel-luma/releases/tag/v0.1.1) |
+| [Alpha Over Gray](https://github.com/Rahulchaube1/blyx-alpha-over-gray) | Composite one straight-alpha grayscale sample over an opaque background with nearest byte rounding. | [Nest](https://nest.blyx-lang.space/packages/alpha_over_gray.html) · [Release](https://github.com/Rahulchaube1/blyx-alpha-over-gray/releases/tag/v0.1.1) |
+| [Row Stride Align](https://github.com/Rahulchaube1/blyx-row-stride-align) | Calculate padded scanline storage in bytes for a packed pixel format at a byte alignment. | [Nest](https://nest.blyx-lang.space/packages/row_stride_align.html) · [Release](https://github.com/Rahulchaube1/blyx-row-stride-align/releases/tag/v0.1.1) |
 
 ## Geometry, maps and layout
 
-| Package | Purpose |
-|---|---|
-| [Turn Orientation](packages/turn_orientation/README.md) | Determine the direction of a planar turn from six coordinates. Returns one for counterclockwise, zero for collinear, minus one for clockwise. |
-| [Polygon Double Area](packages/polygon_double_area/README.md) | Compute the absolute doubled area of a simple planar polygon from its vertex coordinates using the shoelace sum. |
-| [Segment Distance Sq](packages/segment_distance_sq/README.md) | Return squared Euclidean distance from a point to a closed segment, including the zero-length case. |
-| [Polyline Taxicab](packages/polyline_taxicab/README.md) | Measure total Manhattan travel along a rectilinear path. Mismatched coordinate arrays return minus one. |
-| [Grid Cell Index](packages/grid_cell_index/README.md) | Map an in-bounds integer cell into a zero-based row-major array with explicit dimension checks. |
-| [Tile Parent Id](packages/tile_parent_id/README.md) | Map a row-major square tile ID into its parent in an even-width tile level. Reject invalid IDs and odd widths. |
-| [Longitude Delta](packages/longitude_delta/README.md) | Find the shortest signed longitude change in degrees in the half-open interval from minus 180 to 180. |
-| [Point In Ring](packages/point_in_ring/README.md) | Apply an even-odd ray crossing test to an open or closed polygon ring. Supply a query off the boundary. |
-| [Nearest Site](packages/nearest_site/README.md) | Find the first closest planar site by squared Euclidean distance. Return minus one for empty or mismatched coordinate arrays. |
-| [Periodic Index](packages/periodic_index/README.md) | Wrap a signed pixel or lattice coordinate into a repeating axis of positive integer width. |
+| Library repository | Purpose | Install and download |
+|---|---|---|
+| [Turn Orientation](https://github.com/Rahulchaube1/blyx-turn-orientation) | Determine the direction of a planar turn from six coordinates. Returns one for counterclockwise, zero for collinear, minus one for clockwise. | [Nest](https://nest.blyx-lang.space/packages/turn_orientation.html) · [Release](https://github.com/Rahulchaube1/blyx-turn-orientation/releases/tag/v0.1.1) |
+| [Polygon Double Area](https://github.com/Rahulchaube1/blyx-polygon-double-area) | Compute the absolute doubled area of a simple planar polygon from its vertex coordinates using the shoelace sum. | [Nest](https://nest.blyx-lang.space/packages/polygon_double_area.html) · [Release](https://github.com/Rahulchaube1/blyx-polygon-double-area/releases/tag/v0.1.1) |
+| [Segment Distance Sq](https://github.com/Rahulchaube1/blyx-segment-distance-sq) | Return squared Euclidean distance from a point to a closed segment, including the zero-length case. | [Nest](https://nest.blyx-lang.space/packages/segment_distance_sq.html) · [Release](https://github.com/Rahulchaube1/blyx-segment-distance-sq/releases/tag/v0.1.1) |
+| [Polyline Taxicab](https://github.com/Rahulchaube1/blyx-polyline-taxicab) | Measure total Manhattan travel along a rectilinear path. Mismatched coordinate arrays return minus one. | [Nest](https://nest.blyx-lang.space/packages/polyline_taxicab.html) · [Release](https://github.com/Rahulchaube1/blyx-polyline-taxicab/releases/tag/v0.1.1) |
+| [Grid Cell Index](https://github.com/Rahulchaube1/blyx-grid-cell-index) | Map an in-bounds integer cell into a zero-based row-major array with explicit dimension checks. | [Nest](https://nest.blyx-lang.space/packages/grid_cell_index.html) · [Release](https://github.com/Rahulchaube1/blyx-grid-cell-index/releases/tag/v0.1.1) |
+| [Tile Parent Id](https://github.com/Rahulchaube1/blyx-tile-parent-id) | Map a row-major square tile ID into its parent in an even-width tile level. Reject invalid IDs and odd widths. | [Nest](https://nest.blyx-lang.space/packages/tile_parent_id.html) · [Release](https://github.com/Rahulchaube1/blyx-tile-parent-id/releases/tag/v0.1.1) |
+| [Longitude Delta](https://github.com/Rahulchaube1/blyx-longitude-delta) | Find the shortest signed longitude change in degrees in the half-open interval from minus 180 to 180. | [Nest](https://nest.blyx-lang.space/packages/longitude_delta.html) · [Release](https://github.com/Rahulchaube1/blyx-longitude-delta/releases/tag/v0.1.1) |
+| [Point In Ring](https://github.com/Rahulchaube1/blyx-point-in-ring) | Apply an even-odd ray crossing test to an open or closed polygon ring. Supply a query off the boundary. | [Nest](https://nest.blyx-lang.space/packages/point_in_ring.html) · [Release](https://github.com/Rahulchaube1/blyx-point-in-ring/releases/tag/v0.1.1) |
+| [Nearest Site](https://github.com/Rahulchaube1/blyx-nearest-site) | Find the first closest planar site by squared Euclidean distance. Return minus one for empty or mismatched coordinate arrays. | [Nest](https://nest.blyx-lang.space/packages/nearest_site.html) · [Release](https://github.com/Rahulchaube1/blyx-nearest-site/releases/tag/v0.1.1) |
+| [Periodic Index](https://github.com/Rahulchaube1/blyx-periodic-index) | Wrap a signed pixel or lattice coordinate into a repeating axis of positive integer width. | [Nest](https://nest.blyx-lang.space/packages/periodic_index.html) · [Release](https://github.com/Rahulchaube1/blyx-periodic-index/releases/tag/v0.1.1) |
 
 ## Learning, forecasting and statistics
 
-| Package | Purpose |
-|---|---|
-| [Absolute Error Mean](packages/absolute_error_mean/README.md) | Summarize average absolute deviation between paired targets and predictions. Empty or unequal batches return minus one. |
-| [Symmetric Ape](packages/symmetric_ape/README.md) | Compute mean symmetric absolute percentage error on a 0 to 200 scale with zero contribution when both values are zero. |
-| [Heldout Group](packages/heldout_group/README.md) | Identify the nth distinct group in first-seen order for leave-one-group-out validation. Return its first row index or minus one. |
-| [Balanced Fold Start](packages/balanced_fold_start/README.md) | Locate the start row of a balanced contiguous validation fold, giving extra rows to earlier folds. Fold count itself returns the end sentinel. |
-| [Pair Concordance](packages/pair_concordance/README.md) | Count concordant minus discordant unordered pairs for two ranked measurements. Ties contribute zero. |
-| [Isotonic Breaks](packages/isotonic_breaks/README.md) | Count adjacent violations of a nondecreasing response curve before monotonic calibration. |
-| [Gini Impurity](packages/gini_impurity/README.md) | Compute class impurity from nonnegative class counts. An empty or zero-mass histogram yields zero. |
-| [Positive Rank Auc](packages/positive_rank_auc/README.md) | Compute binary ROC AUC by positive-negative score comparisons with half credit for ties. Undefined classes return minus one. |
-| [Weighted Median Pos](packages/weighted_median_pos/README.md) | Select the first sorted value index whose cumulative nonnegative weight reaches half the total. Zero total returns minus one. |
-| [Residual Bias](packages/residual_bias/README.md) | Measure signed mean prediction minus target for paired samples. An empty batch or mismatched lengths produces zero. |
+| Library repository | Purpose | Install and download |
+|---|---|---|
+| [Absolute Error Mean](https://github.com/Rahulchaube1/blyx-absolute-error-mean) | Summarize average absolute deviation between paired targets and predictions. Empty or unequal batches return minus one. | [Nest](https://nest.blyx-lang.space/packages/absolute_error_mean.html) · [Release](https://github.com/Rahulchaube1/blyx-absolute-error-mean/releases/tag/v0.1.1) |
+| [Symmetric Ape](https://github.com/Rahulchaube1/blyx-symmetric-ape) | Compute mean symmetric absolute percentage error on a 0 to 200 scale with zero contribution when both values are zero. | [Nest](https://nest.blyx-lang.space/packages/symmetric_ape.html) · [Release](https://github.com/Rahulchaube1/blyx-symmetric-ape/releases/tag/v0.1.1) |
+| [Heldout Group](https://github.com/Rahulchaube1/blyx-heldout-group) | Identify the nth distinct group in first-seen order for leave-one-group-out validation. Return its first row index or minus one. | [Nest](https://nest.blyx-lang.space/packages/heldout_group.html) · [Release](https://github.com/Rahulchaube1/blyx-heldout-group/releases/tag/v0.1.1) |
+| [Balanced Fold Start](https://github.com/Rahulchaube1/blyx-balanced-fold-start) | Locate the start row of a balanced contiguous validation fold, giving extra rows to earlier folds. Fold count itself returns the end sentinel. | [Nest](https://nest.blyx-lang.space/packages/balanced_fold_start.html) · [Release](https://github.com/Rahulchaube1/blyx-balanced-fold-start/releases/tag/v0.1.1) |
+| [Pair Concordance](https://github.com/Rahulchaube1/blyx-pair-concordance) | Count concordant minus discordant unordered pairs for two ranked measurements. Ties contribute zero. | [Nest](https://nest.blyx-lang.space/packages/pair_concordance.html) · [Release](https://github.com/Rahulchaube1/blyx-pair-concordance/releases/tag/v0.1.1) |
+| [Isotonic Breaks](https://github.com/Rahulchaube1/blyx-isotonic-breaks) | Count adjacent violations of a nondecreasing response curve before monotonic calibration. | [Nest](https://nest.blyx-lang.space/packages/isotonic_breaks.html) · [Release](https://github.com/Rahulchaube1/blyx-isotonic-breaks/releases/tag/v0.1.1) |
+| [Gini Impurity](https://github.com/Rahulchaube1/blyx-gini-impurity) | Compute class impurity from nonnegative class counts. An empty or zero-mass histogram yields zero. | [Nest](https://nest.blyx-lang.space/packages/gini_impurity.html) · [Release](https://github.com/Rahulchaube1/blyx-gini-impurity/releases/tag/v0.1.1) |
+| [Positive Rank Auc](https://github.com/Rahulchaube1/blyx-positive-rank-auc) | Compute binary ROC AUC by positive-negative score comparisons with half credit for ties. Undefined classes return minus one. | [Nest](https://nest.blyx-lang.space/packages/positive_rank_auc.html) · [Release](https://github.com/Rahulchaube1/blyx-positive-rank-auc/releases/tag/v0.1.1) |
+| [Weighted Median Pos](https://github.com/Rahulchaube1/blyx-weighted-median-pos) | Select the first sorted value index whose cumulative nonnegative weight reaches half the total. Zero total returns minus one. | [Nest](https://nest.blyx-lang.space/packages/weighted_median_pos.html) · [Release](https://github.com/Rahulchaube1/blyx-weighted-median-pos/releases/tag/v0.1.1) |
+| [Residual Bias](https://github.com/Rahulchaube1/blyx-residual-bias) | Measure signed mean prediction minus target for paired samples. An empty batch or mismatched lengths produces zero. | [Nest](https://nest.blyx-lang.space/packages/residual_bias.html) · [Release](https://github.com/Rahulchaube1/blyx-residual-bias/releases/tag/v0.1.1) |
 
 ## Commerce, allocation and measurement
 
-| Package | Purpose |
-|---|---|
-| [Cart Discount](packages/cart_discount/README.md) | Calculate a minor-unit discount capped by both an offer maximum and the subtotal. Rates are whole basis points rounded down. |
-| [Cash Rounding](packages/cash_rounding/README.md) | Round a nonnegative amount to the nearest cash increment, resolving exact halves upwards. |
-| [Installment Piece](packages/installment_piece/README.md) | Distribute minor units across equal installments, assigning one extra unit to each earliest installment until the remainder is exhausted. |
-| [Break Even Units](packages/break_even_units/README.md) | Calculate the first whole unit count whose positive contribution margin covers fixed overhead. Return minus one for a nonpositive margin. |
-| [Tier Units](packages/tier_units/README.md) | Count units charged inside one progressive pricing tier with excluded lower and included upper cumulative boundaries. |
-| [Unit Pack Waste](packages/unit_pack_waste/README.md) | Compute spare slots in the final shipping case when a nonnegative order is packed into equal-size cases. |
-| [Inventory Days](packages/inventory_days/README.md) | Find the first demand period that cannot be filled from current stock. Return the number of fully served periods. |
-| [Meter Consumption](packages/meter_consumption/README.md) | Compute consumption between two readings on a wrapping meter, assuming at most one wrap. Modulus is one beyond the largest reading. |
-| [Shelf Life Pick](packages/shelf_life_pick/README.md) | Choose the earliest nonexpired lot with sufficient stock for an unsplit order. Ties preserve input order. |
-| [Bin First Fit](packages/bin_first_fit/README.md) | Find the first container with remaining capacity for a nonnegative item. Return minus one if no container fits. |
+| Library repository | Purpose | Install and download |
+|---|---|---|
+| [Cart Discount](https://github.com/Rahulchaube1/blyx-cart-discount) | Calculate a minor-unit discount capped by both an offer maximum and the subtotal. Rates are whole basis points rounded down. | [Nest](https://nest.blyx-lang.space/packages/cart_discount.html) · [Release](https://github.com/Rahulchaube1/blyx-cart-discount/releases/tag/v0.1.1) |
+| [Cash Rounding](https://github.com/Rahulchaube1/blyx-cash-rounding) | Round a nonnegative amount to the nearest cash increment, resolving exact halves upwards. | [Nest](https://nest.blyx-lang.space/packages/cash_rounding.html) · [Release](https://github.com/Rahulchaube1/blyx-cash-rounding/releases/tag/v0.1.1) |
+| [Installment Piece](https://github.com/Rahulchaube1/blyx-installment-piece) | Distribute minor units across equal installments, assigning one extra unit to each earliest installment until the remainder is exhausted. | [Nest](https://nest.blyx-lang.space/packages/installment_piece.html) · [Release](https://github.com/Rahulchaube1/blyx-installment-piece/releases/tag/v0.1.1) |
+| [Break Even Units](https://github.com/Rahulchaube1/blyx-break-even-units) | Calculate the first whole unit count whose positive contribution margin covers fixed overhead. Return minus one for a nonpositive margin. | [Nest](https://nest.blyx-lang.space/packages/break_even_units.html) · [Release](https://github.com/Rahulchaube1/blyx-break-even-units/releases/tag/v0.1.1) |
+| [Tier Units](https://github.com/Rahulchaube1/blyx-tier-units) | Count units charged inside one progressive pricing tier with excluded lower and included upper cumulative boundaries. | [Nest](https://nest.blyx-lang.space/packages/tier_units.html) · [Release](https://github.com/Rahulchaube1/blyx-tier-units/releases/tag/v0.1.1) |
+| [Unit Pack Waste](https://github.com/Rahulchaube1/blyx-unit-pack-waste) | Compute spare slots in the final shipping case when a nonnegative order is packed into equal-size cases. | [Nest](https://nest.blyx-lang.space/packages/unit_pack_waste.html) · [Release](https://github.com/Rahulchaube1/blyx-unit-pack-waste/releases/tag/v0.1.1) |
+| [Inventory Days](https://github.com/Rahulchaube1/blyx-inventory-days) | Find the first demand period that cannot be filled from current stock. Return the number of fully served periods. | [Nest](https://nest.blyx-lang.space/packages/inventory_days.html) · [Release](https://github.com/Rahulchaube1/blyx-inventory-days/releases/tag/v0.1.1) |
+| [Meter Consumption](https://github.com/Rahulchaube1/blyx-meter-consumption) | Compute consumption between two readings on a wrapping meter, assuming at most one wrap. Modulus is one beyond the largest reading. | [Nest](https://nest.blyx-lang.space/packages/meter_consumption.html) · [Release](https://github.com/Rahulchaube1/blyx-meter-consumption/releases/tag/v0.1.1) |
+| [Shelf Life Pick](https://github.com/Rahulchaube1/blyx-shelf-life-pick) | Choose the earliest nonexpired lot with sufficient stock for an unsplit order. Ties preserve input order. | [Nest](https://nest.blyx-lang.space/packages/shelf_life_pick.html) · [Release](https://github.com/Rahulchaube1/blyx-shelf-life-pick/releases/tag/v0.1.1) |
+| [Bin First Fit](https://github.com/Rahulchaube1/blyx-bin-first-fit) | Find the first container with remaining capacity for a nonnegative item. Return minus one if no container fits. | [Nest](https://nest.blyx-lang.space/packages/bin_first_fit.html) · [Release](https://github.com/Rahulchaube1/blyx-bin-first-fit/releases/tag/v0.1.1) |
 
 ## Data integrity, identifiers and formats
 
-| Package | Purpose |
-|---|---|
-| [Luhn Digits](packages/luhn_digits/README.md) | Validate a sequence of decimal digits against the Luhn check digit, including its final digit. |
-| [Isbn10 Check](packages/isbn10_check/README.md) | Validate ten ISBN-10 values in print order. Encode the final X as 10. |
-| [Ean13 Digit](packages/ean13_digit/README.md) | Derive the EAN-13 check digit from exactly twelve decimal data digits. Invalid input returns minus one. |
-| [Fletcher16 Bytes](packages/fletcher16_bytes/README.md) | Compute Fletcher-16 on byte values modulo 255. Invalid byte input returns minus one. |
-| [Uleb Width](packages/uleb_width/README.md) | Determine the encoded byte length of a nonnegative integer in unsigned LEB128. |
-| [Zigzag Encode](packages/zigzag_encode/README.md) | Map signed integers to their unsigned ZigZag representation for compact varints. Inputs must fit in signed 32 bits. |
-| [Base64 Size](packages/base64_size/README.md) | Calculate the number of padded Base64 characters required for a known payload byte count. |
-| [Utf8 Width](packages/utf8_width/README.md) | Return the byte width of a Unicode scalar encoded as UTF-8. Reject surrogate code points and values beyond Unicode. |
-| [Byte Order U32](packages/byte_order_u32/README.md) | Decode four validated bytes beginning at an offset into an unsigned big-endian 32-bit value represented exactly in FP64. |
-| [Packbits Extent](packages/packbits_extent/README.md) | Measure decoded length of a PackBits byte stream, checking run and literal boundaries. Header 128 is a no-op. |
+| Library repository | Purpose | Install and download |
+|---|---|---|
+| [Luhn Digits](https://github.com/Rahulchaube1/blyx-luhn-digits) | Validate a sequence of decimal digits against the Luhn check digit, including its final digit. | [Nest](https://nest.blyx-lang.space/packages/luhn_digits.html) · [Release](https://github.com/Rahulchaube1/blyx-luhn-digits/releases/tag/v0.1.1) |
+| [Isbn10 Check](https://github.com/Rahulchaube1/blyx-isbn10-check) | Validate ten ISBN-10 values in print order. Encode the final X as 10. | [Nest](https://nest.blyx-lang.space/packages/isbn10_check.html) · [Release](https://github.com/Rahulchaube1/blyx-isbn10-check/releases/tag/v0.1.1) |
+| [Ean13 Digit](https://github.com/Rahulchaube1/blyx-ean13-digit) | Derive the EAN-13 check digit from exactly twelve decimal data digits. Invalid input returns minus one. | [Nest](https://nest.blyx-lang.space/packages/ean13_digit.html) · [Release](https://github.com/Rahulchaube1/blyx-ean13-digit/releases/tag/v0.1.1) |
+| [Fletcher16 Bytes](https://github.com/Rahulchaube1/blyx-fletcher16-bytes) | Compute Fletcher-16 on byte values modulo 255. Invalid byte input returns minus one. | [Nest](https://nest.blyx-lang.space/packages/fletcher16_bytes.html) · [Release](https://github.com/Rahulchaube1/blyx-fletcher16-bytes/releases/tag/v0.1.1) |
+| [Uleb Width](https://github.com/Rahulchaube1/blyx-uleb-width) | Determine the encoded byte length of a nonnegative integer in unsigned LEB128. | [Nest](https://nest.blyx-lang.space/packages/uleb_width.html) · [Release](https://github.com/Rahulchaube1/blyx-uleb-width/releases/tag/v0.1.1) |
+| [Zigzag Encode](https://github.com/Rahulchaube1/blyx-zigzag-encode) | Map signed integers to their unsigned ZigZag representation for compact varints. Inputs must fit in signed 32 bits. | [Nest](https://nest.blyx-lang.space/packages/zigzag_encode.html) · [Release](https://github.com/Rahulchaube1/blyx-zigzag-encode/releases/tag/v0.1.1) |
+| [Base64 Size](https://github.com/Rahulchaube1/blyx-base64-size) | Calculate the number of padded Base64 characters required for a known payload byte count. | [Nest](https://nest.blyx-lang.space/packages/base64_size.html) · [Release](https://github.com/Rahulchaube1/blyx-base64-size/releases/tag/v0.1.1) |
+| [Utf8 Width](https://github.com/Rahulchaube1/blyx-utf8-width) | Return the byte width of a Unicode scalar encoded as UTF-8. Reject surrogate code points and values beyond Unicode. | [Nest](https://nest.blyx-lang.space/packages/utf8_width.html) · [Release](https://github.com/Rahulchaube1/blyx-utf8-width/releases/tag/v0.1.1) |
+| [Byte Order U32](https://github.com/Rahulchaube1/blyx-byte-order-u32) | Decode four validated bytes beginning at an offset into an unsigned big-endian 32-bit value represented exactly in FP64. | [Nest](https://nest.blyx-lang.space/packages/byte_order_u32.html) · [Release](https://github.com/Rahulchaube1/blyx-byte-order-u32/releases/tag/v0.1.1) |
+| [Packbits Extent](https://github.com/Rahulchaube1/blyx-packbits-extent) | Measure decoded length of a PackBits byte stream, checking run and literal boundaries. Header 128 is a no-op. | [Nest](https://nest.blyx-lang.space/packages/packbits_extent.html) · [Release](https://github.com/Rahulchaube1/blyx-packbits-extent/releases/tag/v0.1.1) |
 
 ## Systems, queues and reliability
 
-| Package | Purpose |
-|---|---|
-| [Ring Occupancy](packages/ring_occupancy/README.md) | Count occupied slots in a one-empty-slot circular queue with wrapped read and write cursors. |
-| [Serial Newer](packages/serial_newer/README.md) | Compare unsigned 32-bit serial numbers under half-range ordering. Equal and exactly half-range pairs return false. |
-| [Buddy Order](packages/buddy_order/README.md) | Find the least buddy allocator order that holds a request in positive equal base blocks. Order zero uses one block. |
-| [Cache Reuse Distance](packages/cache_reuse_distance/README.md) | Count distinct addresses since the previous identical reference to estimate LRU stack distance. A cold reference returns minus one. |
-| [Rendezvous Winner](packages/rendezvous_winner/README.md) | Choose an available replica from precomputed rendezvous hash scores, resolving ties by lowest index. Positive flags indicate available replicas. |
-| [Quorum Overlap](packages/quorum_overlap/README.md) | Calculate the minimum overlap between two successful quorum sets in a universe of distinct nodes. |
-| [Burst Backlog](packages/burst_backlog/README.md) | Compute the peak queued work across synchronized arrivals followed by service at each time step. Return minus one for invalid counts. |
-| [Missing Sequence](packages/missing_sequence/README.md) | Find the first missing ID starting at an expected ID in an ascending stream that may contain duplicates. |
-| [Striped Owner](packages/striped_owner/README.md) | Map a logical block address to a disk in a round-robin stripe layout with configurable blocks per stripe. |
-| [Deadline Miss Count](packages/deadline_miss_count/README.md) | Count jobs missing absolute deadlines on one nonpreemptive worker in the supplied dispatch order. |
+| Library repository | Purpose | Install and download |
+|---|---|---|
+| [Ring Occupancy](https://github.com/Rahulchaube1/blyx-ring-occupancy) | Count occupied slots in a one-empty-slot circular queue with wrapped read and write cursors. | [Nest](https://nest.blyx-lang.space/packages/ring_occupancy.html) · [Release](https://github.com/Rahulchaube1/blyx-ring-occupancy/releases/tag/v0.1.1) |
+| [Serial Newer](https://github.com/Rahulchaube1/blyx-serial-newer) | Compare unsigned 32-bit serial numbers under half-range ordering. Equal and exactly half-range pairs return false. | [Nest](https://nest.blyx-lang.space/packages/serial_newer.html) · [Release](https://github.com/Rahulchaube1/blyx-serial-newer/releases/tag/v0.1.1) |
+| [Buddy Order](https://github.com/Rahulchaube1/blyx-buddy-order) | Find the least buddy allocator order that holds a request in positive equal base blocks. Order zero uses one block. | [Nest](https://nest.blyx-lang.space/packages/buddy_order.html) · [Release](https://github.com/Rahulchaube1/blyx-buddy-order/releases/tag/v0.1.1) |
+| [Cache Reuse Distance](https://github.com/Rahulchaube1/blyx-cache-reuse-distance) | Count distinct addresses since the previous identical reference to estimate LRU stack distance. A cold reference returns minus one. | [Nest](https://nest.blyx-lang.space/packages/cache_reuse_distance.html) · [Release](https://github.com/Rahulchaube1/blyx-cache-reuse-distance/releases/tag/v0.1.1) |
+| [Rendezvous Winner](https://github.com/Rahulchaube1/blyx-rendezvous-winner) | Choose an available replica from precomputed rendezvous hash scores, resolving ties by lowest index. Positive flags indicate available replicas. | [Nest](https://nest.blyx-lang.space/packages/rendezvous_winner.html) · [Release](https://github.com/Rahulchaube1/blyx-rendezvous-winner/releases/tag/v0.1.1) |
+| [Quorum Overlap](https://github.com/Rahulchaube1/blyx-quorum-overlap) | Calculate the minimum overlap between two successful quorum sets in a universe of distinct nodes. | [Nest](https://nest.blyx-lang.space/packages/quorum_overlap.html) · [Release](https://github.com/Rahulchaube1/blyx-quorum-overlap/releases/tag/v0.1.1) |
+| [Burst Backlog](https://github.com/Rahulchaube1/blyx-burst-backlog) | Compute the peak queued work across synchronized arrivals followed by service at each time step. Return minus one for invalid counts. | [Nest](https://nest.blyx-lang.space/packages/burst_backlog.html) · [Release](https://github.com/Rahulchaube1/blyx-burst-backlog/releases/tag/v0.1.1) |
+| [Missing Sequence](https://github.com/Rahulchaube1/blyx-missing-sequence) | Find the first missing ID starting at an expected ID in an ascending stream that may contain duplicates. | [Nest](https://nest.blyx-lang.space/packages/missing_sequence.html) · [Release](https://github.com/Rahulchaube1/blyx-missing-sequence/releases/tag/v0.1.1) |
+| [Striped Owner](https://github.com/Rahulchaube1/blyx-striped-owner) | Map a logical block address to a disk in a round-robin stripe layout with configurable blocks per stripe. | [Nest](https://nest.blyx-lang.space/packages/striped_owner.html) · [Release](https://github.com/Rahulchaube1/blyx-striped-owner/releases/tag/v0.1.1) |
+| [Deadline Miss Count](https://github.com/Rahulchaube1/blyx-deadline-miss-count) | Count jobs missing absolute deadlines on one nonpreemptive worker in the supplied dispatch order. | [Nest](https://nest.blyx-lang.space/packages/deadline_miss_count.html) · [Release](https://github.com/Rahulchaube1/blyx-deadline-miss-count/releases/tag/v0.1.1) |
 
 ## Calendar, time and scheduling
 
-| Package | Purpose |
-|---|---|
-| [Weekday Mask Count](packages/weekday_mask_count/README.md) | Count allowed weekdays in a half-open span using a seven-value flag vector and the supplied starting weekday from zero to six. |
-| [Month Span Days](packages/month_span_days/README.md) | Return the Gregorian length of a named month for positive civil years. Invalid months and years return minus one. |
-| [Quarter Index](packages/quarter_index/README.md) | Map a calendar month to a one-based fiscal quarter for a configurable starting month. |
-| [Next Cadence](packages/next_cadence/README.md) | Find the first cadence tick at or after a time, anchored to an initial tick. Period must be positive. |
-| [Slot Conflict Count](packages/slot_conflict_count/README.md) | Count half-open reservations overlapping a proposed half-open time slot. Ignore empty reservations. |
-| [First Free Gap](packages/first_free_gap/README.md) | Find the first start time that fits a duration past sorted, possibly overlapping reservations. Ignore empty reservations. |
-| [Clock Unwrap](packages/clock_unwrap/README.md) | Convert a wrapped time-of-day to the earliest absolute minute at or after a reference minute, using a fixed 1440-minute day. |
-| [Session Count](packages/session_count/README.md) | Count activity sessions in a sorted event timeline. A gap strictly greater than the timeout starts a new session. |
-| [Coverage Minutes](packages/coverage_minutes/README.md) | Sum occupied minutes over sorted nonoverlapping activity intervals clipped to a reporting window. |
-| [Periodic Overlap](packages/periodic_overlap/README.md) | Measure minutes in a recurring daily window, including windows that cross midnight, within one specified minute-of-day interval. Equal daily endpoints mean an empty window. |
+| Library repository | Purpose | Install and download |
+|---|---|---|
+| [Weekday Mask Count](https://github.com/Rahulchaube1/blyx-weekday-mask-count) | Count allowed weekdays in a half-open span using a seven-value flag vector and the supplied starting weekday from zero to six. | [Nest](https://nest.blyx-lang.space/packages/weekday_mask_count.html) · [Release](https://github.com/Rahulchaube1/blyx-weekday-mask-count/releases/tag/v0.1.1) |
+| [Month Span Days](https://github.com/Rahulchaube1/blyx-month-span-days) | Return the Gregorian length of a named month for positive civil years. Invalid months and years return minus one. | [Nest](https://nest.blyx-lang.space/packages/month_span_days.html) · [Release](https://github.com/Rahulchaube1/blyx-month-span-days/releases/tag/v0.1.1) |
+| [Quarter Index](https://github.com/Rahulchaube1/blyx-quarter-index) | Map a calendar month to a one-based fiscal quarter for a configurable starting month. | [Nest](https://nest.blyx-lang.space/packages/quarter_index.html) · [Release](https://github.com/Rahulchaube1/blyx-quarter-index/releases/tag/v0.1.1) |
+| [Next Cadence](https://github.com/Rahulchaube1/blyx-next-cadence) | Find the first cadence tick at or after a time, anchored to an initial tick. Period must be positive. | [Nest](https://nest.blyx-lang.space/packages/next_cadence.html) · [Release](https://github.com/Rahulchaube1/blyx-next-cadence/releases/tag/v0.1.1) |
+| [Slot Conflict Count](https://github.com/Rahulchaube1/blyx-slot-conflict-count) | Count half-open reservations overlapping a proposed half-open time slot. Ignore empty reservations. | [Nest](https://nest.blyx-lang.space/packages/slot_conflict_count.html) · [Release](https://github.com/Rahulchaube1/blyx-slot-conflict-count/releases/tag/v0.1.1) |
+| [First Free Gap](https://github.com/Rahulchaube1/blyx-first-free-gap) | Find the first start time that fits a duration past sorted, possibly overlapping reservations. Ignore empty reservations. | [Nest](https://nest.blyx-lang.space/packages/first_free_gap.html) · [Release](https://github.com/Rahulchaube1/blyx-first-free-gap/releases/tag/v0.1.1) |
+| [Clock Unwrap](https://github.com/Rahulchaube1/blyx-clock-unwrap) | Convert a wrapped time-of-day to the earliest absolute minute at or after a reference minute, using a fixed 1440-minute day. | [Nest](https://nest.blyx-lang.space/packages/clock_unwrap.html) · [Release](https://github.com/Rahulchaube1/blyx-clock-unwrap/releases/tag/v0.1.1) |
+| [Session Count](https://github.com/Rahulchaube1/blyx-session-count) | Count activity sessions in a sorted event timeline. A gap strictly greater than the timeout starts a new session. | [Nest](https://nest.blyx-lang.space/packages/session_count.html) · [Release](https://github.com/Rahulchaube1/blyx-session-count/releases/tag/v0.1.1) |
+| [Coverage Minutes](https://github.com/Rahulchaube1/blyx-coverage-minutes) | Sum occupied minutes over sorted nonoverlapping activity intervals clipped to a reporting window. | [Nest](https://nest.blyx-lang.space/packages/coverage_minutes.html) · [Release](https://github.com/Rahulchaube1/blyx-coverage-minutes/releases/tag/v0.1.1) |
+| [Periodic Overlap](https://github.com/Rahulchaube1/blyx-periodic-overlap) | Measure minutes in a recurring daily window, including windows that cross midnight, within one specified minute-of-day interval. Equal daily endpoints mean an empty window. | [Nest](https://nest.blyx-lang.space/packages/periodic_overlap.html) · [Release](https://github.com/Rahulchaube1/blyx-periodic-overlap/releases/tag/v0.1.1) |
 
 ## Scientific and numerical methods
 
-| Package | Purpose |
-|---|---|
-| [Euclid Gcd](packages/euclid_gcd/README.md) | Find the greatest common divisor of two nonnegative integral measurements using Euclid's remainder algorithm. |
-| [Integer Sqrt](packages/integer_sqrt/README.md) | Return the exact floor of the square root of a nonnegative integer using division-safe binary search. |
-| [Horner Eval](packages/horner_eval/README.md) | Evaluate polynomial coefficients supplied from highest to lowest degree. An empty polynomial evaluates to zero. |
-| [Piecewise Interp](packages/piecewise_interp/README.md) | Linearly interpolate between sorted strictly increasing knots, extending constant values past both ends. Supply matching nonempty arrays. |
-| [Central Slope](packages/central_slope/README.md) | Estimate a centered finite-difference slope at an interior sample of uniformly spaced data. Invalid positions or spacing return zero. |
-| [Simpson Uniform](packages/simpson_uniform/README.md) | Integrate an odd number of at least three equally spaced samples with composite Simpson weights. Invalid grids return zero. |
-| [Dot Kahan](packages/dot_kahan/README.md) | Accumulate a dot product with compensated summation for bounded finite inputs. Mismatched arrays return zero. |
-| [Matrix Diag Sum](packages/matrix_diag_sum/README.md) | Sum the principal diagonal of a rectangular row-major matrix after validating its flattened length. |
-| [Newton Step](packages/newton_step/README.md) | Apply one scalar Newton update to a root estimate with a caller-supplied derivative. Preserve the estimate for a zero derivative. |
-| [Mean Abs Step](packages/mean_abs_step/README.md) | Measure average absolute change between successive readings, yielding zero for a series with fewer than two observations. |
+| Library repository | Purpose | Install and download |
+|---|---|---|
+| [Euclid Gcd](https://github.com/Rahulchaube1/blyx-euclid-gcd) | Find the greatest common divisor of two nonnegative integral measurements using Euclid's remainder algorithm. | [Nest](https://nest.blyx-lang.space/packages/euclid_gcd.html) · [Release](https://github.com/Rahulchaube1/blyx-euclid-gcd/releases/tag/v0.1.1) |
+| [Integer Sqrt](https://github.com/Rahulchaube1/blyx-integer-sqrt) | Return the exact floor of the square root of a nonnegative integer using division-safe binary search. | [Nest](https://nest.blyx-lang.space/packages/integer_sqrt.html) · [Release](https://github.com/Rahulchaube1/blyx-integer-sqrt/releases/tag/v0.1.1) |
+| [Horner Eval](https://github.com/Rahulchaube1/blyx-horner-eval) | Evaluate polynomial coefficients supplied from highest to lowest degree. An empty polynomial evaluates to zero. | [Nest](https://nest.blyx-lang.space/packages/horner_eval.html) · [Release](https://github.com/Rahulchaube1/blyx-horner-eval/releases/tag/v0.1.1) |
+| [Piecewise Interp](https://github.com/Rahulchaube1/blyx-piecewise-interp) | Linearly interpolate between sorted strictly increasing knots, extending constant values past both ends. Supply matching nonempty arrays. | [Nest](https://nest.blyx-lang.space/packages/piecewise_interp.html) · [Release](https://github.com/Rahulchaube1/blyx-piecewise-interp/releases/tag/v0.1.1) |
+| [Central Slope](https://github.com/Rahulchaube1/blyx-central-slope) | Estimate a centered finite-difference slope at an interior sample of uniformly spaced data. Invalid positions or spacing return zero. | [Nest](https://nest.blyx-lang.space/packages/central_slope.html) · [Release](https://github.com/Rahulchaube1/blyx-central-slope/releases/tag/v0.1.1) |
+| [Simpson Uniform](https://github.com/Rahulchaube1/blyx-simpson-uniform) | Integrate an odd number of at least three equally spaced samples with composite Simpson weights. Invalid grids return zero. | [Nest](https://nest.blyx-lang.space/packages/simpson_uniform.html) · [Release](https://github.com/Rahulchaube1/blyx-simpson-uniform/releases/tag/v0.1.1) |
+| [Dot Kahan](https://github.com/Rahulchaube1/blyx-dot-kahan) | Accumulate a dot product with compensated summation for bounded finite inputs. Mismatched arrays return zero. | [Nest](https://nest.blyx-lang.space/packages/dot_kahan.html) · [Release](https://github.com/Rahulchaube1/blyx-dot-kahan/releases/tag/v0.1.1) |
+| [Matrix Diag Sum](https://github.com/Rahulchaube1/blyx-matrix-diag-sum) | Sum the principal diagonal of a rectangular row-major matrix after validating its flattened length. | [Nest](https://nest.blyx-lang.space/packages/matrix_diag_sum.html) · [Release](https://github.com/Rahulchaube1/blyx-matrix-diag-sum/releases/tag/v0.1.1) |
+| [Newton Step](https://github.com/Rahulchaube1/blyx-newton-step) | Apply one scalar Newton update to a root estimate with a caller-supplied derivative. Preserve the estimate for a zero derivative. | [Nest](https://nest.blyx-lang.space/packages/newton_step.html) · [Release](https://github.com/Rahulchaube1/blyx-newton-step/releases/tag/v0.1.1) |
+| [Mean Abs Step](https://github.com/Rahulchaube1/blyx-mean-abs-step) | Measure average absolute change between successive readings, yielding zero for a series with fewer than two observations. | [Nest](https://nest.blyx-lang.space/packages/mean_abs_step.html) · [Release](https://github.com/Rahulchaube1/blyx-mean-abs-step/releases/tag/v0.1.1) |
 
 ## Testing, documents and accessible interfaces
 
-| Package | Purpose |
-|---|---|
-| [Tab Column](packages/tab_column/README.md) | Advance a zero-based text column to the next tab stop for a positive tab width. |
-| [Widow Split](packages/widow_split/README.md) | Choose the largest paragraph prefix that fits while leaving a minimum count on each side. Zero means defer the paragraph to the next page. |
-| [Utf16 Units](packages/utf16_units/README.md) | Count UTF-16 code units for an array of Unicode scalar values and reject malformed scalar values. |
-| [Rle Encoded Pairs](packages/rle_encoded_pairs/README.md) | Count count-value runs required for a bounded run-length encoding, splitting long repeated runs at the configured maximum. |
-| [Sequence Edit Distance](packages/sequence_edit_distance/README.md) | Compute unit-cost Levenshtein distance between two token ID sequences using one dynamic programming row. |
-| [Bracket Depth](packages/bracket_depth/README.md) | Check a stream encoded as plus one for open and minus one for close and return maximum balanced nesting. Reject premature closes and unfinished groups. |
-| [Test Streak](packages/test_streak/README.md) | Find the longest consecutive run of failures in test results encoded as zero for pass and one for failure. |
-| [Test Flips](packages/test_flips/README.md) | Count observed pass-to-fail or fail-to-pass transitions across reruns of one test. Reject nonbinary results. |
-| [Assert Close Count](packages/assert_close_count/README.md) | Count coordinate deviations exceeding an absolute plus relative reference tolerance. Reject unequal vectors or negative tolerances. |
-| [Focus Next Enabled](packages/focus_next_enabled/README.md) | Return the next enabled control index in a circular tab order. Return minus one when every control is disabled or the starting index is invalid. |
+| Library repository | Purpose | Install and download |
+|---|---|---|
+| [Tab Column](https://github.com/Rahulchaube1/blyx-tab-column) | Advance a zero-based text column to the next tab stop for a positive tab width. | [Nest](https://nest.blyx-lang.space/packages/tab_column.html) · [Release](https://github.com/Rahulchaube1/blyx-tab-column/releases/tag/v0.1.1) |
+| [Widow Split](https://github.com/Rahulchaube1/blyx-widow-split) | Choose the largest paragraph prefix that fits while leaving a minimum count on each side. Zero means defer the paragraph to the next page. | [Nest](https://nest.blyx-lang.space/packages/widow_split.html) · [Release](https://github.com/Rahulchaube1/blyx-widow-split/releases/tag/v0.1.1) |
+| [Utf16 Units](https://github.com/Rahulchaube1/blyx-utf16-units) | Count UTF-16 code units for an array of Unicode scalar values and reject malformed scalar values. | [Nest](https://nest.blyx-lang.space/packages/utf16_units.html) · [Release](https://github.com/Rahulchaube1/blyx-utf16-units/releases/tag/v0.1.1) |
+| [Rle Encoded Pairs](https://github.com/Rahulchaube1/blyx-rle-encoded-pairs) | Count count-value runs required for a bounded run-length encoding, splitting long repeated runs at the configured maximum. | [Nest](https://nest.blyx-lang.space/packages/rle_encoded_pairs.html) · [Release](https://github.com/Rahulchaube1/blyx-rle-encoded-pairs/releases/tag/v0.1.1) |
+| [Sequence Edit Distance](https://github.com/Rahulchaube1/blyx-sequence-edit-distance) | Compute unit-cost Levenshtein distance between two token ID sequences using one dynamic programming row. | [Nest](https://nest.blyx-lang.space/packages/sequence_edit_distance.html) · [Release](https://github.com/Rahulchaube1/blyx-sequence-edit-distance/releases/tag/v0.1.1) |
+| [Bracket Depth](https://github.com/Rahulchaube1/blyx-bracket-depth) | Check a stream encoded as plus one for open and minus one for close and return maximum balanced nesting. Reject premature closes and unfinished groups. | [Nest](https://nest.blyx-lang.space/packages/bracket_depth.html) · [Release](https://github.com/Rahulchaube1/blyx-bracket-depth/releases/tag/v0.1.1) |
+| [Test Streak](https://github.com/Rahulchaube1/blyx-test-streak) | Find the longest consecutive run of failures in test results encoded as zero for pass and one for failure. | [Nest](https://nest.blyx-lang.space/packages/test_streak.html) · [Release](https://github.com/Rahulchaube1/blyx-test-streak/releases/tag/v0.1.1) |
+| [Test Flips](https://github.com/Rahulchaube1/blyx-test-flips) | Count observed pass-to-fail or fail-to-pass transitions across reruns of one test. Reject nonbinary results. | [Nest](https://nest.blyx-lang.space/packages/test_flips.html) · [Release](https://github.com/Rahulchaube1/blyx-test-flips/releases/tag/v0.1.1) |
+| [Assert Close Count](https://github.com/Rahulchaube1/blyx-assert-close-count) | Count coordinate deviations exceeding an absolute plus relative reference tolerance. Reject unequal vectors or negative tolerances. | [Nest](https://nest.blyx-lang.space/packages/assert_close_count.html) · [Release](https://github.com/Rahulchaube1/blyx-assert-close-count/releases/tag/v0.1.1) |
+| [Focus Next Enabled](https://github.com/Rahulchaube1/blyx-focus-next-enabled) | Return the next enabled control index in a circular tab order. Return minus one when every control is disabled or the starting index is invalid. | [Nest](https://nest.blyx-lang.space/packages/focus_next_enabled.html) · [Release](https://github.com/Rahulchaube1/blyx-focus-next-enabled/releases/tag/v0.1.1) |
