@@ -1,0 +1,5 @@
+use vendor::ordered_subsequence::ordered_subsequence;
+
+fn main() {
+    println!(ordered_subsequence([1,9,2],[1,2]));
+}

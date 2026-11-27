@@ -1,0 +1,3 @@
+[package]
+name = "row_stride_align"
+version = "0.1.0"

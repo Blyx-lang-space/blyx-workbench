@@ -1,0 +1,7 @@
+use vendor::weighted_median_pos::weighted_median_pos;
+
+fn main() {
+    println!(weighted_median_pos([1,3,1]) == 1);
+    println!(weighted_median_pos([1,1]) == 0);
+    println!(weighted_median_pos([0,0]) == -1);
+}

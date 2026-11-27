@@ -1,0 +1,5 @@
+use vendor::row_stride_align::row_stride_align;
+
+fn main() {
+    println!(row_stride_align(3,24,4));
+}

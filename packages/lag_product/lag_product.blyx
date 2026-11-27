@@ -1,0 +1,14 @@
+// Compute the unnormalized autocorrelation sum at a nonnegative integer lag. A missing overlap contributes zero.
+
+pub fn lag_product(samples: vector, lag: i64) -> f64 {
+    if lag<0 {
+        return 0.0;
+    }
+    let mut i = lag;
+    let mut total = 0.0;
+    while i<len(samples) {
+        total += at(samples,i)*at(samples,i-lag);
+        i += 1;
+    }
+    total
+}

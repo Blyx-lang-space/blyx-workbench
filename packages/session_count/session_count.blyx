@@ -1,0 +1,23 @@
+// Count activity sessions in a sorted event timeline. A gap strictly greater than the timeout starts a new session.
+
+pub fn session_count(times: vector, timeout: f64) -> i64 {
+    if timeout<0.0 {
+        return -1;
+    }
+    if len(times)==0 {
+        return 0;
+    }
+    let mut sessions = 1;
+    let mut i = 1;
+    while i<len(times) {
+        let d = at(times,i)-at(times,i-1);
+        if d<0.0 {
+            return -1;
+        }
+        if d>timeout {
+            sessions += 1;
+        }
+        i += 1;
+    }
+    sessions
+}

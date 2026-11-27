@@ -1,0 +1,10 @@
+use vendor::fir_point::fir_point;
+
+fn main() {
+    let difference_0 = fir_point([2,4,6],[1,2],2) - (14.0);
+    println!(difference_0 >= -0.000000001 && difference_0 <= 0.000000001);
+    let difference_1 = fir_point([2,4],[1,2],0) - (2.0);
+    println!(difference_1 >= -0.000000001 && difference_1 <= 0.000000001);
+    let difference_2 = fir_point([],[1],0) - (0.0);
+    println!(difference_2 >= -0.000000001 && difference_2 <= 0.000000001);
+}

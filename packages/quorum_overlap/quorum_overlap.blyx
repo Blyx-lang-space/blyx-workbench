@@ -1,0 +1,12 @@
+// Calculate the minimum overlap between two successful quorum sets in a universe of distinct nodes.
+
+pub fn quorum_overlap(nodes: i64, readers: i64, writers: i64) -> i64 {
+    if nodes <= 0 || readers<0 || writers<0 || readers>nodes || writers>nodes {
+        return -1;
+    }
+    let overlap = readers+writers-nodes;
+    if overlap<0 {
+        return 0;
+    }
+    overlap
+}

@@ -1,0 +1,9 @@
+// Calculate padded scanline storage in bytes for a packed pixel format at a byte alignment.
+
+pub fn row_stride_align(pixels: i64, bits_per_pixel: i64, alignment: i64) -> i64 {
+    if pixels<0 || bits_per_pixel <= 0 || alignment <= 0 {
+        return -1;
+    }
+    let bytes = (pixels*bits_per_pixel+7)/8;
+    ((bytes+alignment-1)/alignment)*alignment
+}

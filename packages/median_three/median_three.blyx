@@ -1,0 +1,11 @@
+// Remove isolated impulses from a three-sample window by selecting its median, including ties.
+
+pub fn median_three(first: f64, middle: f64, last: f64) -> f64 {
+    if first <= middle && middle <= last || last <= middle && middle <= first {
+        return middle;
+    }
+    if middle <= first && first <= last || last <= first && first <= middle {
+        return first;
+    }
+    last
+}

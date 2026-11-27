@@ -1,0 +1,21 @@
+// Count the multiset intersection of two sorted vectors while honoring repeated keys on both sides.
+
+pub fn sorted_overlap_count(left: vector, right: vector) -> i64 {
+    let mut i = 0;
+    let mut j = 0;
+    let mut total = 0;
+    while i<len(left) && j<len(right) {
+        if at(left,i)<at(right,j) {
+            i += 1;
+        } else {
+            if at(left,i)>at(right,j) {
+                j += 1;
+            } else {
+                total += 1;
+                i += 1;
+                j += 1;
+            }
+        }
+    }
+    total
+}

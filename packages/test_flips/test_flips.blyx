@@ -1,0 +1,17 @@
+// Count observed pass-to-fail or fail-to-pass transitions across reruns of one test. Reject nonbinary results.
+
+pub fn test_flips(outcomes: vector) -> i64 {
+    let mut flips = 0;
+    let mut i = 0;
+    while i<len(outcomes) {
+        let v = at(outcomes,i);
+        if v != 0.0 && v != 1.0 {
+            return -1;
+        }
+        if i>0 && v != at(outcomes,i-1) {
+            flips += 1;
+        }
+        i += 1;
+    }
+    flips
+}

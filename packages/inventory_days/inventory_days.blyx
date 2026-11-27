@@ -1,0 +1,21 @@
+// Find the first demand period that cannot be filled from current stock. Return the number of fully served periods.
+
+pub fn inventory_days(stock: f64, demand: vector) -> i64 {
+    if stock<0.0 {
+        return -1;
+    }
+    let mut remaining = stock;
+    let mut i = 0;
+    while i<len(demand) {
+        let need = at(demand,i);
+        if need<0.0 {
+            return -1;
+        }
+        if need>remaining {
+            return i;
+        }
+        remaining -= need;
+        i += 1;
+    }
+    i
+}

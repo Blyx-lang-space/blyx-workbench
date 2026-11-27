@@ -1,0 +1,5 @@
+use vendor::positive_rank_auc::positive_rank_auc;
+
+fn main() {
+    println!(positive_rank_auc([1,0],[4,4]));
+}

@@ -1,0 +1,17 @@
+// Compute Fletcher-16 on byte values modulo 255. Invalid byte input returns minus one.
+
+pub fn fletcher16_bytes(bytes: vector) -> f64 {
+    let mut a = 0.0;
+    let mut b = 0.0;
+    let mut i = 0;
+    while i<len(bytes) {
+        let x = at(bytes,i);
+        if x<0.0 || x>255.0 || x%1.0 != 0.0 {
+            return -1.0;
+        }
+        a = (a+x)%255.0;
+        b = (b+a)%255.0;
+        i += 1;
+    }
+    b*256.0+a
+}

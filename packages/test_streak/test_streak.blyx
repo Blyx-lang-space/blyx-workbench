@@ -1,0 +1,23 @@
+// Find the longest consecutive run of failures in test results encoded as zero for pass and one for failure.
+
+pub fn test_streak(outcomes: vector) -> i64 {
+    let mut current = 0;
+    let mut longest = 0;
+    let mut i = 0;
+    while i<len(outcomes) {
+        let v = at(outcomes,i);
+        if v == 1.0 {
+            current += 1;
+            if current>longest {
+                longest = current;
+            }
+        } else {
+            if v != 0.0 {
+                return -1;
+            }
+            current = 0;
+        }
+        i += 1;
+    }
+    longest
+}

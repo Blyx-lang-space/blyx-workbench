@@ -1,0 +1,7 @@
+use vendor::isotonic_breaks::isotonic_breaks;
+
+fn main() {
+    println!(isotonic_breaks([1,0,3,2],0.0) == 2);
+    println!(isotonic_breaks([1,0,3,2],1.0) == 0);
+    println!(isotonic_breaks([],-1.0) == -1);
+}

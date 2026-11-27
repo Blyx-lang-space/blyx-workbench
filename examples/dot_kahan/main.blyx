@@ -1,0 +1,5 @@
+use vendor::dot_kahan::dot_kahan;
+
+fn main() {
+    println!(dot_kahan([1,2,3],[4,5,6]));
+}

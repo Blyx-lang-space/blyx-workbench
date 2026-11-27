@@ -1,0 +1,5 @@
+use vendor::ring_occupancy::ring_occupancy;
+
+fn main() {
+    println!(ring_occupancy(6,2,8));
+}

@@ -1,0 +1,5 @@
+use vendor::residual_bias::residual_bias;
+
+fn main() {
+    println!(residual_bias([2,4],[3,7]));
+}

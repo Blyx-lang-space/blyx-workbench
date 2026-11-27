@@ -1,0 +1,12 @@
+// Compute spare slots in the final shipping case when a nonnegative order is packed into equal-size cases.
+
+pub fn unit_pack_waste(quantity: i64, case_size: i64) -> i64 {
+    if quantity<0 || case_size <= 0 {
+        return -1;
+    }
+    let used = quantity%case_size;
+    if used == 0 {
+        return 0;
+    }
+    case_size-used
+}

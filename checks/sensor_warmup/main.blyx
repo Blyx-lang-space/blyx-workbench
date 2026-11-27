@@ -1,0 +1,33 @@
+use std::cli;
+use vendor::sensor_warmup::sensor_warmup;
+
+fn main() {
+    let mut state = sensor_warmup_start();
+    state = sensor_warmup_step(state, "power", 2.0);
+    println!(sensor_warmup_command(state));
+    state = sensor_warmup_step(state, "sample", 33.0);
+    println!(sensor_warmup_command(state));
+    state = sensor_warmup_step(state, "sample", 35.0);
+    println!(sensor_warmup_command(state));
+    state = sensor_warmup_step(state, "sample", 36.0);
+    println!(sensor_warmup_command(state));
+    println!(len(sensor_warmup_step([], "bad", 0.0)));
+    println!(sensor_warmup_command(sensor_warmup_step(sensor_warmup_start(), "unrecognized", 0.0)));
+    println!(len(sensor_warmup_replay(args_new(), [1])));
+    let mut events = args_new();
+    events = args_push(events, "power");
+    events = args_push(events, "sample");
+    events = args_push(events, "sample");
+    events = args_push(events, "sample");
+    println!(sensor_warmup_command(sensor_warmup_replay(events, [2, 33, 35, 36])));
+    let branch_0 = sensor_warmup_step([0, 0, 0], "power", 1.0);
+    println!(at(branch_0, 0) == 1.0 && at(branch_0, 1) == 1.0 && sensor_warmup_command(branch_0) == "discard_initial");
+    let branch_1 = sensor_warmup_step([1, 2, 0], "sample", 0.0);
+    println!(at(branch_1, 0) == 1.0 && at(branch_1, 1) == 1.0 && sensor_warmup_command(branch_1) == "discard_sample");
+    let branch_2 = sensor_warmup_step([1, 1, 0], "sample", 0.0);
+    println!(at(branch_2, 0) == 2.0 && at(branch_2, 1) == 0.0 && sensor_warmup_command(branch_2) == "signal_ready");
+    let branch_3 = sensor_warmup_step([2, 0, 0], "sample", 0.0);
+    println!(at(branch_3, 0) == 2.0 && at(branch_3, 1) == 0.0 && sensor_warmup_command(branch_3) == "store_sample");
+    let branch_4 = sensor_warmup_step([2, 0, 0], "reset", 1.0);
+    println!(at(branch_4, 0) == 1.0 && at(branch_4, 1) == 1.0 && sensor_warmup_command(branch_4) == "discard_initial");
+}

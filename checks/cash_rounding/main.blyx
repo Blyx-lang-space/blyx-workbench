@@ -1,0 +1,7 @@
+use vendor::cash_rounding::cash_rounding;
+
+fn main() {
+    println!(cash_rounding(103,5) == 105);
+    println!(cash_rounding(102,5) == 100);
+    println!(cash_rounding(3,2) == 4);
+}

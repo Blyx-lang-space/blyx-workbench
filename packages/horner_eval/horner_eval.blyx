@@ -1,0 +1,11 @@
+// Evaluate polynomial coefficients supplied from highest to lowest degree. An empty polynomial evaluates to zero.
+
+pub fn horner_eval(coefficients: vector, x: f64) -> f64 {
+    let mut acc = 0.0;
+    let mut i = 0;
+    while i<len(coefficients) {
+        acc = acc*x+at(coefficients,i);
+        i += 1;
+    }
+    acc
+}

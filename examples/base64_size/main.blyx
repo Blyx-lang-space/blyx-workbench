@@ -1,0 +1,5 @@
+use vendor::base64_size::base64_size;
+
+fn main() {
+    println!(base64_size(4));
+}

@@ -1,0 +1,7 @@
+use vendor::inventory_days::inventory_days;
+
+fn main() {
+    println!(inventory_days(7.0,[3,4,1]) == 2);
+    println!(inventory_days(0.0,[0,1]) == 1);
+    println!(inventory_days(2.0,[]) == 0);
+}

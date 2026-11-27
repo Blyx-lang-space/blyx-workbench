@@ -1,0 +1,10 @@
+use vendor::central_slope::central_slope;
+
+fn main() {
+    let difference_0 = central_slope([0,1,4],1,1.0) - (2.0);
+    println!(difference_0 >= -0.000000001 && difference_0 <= 0.000000001);
+    let difference_1 = central_slope([0,3,6],1,3.0) - (1.0);
+    println!(difference_1 >= -0.000000001 && difference_1 <= 0.000000001);
+    let difference_2 = central_slope([1],0,1.0) - (0.0);
+    println!(difference_2 >= -0.000000001 && difference_2 <= 0.000000001);
+}

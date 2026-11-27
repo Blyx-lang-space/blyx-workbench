@@ -1,0 +1,16 @@
+// Return the next enabled control index in a circular tab order. Return minus one when every control is disabled or the starting index is invalid.
+
+pub fn focus_next_enabled(enabled: vector, current: i64) -> i64 {
+    if current<0 || current >= len(enabled) {
+        return -1;
+    }
+    let mut step = 1;
+    while step <= len(enabled) {
+        let target = (current+step)%len(enabled);
+        if at(enabled,target)>0.0 {
+            return target;
+        }
+        step += 1;
+    }
+    return -1;
+}

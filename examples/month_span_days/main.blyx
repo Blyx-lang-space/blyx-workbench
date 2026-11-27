@@ -1,0 +1,5 @@
+use vendor::month_span_days::month_span_days;
+
+fn main() {
+    println!(month_span_days(2000,2));
+}

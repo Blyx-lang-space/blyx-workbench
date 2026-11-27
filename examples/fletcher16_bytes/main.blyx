@@ -1,0 +1,5 @@
+use vendor::fletcher16_bytes::fletcher16_bytes;
+
+fn main() {
+    println!(fletcher16_bytes([1,2,3]));
+}

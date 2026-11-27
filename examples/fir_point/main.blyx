@@ -1,0 +1,5 @@
+use vendor::fir_point::fir_point;
+
+fn main() {
+    println!(fir_point([2,4,6],[1,2],2));
+}

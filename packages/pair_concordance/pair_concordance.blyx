@@ -1,0 +1,24 @@
+// Count concordant minus discordant unordered pairs for two ranked measurements. Ties contribute zero.
+
+pub fn pair_concordance(left: vector, right: vector) -> i64 {
+    if len(left)!=len(right) {
+        return 0;
+    }
+    let mut score = 0;
+    let mut i = 0;
+    while i<len(left) {
+        let mut j = 0;
+        while j<i {
+            let product = (at(left,i)-at(left,j))*(at(right,i)-at(right,j));
+            if product>0.0 {
+                score += 1;
+            }
+            if product<0.0 {
+                score -= 1;
+            }
+            j += 1;
+        }
+        i += 1;
+    }
+    score
+}

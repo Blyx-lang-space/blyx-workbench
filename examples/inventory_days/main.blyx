@@ -1,0 +1,5 @@
+use vendor::inventory_days::inventory_days;
+
+fn main() {
+    println!(inventory_days(7.0,[3,4,1]));
+}

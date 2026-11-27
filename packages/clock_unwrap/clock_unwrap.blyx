@@ -1,0 +1,12 @@
+// Convert a wrapped time-of-day to the earliest absolute minute at or after a reference minute, using a fixed 1440-minute day.
+
+pub fn clock_unwrap(reference: i64, minute: i64) -> i64 {
+    if reference<0 || minute<0 || minute >= 1440 {
+        return -1;
+    }
+    let base = reference-reference%1440+minute;
+    if base<reference {
+        return base+1440;
+    }
+    base
+}

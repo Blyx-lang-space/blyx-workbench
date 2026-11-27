@@ -1,0 +1,15 @@
+// Find the first container with remaining capacity for a nonnegative item. Return minus one if no container fits.
+
+pub fn bin_first_fit(remaining: vector, item: f64) -> i64 {
+    if item<0.0 {
+        return -1;
+    }
+    let mut i = 0;
+    while i<len(remaining) {
+        if at(remaining,i)>=item {
+            return i;
+        }
+        i += 1;
+    }
+    return -1;
+}

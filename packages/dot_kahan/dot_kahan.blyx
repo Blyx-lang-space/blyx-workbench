@@ -1,0 +1,18 @@
+// Accumulate a dot product with compensated summation for bounded finite inputs. Mismatched arrays return zero.
+
+pub fn dot_kahan(left: vector, right: vector) -> f64 {
+    if len(left)!=len(right) {
+        return 0.0;
+    }
+    let mut total = 0.0;
+    let mut correction = 0.0;
+    let mut i = 0;
+    while i<len(left) {
+        let value = at(left,i)*at(right,i)-correction;
+        let next = total+value;
+        correction = (next-total)-value;
+        total = next;
+        i += 1;
+    }
+    total
+}

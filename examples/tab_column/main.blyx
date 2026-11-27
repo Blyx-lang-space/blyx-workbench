@@ -1,0 +1,5 @@
+use vendor::tab_column::tab_column;
+
+fn main() {
+    println!(tab_column(4,4));
+}

@@ -1,0 +1,15 @@
+// Measure signed mean prediction minus target for paired samples. An empty batch or mismatched lengths produces zero.
+
+pub fn residual_bias(actual: vector, predicted: vector) -> f64 {
+    if len(actual)!=len(predicted) || len(actual)==0 {
+        return 0.0;
+    }
+    let mut mean = 0.0;
+    let mut i = 0;
+    while i<len(actual) {
+        let error = at(predicted,i)-at(actual,i);
+        mean += (error-mean)/at([i+1],0);
+        i += 1;
+    }
+    mean
+}

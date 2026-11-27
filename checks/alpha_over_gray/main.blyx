@@ -1,0 +1,7 @@
+use vendor::alpha_over_gray::alpha_over_gray;
+
+fn main() {
+    println!(alpha_over_gray(255,0,128) == 128);
+    println!(alpha_over_gray(200,33,0) == 33);
+    println!(alpha_over_gray(0,0,256) == -1);
+}

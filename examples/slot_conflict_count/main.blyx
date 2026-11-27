@@ -1,0 +1,5 @@
+use vendor::slot_conflict_count::slot_conflict_count;
+
+fn main() {
+    println!(slot_conflict_count([0,5,8],[5,7,9],5.0,8.0));
+}

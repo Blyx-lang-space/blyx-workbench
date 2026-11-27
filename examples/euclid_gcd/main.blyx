@@ -1,0 +1,5 @@
+use vendor::euclid_gcd::euclid_gcd;
+
+fn main() {
+    println!(euclid_gcd(84,30));
+}

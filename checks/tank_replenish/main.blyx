@@ -1,0 +1,35 @@
+use std::cli;
+use vendor::tank_replenish::tank_replenish;
+
+fn main() {
+    let mut state = tank_replenish_start();
+    state = tank_replenish_step(state, "low", 4.0);
+    println!(tank_replenish_command(state));
+    state = tank_replenish_step(state, "level", 3.0);
+    println!(tank_replenish_command(state));
+    state = tank_replenish_step(state, "level", 2.0);
+    println!(tank_replenish_command(state));
+    state = tank_replenish_step(state, "level", 6.0);
+    println!(tank_replenish_command(state));
+    println!(len(tank_replenish_step([], "bad", 0.0)));
+    println!(tank_replenish_command(tank_replenish_step(tank_replenish_start(), "unrecognized", 0.0)));
+    println!(len(tank_replenish_replay(args_new(), [1])));
+    let mut events = args_new();
+    events = args_push(events, "low");
+    events = args_push(events, "level");
+    events = args_push(events, "level");
+    events = args_push(events, "level");
+    println!(tank_replenish_command(tank_replenish_replay(events, [4, 3, 2, 6])));
+    let branch_0 = tank_replenish_step([0, 0, 0], "low", 1.0);
+    println!(at(branch_0, 0) == 1.0 && at(branch_0, 1) == 1.0 && tank_replenish_command(branch_0) == "set_low_mark");
+    let branch_1 = tank_replenish_step([1, 1, 0], "level", 0.0);
+    println!(at(branch_1, 0) == 2.0 && at(branch_1, 1) == 1.0 && tank_replenish_command(branch_1) == "place_refill");
+    let branch_2 = tank_replenish_step([1, 0, 0], "level", 0.0);
+    println!(at(branch_2, 0) == 1.0 && at(branch_2, 1) == 0.0 && tank_replenish_command(branch_2) == "record_level");
+    let branch_3 = tank_replenish_step([2, 1, 0], "level", 0.0);
+    println!(at(branch_3, 0) == 2.0 && at(branch_3, 1) == 1.0 && tank_replenish_command(branch_3) == "await_delivery");
+    let branch_4 = tank_replenish_step([2, 0, 0], "level", 0.0);
+    println!(at(branch_4, 0) == 1.0 && at(branch_4, 1) == 0.0 && tank_replenish_command(branch_4) == "close_refill");
+    let branch_5 = tank_replenish_step([2, 0, 0], "cancel", 0.0);
+    println!(at(branch_5, 0) == 1.0 && at(branch_5, 1) == 0.0 && tank_replenish_command(branch_5) == "cancel_refill");
+}

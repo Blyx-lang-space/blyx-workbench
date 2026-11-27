@@ -1,0 +1,5 @@
+use vendor::balance_index::balance_index;
+
+fn main() {
+    println!(balance_index([1,7,3,6,5,6]));
+}

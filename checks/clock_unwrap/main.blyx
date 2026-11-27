@@ -1,0 +1,7 @@
+use vendor::clock_unwrap::clock_unwrap;
+
+fn main() {
+    println!(clock_unwrap(1430,10) == 1450);
+    println!(clock_unwrap(30,40) == 40);
+    println!(clock_unwrap(0,1440) == -1);
+}

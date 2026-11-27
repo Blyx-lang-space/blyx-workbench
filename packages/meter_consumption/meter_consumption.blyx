@@ -1,0 +1,11 @@
+// Compute consumption between two readings on a wrapping meter, assuming at most one wrap. Modulus is one beyond the largest reading.
+
+pub fn meter_consumption(previous: i64, current: i64, modulus: i64) -> i64 {
+    if modulus <= 0 || previous<0 || current<0 || previous >= modulus || current >= modulus {
+        return -1;
+    }
+    if current >= previous {
+        return current-previous;
+    }
+    modulus-previous+current
+}

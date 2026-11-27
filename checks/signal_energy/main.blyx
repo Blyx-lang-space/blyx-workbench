@@ -1,0 +1,10 @@
+use vendor::signal_energy::signal_energy;
+
+fn main() {
+    let difference_0 = signal_energy([3,-4]) - (25.0);
+    println!(difference_0 >= -0.000000001 && difference_0 <= 0.000000001);
+    let difference_1 = signal_energy([]) - (0.0);
+    println!(difference_1 >= -0.000000001 && difference_1 <= 0.000000001);
+    let difference_2 = signal_energy([0,0]) - (0.0);
+    println!(difference_2 >= -0.000000001 && difference_2 <= 0.000000001);
+}

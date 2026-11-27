@@ -1,0 +1,2532 @@
+[
+  {
+    "slug": "edition_review",
+    "title": "Edition Review",
+    "description": "Keep editorial approval tied to the submitted revision even when an author edits during review.",
+    "kind": "framework",
+    "group": "Publishing and collaboration",
+    "replay": [
+      "submit",
+      "3",
+      "revise",
+      "4",
+      "approve",
+      "4",
+      "publish",
+      "4"
+    ]
+  },
+  {
+    "slug": "embargo_clock",
+    "title": "Embargo Clock",
+    "description": "Release an embargoed story only after its scheduled timestamp and support postponement.",
+    "kind": "framework",
+    "group": "Publishing and collaboration",
+    "replay": [
+      "schedule",
+      "60",
+      "tick",
+      "55",
+      "postpone",
+      "80",
+      "tick",
+      "80"
+    ]
+  },
+  {
+    "slug": "locale_bundle",
+    "title": "Locale Bundle",
+    "description": "Collect a declared number of translated segments and hold publication while segments remain.",
+    "kind": "framework",
+    "group": "Publishing and collaboration",
+    "replay": [
+      "declare",
+      "4",
+      "deliver",
+      "1",
+      "deliver",
+      "3",
+      "publish",
+      "0"
+    ]
+  },
+  {
+    "slug": "alias_cutover",
+    "title": "Alias Cutover",
+    "description": "Keep a canonical URL active until the replacement target passes a probe for the same revision.",
+    "kind": "framework",
+    "group": "Publishing and collaboration",
+    "replay": [
+      "propose",
+      "9",
+      "passed",
+      "9",
+      "switch",
+      "9",
+      "rollback",
+      "9"
+    ]
+  },
+  {
+    "slug": "comment_appeals",
+    "title": "Comment Appeals",
+    "description": "Preserve a moderation case ID across hiding, appeal, review and restoration.",
+    "kind": "framework",
+    "group": "Publishing and collaboration",
+    "replay": [
+      "flag",
+      "71",
+      "hide",
+      "71",
+      "appeal",
+      "71",
+      "reverse",
+      "71"
+    ]
+  },
+  {
+    "slug": "edit_lease",
+    "title": "Edit Lease",
+    "description": "Control an exclusive editing window with renewal, expiry and explicit release using logical timestamps.",
+    "kind": "framework",
+    "group": "Publishing and collaboration",
+    "replay": [
+      "acquire",
+      "10",
+      "renew",
+      "20",
+      "clock",
+      "20"
+    ]
+  },
+  {
+    "slug": "newsletter_proof",
+    "title": "Newsletter Proof",
+    "description": "Invalidate a newsletter proof after a revision and bind the send request to the approved proof.",
+    "kind": "framework",
+    "group": "Publishing and collaboration",
+    "replay": [
+      "render",
+      "1",
+      "confirm",
+      "1",
+      "edit",
+      "2",
+      "confirm",
+      "2",
+      "dispatch",
+      "2"
+    ]
+  },
+  {
+    "slug": "media_rights",
+    "title": "Media Rights",
+    "description": "Track the expiry of a licensed asset and direct the host to withdraw an expired public copy.",
+    "kind": "framework",
+    "group": "Publishing and collaboration",
+    "replay": [
+      "license",
+      "50",
+      "publish",
+      "49",
+      "clock",
+      "50",
+      "license",
+      "60"
+    ]
+  },
+  {
+    "slug": "chapter_lock",
+    "title": "Chapter Lock",
+    "description": "Prevent a book export from racing a new chapter edit by sealing a numbered manuscript snapshot.",
+    "kind": "framework",
+    "group": "Publishing and collaboration",
+    "replay": [
+      "edit",
+      "2",
+      "seal",
+      "2",
+      "export",
+      "2",
+      "finish",
+      "2"
+    ]
+  },
+  {
+    "slug": "caption_review",
+    "title": "Caption Review",
+    "description": "Track outstanding subtitle corrections and return a corrected track for listening approval.",
+    "kind": "framework",
+    "group": "Publishing and collaboration",
+    "replay": [
+      "report",
+      "5",
+      "correct",
+      "2",
+      "correct",
+      "3",
+      "report",
+      "1",
+      "correct",
+      "1",
+      "approve",
+      "0"
+    ]
+  },
+  {
+    "slug": "cart_reserve",
+    "title": "Cart Reserve",
+    "description": "Reserve a fixed cart quantity, release unneeded units and commit the exact remainder.",
+    "kind": "framework",
+    "group": "Commerce and fulfillment",
+    "replay": [
+      "reserve",
+      "8",
+      "release",
+      "3",
+      "checkout",
+      "5"
+    ]
+  },
+  {
+    "slug": "split_tender",
+    "title": "Split Tender",
+    "description": "Collect installments in minor units and prevent capture above the outstanding order balance.",
+    "kind": "framework",
+    "group": "Commerce and fulfillment",
+    "replay": [
+      "invoice",
+      "100",
+      "pay",
+      "30",
+      "pay",
+      "70"
+    ]
+  },
+  {
+    "slug": "return_triage",
+    "title": "Return Triage",
+    "description": "Route inspected returns to stock, repair, or disposal while preserving the return authorization ID.",
+    "kind": "framework",
+    "group": "Commerce and fulfillment",
+    "replay": [
+      "authorize",
+      "9",
+      "receive",
+      "9",
+      "grade",
+      "1",
+      "complete",
+      "9"
+    ]
+  },
+  {
+    "slug": "parcel_claim",
+    "title": "Parcel Claim",
+    "description": "Hold a lost-parcel claim during carrier investigation and cancel compensation when delivery wins the race.",
+    "kind": "framework",
+    "group": "Commerce and fulfillment",
+    "replay": [
+      "missing",
+      "5",
+      "lost",
+      "5",
+      "delivered",
+      "5"
+    ]
+  },
+  {
+    "slug": "auction_close",
+    "title": "Auction Close",
+    "description": "Drive a single-item ascending auction with a reserve, strictly increasing bids and a settlement handoff.",
+    "kind": "framework",
+    "group": "Commerce and fulfillment",
+    "replay": [
+      "open",
+      "20",
+      "bid",
+      "20",
+      "bid",
+      "23",
+      "close",
+      "0",
+      "paid",
+      "23"
+    ]
+  },
+  {
+    "slug": "gift_balance",
+    "title": "Gift Balance",
+    "description": "Redeem a prepaid balance multiple times, decline overdrafts, and close an exhausted card.",
+    "kind": "framework",
+    "group": "Commerce and fulfillment",
+    "replay": [
+      "issue",
+      "30",
+      "redeem",
+      "11",
+      "freeze",
+      "0",
+      "resume",
+      "0",
+      "redeem",
+      "19"
+    ]
+  },
+  {
+    "slug": "backorder_fill",
+    "title": "Backorder Fill",
+    "description": "Release a backordered line only after cumulative inbound receipts satisfy its shortage.",
+    "kind": "framework",
+    "group": "Commerce and fulfillment",
+    "replay": [
+      "shortage",
+      "9",
+      "receive",
+      "3",
+      "receive",
+      "8",
+      "ship",
+      "0"
+    ]
+  },
+  {
+    "slug": "coupon_pool",
+    "title": "Coupon Pool",
+    "description": "Manage a finite campaign redemption pool with replenishment and explicit suspension.",
+    "kind": "framework",
+    "group": "Commerce and fulfillment",
+    "replay": [
+      "launch",
+      "3",
+      "pause",
+      "0",
+      "resume",
+      "0",
+      "redeem",
+      "3",
+      "refill",
+      "2"
+    ]
+  },
+  {
+    "slug": "subscription_grace",
+    "title": "Subscription Grace",
+    "description": "Control renewal, grace-period expiration and reactivation by comparing absolute billing deadlines.",
+    "kind": "framework",
+    "group": "Commerce and fulfillment",
+    "replay": [
+      "start",
+      "30",
+      "unpaid",
+      "30",
+      "extend",
+      "37",
+      "clock",
+      "37",
+      "renew",
+      "65"
+    ]
+  },
+  {
+    "slug": "exchange_stock",
+    "title": "Exchange Stock",
+    "description": "Keep a replacement item reserved until receipt of the matching returned item.",
+    "kind": "framework",
+    "group": "Commerce and fulfillment",
+    "replay": [
+      "request",
+      "42",
+      "reserved",
+      "42",
+      "received",
+      "42",
+      "shipped",
+      "42"
+    ]
+  },
+  {
+    "slug": "outbox_delivery",
+    "title": "Outbox Delivery",
+    "description": "Coordinate durable outbox insertion, delivery and acknowledgement with a stable message ID.",
+    "kind": "framework",
+    "group": "Data systems and queues",
+    "replay": [
+      "enqueue",
+      "4",
+      "commit",
+      "4",
+      "claim",
+      "4",
+      "retry",
+      "4",
+      "claim",
+      "4",
+      "ack",
+      "4"
+    ]
+  },
+  {
+    "slug": "savepoint_batch",
+    "title": "Savepoint Batch",
+    "description": "Control a nested transaction using a savepoint depth and reject outer commit before nested scopes close.",
+    "kind": "framework",
+    "group": "Data systems and queues",
+    "replay": [
+      "begin",
+      "0",
+      "save",
+      "0",
+      "rewind",
+      "0",
+      "commit",
+      "0"
+    ]
+  },
+  {
+    "slug": "schema_shadow",
+    "title": "Schema Shadow",
+    "description": "Protect a shadow-table cutover until the declared row backfill and an explicit consistency check finish.",
+    "kind": "framework",
+    "group": "Data systems and queues",
+    "replay": [
+      "stage",
+      "4",
+      "copied",
+      "4",
+      "mismatch",
+      "2",
+      "copied",
+      "2",
+      "match",
+      "0",
+      "switch",
+      "0"
+    ]
+  },
+  {
+    "slug": "stream_watermark",
+    "title": "Stream Watermark",
+    "description": "Advance an event-time watermark monotonically and route late arrivals for correction.",
+    "kind": "framework",
+    "group": "Data systems and queues",
+    "replay": [
+      "begin",
+      "10",
+      "record",
+      "8",
+      "record",
+      "10",
+      "advance",
+      "12",
+      "stop",
+      "0"
+    ]
+  },
+  {
+    "slug": "deadletter_replay",
+    "title": "Deadletter Replay",
+    "description": "Replay a dead-letter batch with an explicit per-message attempt budget and manual escalation.",
+    "kind": "framework",
+    "group": "Data systems and queues",
+    "replay": [
+      "inspect",
+      "2",
+      "dispatch",
+      "0",
+      "fail",
+      "0",
+      "dispatch",
+      "0",
+      "fail",
+      "0"
+    ]
+  },
+  {
+    "slug": "snapshot_fence",
+    "title": "Snapshot Fence",
+    "description": "Buffer changes during snapshot export and release the change feed only at a matching snapshot fence.",
+    "kind": "framework",
+    "group": "Data systems and queues",
+    "replay": [
+      "capture",
+      "20",
+      "change",
+      "19",
+      "change",
+      "21",
+      "sealed",
+      "20",
+      "applied",
+      "21"
+    ]
+  },
+  {
+    "slug": "replica_promote",
+    "title": "Replica Promote",
+    "description": "Fence a replica promotion against its required log offset before announcing a new primary.",
+    "kind": "framework",
+    "group": "Data systems and queues",
+    "replay": [
+      "target",
+      "100",
+      "lag",
+      "80",
+      "replayed",
+      "101",
+      "confirmed",
+      "101",
+      "advertise",
+      "101"
+    ]
+  },
+  {
+    "slug": "compaction_swap",
+    "title": "Compaction Swap",
+    "description": "Retain old table segments until the replacement file has the expected record count and readers drain.",
+    "kind": "framework",
+    "group": "Data systems and queues",
+    "replay": [
+      "plan",
+      "9",
+      "finish",
+      "9",
+      "readers",
+      "2",
+      "readers",
+      "0"
+    ]
+  },
+  {
+    "slug": "microbatch_seal",
+    "title": "Microbatch Seal",
+    "description": "Close a microbatch on its target row count or an early flush and release only after sink confirmation.",
+    "kind": "framework",
+    "group": "Data systems and queues",
+    "replay": [
+      "start",
+      "8",
+      "append",
+      "3",
+      "flush",
+      "0",
+      "fail",
+      "0",
+      "ack",
+      "0"
+    ]
+  },
+  {
+    "slug": "segment_roll",
+    "title": "Segment Roll",
+    "description": "Roll bounded log segments without losing the append that triggered rotation.",
+    "kind": "framework",
+    "group": "Data systems and queues",
+    "replay": [
+      "open",
+      "10",
+      "append",
+      "6",
+      "append",
+      "7",
+      "capacity",
+      "10",
+      "close",
+      "0"
+    ]
+  },
+  {
+    "slug": "canary_traffic",
+    "title": "Canary Traffic",
+    "description": "Gate ordered traffic increases on the health of the current rollout percentage.",
+    "kind": "framework",
+    "group": "Reliability and delivery",
+    "replay": [
+      "launch",
+      "5",
+      "healthy",
+      "5",
+      "ramp",
+      "100",
+      "healthy",
+      "100",
+      "finish",
+      "0"
+    ]
+  },
+  {
+    "slug": "breaker_probe",
+    "title": "Breaker Probe",
+    "description": "Open a circuit after a configured number of consecutive failures and admit a single recovery probe.",
+    "kind": "framework",
+    "group": "Reliability and delivery",
+    "replay": [
+      "arm",
+      "2",
+      "failure",
+      "0",
+      "failure",
+      "0",
+      "probe",
+      "0",
+      "success",
+      "2"
+    ]
+  },
+  {
+    "slug": "drain_workers",
+    "title": "Drain Workers",
+    "description": "Stop new admissions before draining the known count of active workers and terminating a deployment.",
+    "kind": "framework",
+    "group": "Reliability and delivery",
+    "replay": [
+      "drain",
+      "3",
+      "finished",
+      "3",
+      "stop",
+      "0"
+    ]
+  },
+  {
+    "slug": "backup_chain",
+    "title": "Backup Chain",
+    "description": "Require a base snapshot and contiguous increments before sealing a restorable backup chain.",
+    "kind": "framework",
+    "group": "Reliability and delivery",
+    "replay": [
+      "base",
+      "4",
+      "verified",
+      "4",
+      "increment",
+      "5",
+      "seal",
+      "5"
+    ]
+  },
+  {
+    "slug": "maintenance_slot",
+    "title": "Maintenance Slot",
+    "description": "Track the maintenance window deadline, prevent late starts and flag overrun on completion.",
+    "kind": "framework",
+    "group": "Reliability and delivery",
+    "replay": [
+      "reserve",
+      "30",
+      "start",
+      "24",
+      "finish",
+      "32"
+    ]
+  },
+  {
+    "slug": "incident_silence",
+    "title": "Incident Silence",
+    "description": "Suppress repeated notifications until a quiet period expires while allowing severity escalation.",
+    "kind": "framework",
+    "group": "Reliability and delivery",
+    "replay": [
+      "silence",
+      "10",
+      "alarm",
+      "8",
+      "critical",
+      "0",
+      "acknowledge",
+      "0",
+      "resolve",
+      "0"
+    ]
+  },
+  {
+    "slug": "artifact_promote",
+    "title": "Artifact Promote",
+    "description": "Promote exactly the artifact digest token that passed staging and block substituted build IDs.",
+    "kind": "framework",
+    "group": "Reliability and delivery",
+    "replay": [
+      "build",
+      "17",
+      "passed",
+      "17",
+      "approve",
+      "17",
+      "promote",
+      "17"
+    ]
+  },
+  {
+    "slug": "mirror_repair",
+    "title": "Mirror Repair",
+    "description": "Schedule missing mirror blocks and disclose availability only after a consistency probe.",
+    "kind": "framework",
+    "group": "Reliability and delivery",
+    "replay": [
+      "missing",
+      "3",
+      "copied",
+      "3",
+      "corrupt",
+      "1",
+      "copied",
+      "1",
+      "clean",
+      "0"
+    ]
+  },
+  {
+    "slug": "reboot_ring",
+    "title": "Reboot Ring",
+    "description": "Admit nodes to a rolling reboot one at a time and wait for each health check before the next node.",
+    "kind": "framework",
+    "group": "Reliability and delivery",
+    "replay": [
+      "plan",
+      "2",
+      "reboot",
+      "0",
+      "healthy",
+      "0",
+      "reboot",
+      "0",
+      "unhealthy",
+      "0",
+      "retry",
+      "0",
+      "healthy",
+      "0"
+    ]
+  },
+  {
+    "slug": "restore_drill",
+    "title": "Restore Drill",
+    "description": "Verify restored row counts and run a read probe before declaring a recovery drill successful.",
+    "kind": "framework",
+    "group": "Reliability and delivery",
+    "replay": [
+      "restore",
+      "7",
+      "count",
+      "7",
+      "good",
+      "0"
+    ]
+  },
+  {
+    "slug": "take_punch",
+    "title": "Take Punch",
+    "description": "Punch a recording in and out on a monotonic sample clock and retain the captured duration.",
+    "kind": "framework",
+    "group": "Audio, images and video",
+    "replay": [
+      "cue",
+      "90",
+      "punch",
+      "100",
+      "out",
+      "130",
+      "keep",
+      "0"
+    ]
+  },
+  {
+    "slug": "silence_gate",
+    "title": "Silence Gate",
+    "description": "Use separate open and close amplitude thresholds to prevent chatter in an audio gate.",
+    "kind": "framework",
+    "group": "Audio, images and video",
+    "replay": [
+      "configure",
+      "10",
+      "sample",
+      "9",
+      "sample",
+      "10",
+      "sample",
+      "6",
+      "sample",
+      "5"
+    ]
+  },
+  {
+    "slug": "video_keycut",
+    "title": "Video Keycut",
+    "description": "Snap a requested cut forward to the next eligible keyframe and preserve the resulting sample boundary.",
+    "kind": "framework",
+    "group": "Audio, images and video",
+    "replay": [
+      "cut",
+      "40",
+      "keyframe",
+      "35",
+      "keyframe",
+      "48",
+      "confirm",
+      "48"
+    ]
+  },
+  {
+    "slug": "proxy_encode",
+    "title": "Proxy Encode",
+    "description": "Bind a low-resolution editing proxy to an original asset ID and support regeneration after rejection.",
+    "kind": "framework",
+    "group": "Audio, images and video",
+    "replay": [
+      "ingest",
+      "2",
+      "built",
+      "2",
+      "mismatch",
+      "0",
+      "built",
+      "2",
+      "match",
+      "0"
+    ]
+  },
+  {
+    "slug": "sprite_sheet",
+    "title": "Sprite Sheet",
+    "description": "Assign frames into a fixed-capacity sprite atlas and reject an incomplete finalization.",
+    "kind": "framework",
+    "group": "Audio, images and video",
+    "replay": [
+      "allocate",
+      "3",
+      "frame",
+      "2",
+      "frame",
+      "1",
+      "seal",
+      "0",
+      "mipmaps",
+      "0"
+    ]
+  },
+  {
+    "slug": "subtitle_clock",
+    "title": "Subtitle Clock",
+    "description": "Accept nonoverlapping cues in timestamp order and mark the last closed cue for export.",
+    "kind": "framework",
+    "group": "Audio, images and video",
+    "replay": [
+      "begin",
+      "10",
+      "end",
+      "15",
+      "begin",
+      "15",
+      "end",
+      "19",
+      "export",
+      "0"
+    ]
+  },
+  {
+    "slug": "loudness_pass",
+    "title": "Loudness Pass",
+    "description": "Require a measured peak from a first pass before applying a bounded mastering target.",
+    "kind": "framework",
+    "group": "Audio, images and video",
+    "replay": [
+      "scan",
+      "0",
+      "peak",
+      "80",
+      "finish",
+      "0",
+      "target",
+      "65",
+      "render",
+      "0"
+    ]
+  },
+  {
+    "slug": "frame_reorder",
+    "title": "Frame Reorder",
+    "description": "Deliver frames on the expected sequence number and signal missing ranges to the decoder.",
+    "kind": "framework",
+    "group": "Audio, images and video",
+    "replay": [
+      "first",
+      "3",
+      "frame",
+      "3",
+      "frame",
+      "6",
+      "recovered",
+      "4",
+      "frame",
+      "4"
+    ]
+  },
+  {
+    "slug": "panorama_stitch",
+    "title": "Panorama Stitch",
+    "description": "Track overlapping frame pairs and require a solved alignment before blending.",
+    "kind": "framework",
+    "group": "Audio, images and video",
+    "replay": [
+      "pairs",
+      "2",
+      "pair",
+      "2",
+      "solve",
+      "0",
+      "aligned",
+      "0",
+      "finish",
+      "0"
+    ]
+  },
+  {
+    "slug": "audio_preroll",
+    "title": "Audio Preroll",
+    "description": "Prime a playback buffer and recover from underrun without emitting premature play commands.",
+    "kind": "framework",
+    "group": "Audio, images and video",
+    "replay": [
+      "prime",
+      "8",
+      "fill",
+      "3",
+      "fill",
+      "5",
+      "underrun",
+      "2",
+      "fill",
+      "4",
+      "stop",
+      "0"
+    ]
+  },
+  {
+    "slug": "crs_handoff",
+    "title": "Crs Handoff",
+    "description": "Require the expected coordinate-system identifier before allowing a vector-layer merge.",
+    "kind": "framework",
+    "group": "Maps, environment and scientific acquisition",
+    "replay": [
+      "expect",
+      "4326",
+      "layer",
+      "3857",
+      "transformed",
+      "4326",
+      "merge",
+      "0"
+    ]
+  },
+  {
+    "slug": "tile_pyramid",
+    "title": "Tile Pyramid",
+    "description": "Publish pyramid levels in descending zoom order and close only after zoom zero is complete.",
+    "kind": "framework",
+    "group": "Maps, environment and scientific acquisition",
+    "replay": [
+      "seed",
+      "2",
+      "level",
+      "2",
+      "level",
+      "1",
+      "level",
+      "0",
+      "publish",
+      "0"
+    ]
+  },
+  {
+    "slug": "sensor_warmup",
+    "title": "Sensor Warmup",
+    "description": "Hold measurements during a sensor warm-up countdown and restart calibration after a reset.",
+    "kind": "framework",
+    "group": "Maps, environment and scientific acquisition",
+    "replay": [
+      "power",
+      "2",
+      "sample",
+      "33",
+      "sample",
+      "35",
+      "sample",
+      "36"
+    ]
+  },
+  {
+    "slug": "survey_transect",
+    "title": "Survey Transect",
+    "description": "Visit field waypoints in order and distinguish revisits from the next required station.",
+    "kind": "framework",
+    "group": "Maps, environment and scientific acquisition",
+    "replay": [
+      "start",
+      "1",
+      "visit",
+      "1",
+      "visit",
+      "3",
+      "visit",
+      "2",
+      "visit",
+      "1",
+      "finish",
+      "3"
+    ]
+  },
+  {
+    "slug": "gauge_hysteresis",
+    "title": "Gauge Hysteresis",
+    "description": "Raise and clear a flood-gauge advisory with a lower reset band using integer level units.",
+    "kind": "framework",
+    "group": "Maps, environment and scientific acquisition",
+    "replay": [
+      "set",
+      "12",
+      "level",
+      "12",
+      "level",
+      "11",
+      "level",
+      "10"
+    ]
+  },
+  {
+    "slug": "survey_closure",
+    "title": "Survey Closure",
+    "description": "Hold a survey traverse for remeasurement if its reported closure error exceeds the selected tolerance.",
+    "kind": "framework",
+    "group": "Maps, environment and scientific acquisition",
+    "replay": [
+      "tolerance",
+      "3",
+      "close",
+      "4",
+      "repeat",
+      "0",
+      "close",
+      "2",
+      "file",
+      "0"
+    ]
+  },
+  {
+    "slug": "dark_frame_stack",
+    "title": "Dark Frame Stack",
+    "description": "Acquire a required stack of dark frames and repeat the acquisition when a light leak is detected.",
+    "kind": "framework",
+    "group": "Maps, environment and scientific acquisition",
+    "replay": [
+      "target",
+      "2",
+      "dark",
+      "0",
+      "leak",
+      "2",
+      "dark",
+      "0",
+      "dark",
+      "0",
+      "accept",
+      "0"
+    ]
+  },
+  {
+    "slug": "sample_custody",
+    "title": "Sample Custody",
+    "description": "Track custody of a field sample across dispatch and receipt with a matching seal number.",
+    "kind": "framework",
+    "group": "Maps, environment and scientific acquisition",
+    "replay": [
+      "label",
+      "12",
+      "dispatch",
+      "12",
+      "receive",
+      "13",
+      "reconcile",
+      "12",
+      "archive",
+      "12"
+    ]
+  },
+  {
+    "slug": "instrument_zero",
+    "title": "Instrument Zero",
+    "description": "Apply a zero-offset correction only after repeated reference measurements agree within one count.",
+    "kind": "framework",
+    "group": "Maps, environment and scientific acquisition",
+    "replay": [
+      "baseline",
+      "12",
+      "confirm",
+      "18",
+      "confirm",
+      "17",
+      "use",
+      "0"
+    ]
+  },
+  {
+    "slug": "grid_resample",
+    "title": "Grid Resample",
+    "description": "Track remaining destination rows during raster reprojection and require an explicit nodata audit before release.",
+    "kind": "framework",
+    "group": "Maps, environment and scientific acquisition",
+    "replay": [
+      "rows",
+      "3",
+      "wrote",
+      "3",
+      "finish",
+      "0",
+      "holes",
+      "2",
+      "filled",
+      "2",
+      "holes",
+      "0"
+    ]
+  },
+  {
+    "slug": "fold_holdout",
+    "title": "Fold Holdout",
+    "description": "Fence training and scoring by fold ID so a late training completion cannot score the wrong holdout.",
+    "kind": "framework",
+    "group": "Machine learning and evaluation",
+    "replay": [
+      "fold",
+      "1",
+      "fitted",
+      "1",
+      "done",
+      "1",
+      "fold",
+      "2"
+    ]
+  },
+  {
+    "slug": "label_consensus",
+    "title": "Label Consensus",
+    "description": "Require a second independent host-provided label to agree or route the sample for adjudication.",
+    "kind": "framework",
+    "group": "Machine learning and evaluation",
+    "replay": [
+      "first",
+      "3",
+      "vote",
+      "4",
+      "rule",
+      "4",
+      "reopen",
+      "0"
+    ]
+  },
+  {
+    "slug": "early_plateau",
+    "title": "Early Plateau",
+    "description": "Track consecutive unimproved evaluations against a caller-selected patience budget.",
+    "kind": "framework",
+    "group": "Machine learning and evaluation",
+    "replay": [
+      "patience",
+      "2",
+      "flat",
+      "0",
+      "improved",
+      "2",
+      "flat",
+      "0",
+      "flat",
+      "0"
+    ]
+  },
+  {
+    "slug": "feature_freeze",
+    "title": "Feature Freeze",
+    "description": "Bind a model fit to one feature schema and request re-encoding when a serving schema differs.",
+    "kind": "framework",
+    "group": "Machine learning and evaluation",
+    "replay": [
+      "schema",
+      "7",
+      "fit",
+      "7",
+      "serve",
+      "8",
+      "mapped",
+      "7"
+    ]
+  },
+  {
+    "slug": "gradient_barrier",
+    "title": "Gradient Barrier",
+    "description": "Coordinate a fixed count of host-deduplicated gradient contributions before a single optimizer step.",
+    "kind": "framework",
+    "group": "Machine learning and evaluation",
+    "replay": [
+      "workers",
+      "2",
+      "contribution",
+      "0",
+      "contribution",
+      "0",
+      "step",
+      "0"
+    ]
+  },
+  {
+    "slug": "checkpoint_elect",
+    "title": "Checkpoint Elect",
+    "description": "Keep the best model checkpoint under integer loss minimization and restore it on a stop request.",
+    "kind": "framework",
+    "group": "Machine learning and evaluation",
+    "replay": [
+      "candidate",
+      "60",
+      "candidate",
+      "66",
+      "candidate",
+      "49",
+      "stop",
+      "0",
+      "loaded",
+      "49"
+    ]
+  },
+  {
+    "slug": "annotation_budget",
+    "title": "Annotation Budget",
+    "description": "Reserve a bounded labeling budget, route affordable tasks and close the campaign when funds run out.",
+    "kind": "framework",
+    "group": "Machine learning and evaluation",
+    "replay": [
+      "fund",
+      "10",
+      "quote",
+      "12",
+      "quote",
+      "4",
+      "quote",
+      "6",
+      "extend",
+      "3",
+      "close",
+      "0"
+    ]
+  },
+  {
+    "slug": "inference_batch",
+    "title": "Inference Batch",
+    "description": "Seal variable-size inference requests by a token budget and carry the first oversized arrival to the next batch.",
+    "kind": "framework",
+    "group": "Machine learning and evaluation",
+    "replay": [
+      "budget",
+      "8",
+      "request",
+      "6",
+      "request",
+      "5",
+      "budget",
+      "4"
+    ]
+  },
+  {
+    "slug": "distill_cache",
+    "title": "Distill Cache",
+    "description": "Seal teacher predictions at a pinned teacher revision and invalidate stale targets when it changes.",
+    "kind": "framework",
+    "group": "Machine learning and evaluation",
+    "replay": [
+      "teacher",
+      "5",
+      "cached",
+      "5",
+      "teacher",
+      "6",
+      "cached",
+      "6",
+      "student",
+      "6",
+      "finish",
+      "6"
+    ]
+  },
+  {
+    "slug": "embedding_reindex",
+    "title": "Embedding Reindex",
+    "description": "Build and verify a new embedding index without routing queries to partially ingested vectors.",
+    "kind": "framework",
+    "group": "Machine learning and evaluation",
+    "replay": [
+      "documents",
+      "2",
+      "vectors",
+      "2",
+      "finish",
+      "0",
+      "bad",
+      "1",
+      "vectors",
+      "1",
+      "finish",
+      "0",
+      "good",
+      "0"
+    ]
+  },
+  {
+    "slug": "pdf_signature_set",
+    "title": "Pdf Signature Set",
+    "description": "Collect signature fields for a PDF packet and prevent flattening while fields remain empty.",
+    "kind": "framework",
+    "group": "Document production and accessibility",
+    "replay": [
+      "fields",
+      "3",
+      "signed",
+      "2",
+      "signed",
+      "1",
+      "flatten",
+      "0"
+    ]
+  },
+  {
+    "slug": "print_imposition",
+    "title": "Print Imposition",
+    "description": "Complete paired front and back impressions before counting a duplex sheet as finished.",
+    "kind": "framework",
+    "group": "Document production and accessibility",
+    "replay": [
+      "sheets",
+      "2",
+      "printed",
+      "0",
+      "jam",
+      "0",
+      "resume",
+      "0",
+      "printed",
+      "0",
+      "printed",
+      "0",
+      "printed",
+      "0"
+    ]
+  },
+  {
+    "slug": "ocr_review",
+    "title": "Ocr Review",
+    "description": "Route pages below a caller-provided confidence cutoff to human correction before indexing.",
+    "kind": "framework",
+    "group": "Document production and accessibility",
+    "replay": [
+      "cutoff",
+      "85",
+      "score",
+      "79",
+      "corrected",
+      "0",
+      "next",
+      "0",
+      "score",
+      "91"
+    ]
+  },
+  {
+    "slug": "outline_depth",
+    "title": "Outline Depth",
+    "description": "Enforce one-level heading descent while allowing returns to outer levels when constructing an outline.",
+    "kind": "framework",
+    "group": "Document production and accessibility",
+    "replay": [
+      "heading",
+      "1",
+      "heading",
+      "3",
+      "heading",
+      "2",
+      "heading",
+      "1",
+      "finish",
+      "0"
+    ]
+  },
+  {
+    "slug": "accessible_images",
+    "title": "Accessible Images",
+    "description": "Track unresolved image alternatives and count explicitly decorative images as reviewed.",
+    "kind": "framework",
+    "group": "Document production and accessibility",
+    "replay": [
+      "images",
+      "2",
+      "decorative",
+      "0",
+      "described",
+      "0",
+      "publish",
+      "0"
+    ]
+  },
+  {
+    "slug": "translation_memory",
+    "title": "Translation Memory",
+    "description": "Associate one segment revision with a translation candidate and reject stale approval after source edits.",
+    "kind": "framework",
+    "group": "Document production and accessibility",
+    "replay": [
+      "source",
+      "4",
+      "hit",
+      "4",
+      "edit",
+      "5",
+      "miss",
+      "0",
+      "ready",
+      "5",
+      "accept",
+      "5"
+    ]
+  },
+  {
+    "slug": "mail_merge_batch",
+    "title": "Mail Merge Batch",
+    "description": "Track unsent records through merge, exclusion and validated spooling of an output batch.",
+    "kind": "framework",
+    "group": "Document production and accessibility",
+    "replay": [
+      "records",
+      "4",
+      "skip",
+      "1",
+      "rendered",
+      "3",
+      "seal",
+      "0",
+      "pass",
+      "0"
+    ]
+  },
+  {
+    "slug": "sheet_recalc",
+    "title": "Sheet Recalc",
+    "description": "Fence cached spreadsheet results to the revision that triggered recalculation.",
+    "kind": "framework",
+    "group": "Document production and accessibility",
+    "replay": [
+      "edit",
+      "1",
+      "run",
+      "0",
+      "edit",
+      "2",
+      "run",
+      "0",
+      "result",
+      "2"
+    ]
+  },
+  {
+    "slug": "archive_verify",
+    "title": "Archive Verify",
+    "description": "Compare uncompressed member counts and request integrity checks before accepting a document archive.",
+    "kind": "framework",
+    "group": "Document production and accessibility",
+    "replay": [
+      "manifest",
+      "2",
+      "member",
+      "0",
+      "member",
+      "0",
+      "finish",
+      "0",
+      "damaged",
+      "0"
+    ]
+  },
+  {
+    "slug": "footnote_bind",
+    "title": "Footnote Bind",
+    "description": "Resolve forward footnote references and block typesetting while the outstanding count is positive.",
+    "kind": "framework",
+    "group": "Document production and accessibility",
+    "replay": [
+      "start",
+      "0",
+      "reference",
+      "3",
+      "resolve",
+      "2",
+      "resolve",
+      "1",
+      "typeset",
+      "0"
+    ]
+  },
+  {
+    "slug": "dock_appointments",
+    "title": "Dock Appointments",
+    "description": "Keep a loading bay available until its booked arrival time and account for late arrivals.",
+    "kind": "framework",
+    "group": "Logistics, utilities and production",
+    "replay": [
+      "book",
+      "20",
+      "arrive",
+      "27",
+      "depart",
+      "0"
+    ]
+  },
+  {
+    "slug": "pallet_break",
+    "title": "Pallet Break",
+    "description": "Pick whole cases from a pallet and direct residual loose units to repacking.",
+    "kind": "framework",
+    "group": "Logistics, utilities and production",
+    "replay": [
+      "unpack",
+      "11",
+      "case",
+      "8",
+      "remainder",
+      "3",
+      "packed",
+      "3"
+    ]
+  },
+  {
+    "slug": "meter_rollover",
+    "title": "Meter Rollover",
+    "description": "Detect dial rollover and report monotonically increasing meter readings or rollover corrections.",
+    "kind": "framework",
+    "group": "Logistics, utilities and production",
+    "replay": [
+      "reading",
+      "98",
+      "reading",
+      "2",
+      "rollover",
+      "2",
+      "reading",
+      "4"
+    ]
+  },
+  {
+    "slug": "charge_session",
+    "title": "Charge Session",
+    "description": "Schedule a battery charging session to a target percentage with pause, resume and completion.",
+    "kind": "framework",
+    "group": "Logistics, utilities and production",
+    "replay": [
+      "target",
+      "80",
+      "level",
+      "70",
+      "pause",
+      "0",
+      "resume",
+      "0",
+      "level",
+      "80"
+    ]
+  },
+  {
+    "slug": "inspection_lot",
+    "title": "Inspection Lot",
+    "description": "Release, reject or rework a lot based on observed defects and its configured acceptance limit.",
+    "kind": "framework",
+    "group": "Logistics, utilities and production",
+    "replay": [
+      "limit",
+      "2",
+      "defects",
+      "4",
+      "retest",
+      "0",
+      "defects",
+      "1"
+    ]
+  },
+  {
+    "slug": "kit_assembly",
+    "title": "Kit Assembly",
+    "description": "Prevent packaging an incomplete kit and permit discovery of additional required components.",
+    "kind": "framework",
+    "group": "Logistics, utilities and production",
+    "replay": [
+      "parts",
+      "2",
+      "fitted",
+      "2",
+      "missing",
+      "1",
+      "fitted",
+      "1",
+      "pack",
+      "0"
+    ]
+  },
+  {
+    "slug": "dispatch_manifest",
+    "title": "Dispatch Manifest",
+    "description": "Seal one route manifest only after all listed stops have been scanned or explicitly removed.",
+    "kind": "framework",
+    "group": "Logistics, utilities and production",
+    "replay": [
+      "stops",
+      "3",
+      "scan",
+      "0",
+      "remove",
+      "2",
+      "depart",
+      "0",
+      "return",
+      "0"
+    ]
+  },
+  {
+    "slug": "rental_turnaround",
+    "title": "Rental Turnaround",
+    "description": "Bind returned equipment to its rental ID and require cleaning or repair before reissue.",
+    "kind": "framework",
+    "group": "Logistics, utilities and production",
+    "replay": [
+      "issue",
+      "8",
+      "returned",
+      "8",
+      "damage",
+      "0",
+      "fixed",
+      "0",
+      "checked",
+      "0"
+    ]
+  },
+  {
+    "slug": "tank_replenish",
+    "title": "Tank Replenish",
+    "description": "Request a refill below a low-water mark and close the order only after level recovery.",
+    "kind": "framework",
+    "group": "Logistics, utilities and production",
+    "replay": [
+      "low",
+      "4",
+      "level",
+      "3",
+      "level",
+      "2",
+      "level",
+      "6"
+    ]
+  },
+  {
+    "slug": "cycle_count",
+    "title": "Cycle Count",
+    "description": "Freeze a bin for a blind stock count and require reconciliation for discrepancies.",
+    "kind": "framework",
+    "group": "Logistics, utilities and production",
+    "replay": [
+      "freeze",
+      "14",
+      "count",
+      "12",
+      "recount",
+      "14"
+    ]
+  },
+  {
+    "slug": "drag_capture",
+    "title": "Drag Capture",
+    "description": "Keep pointer capture with its originating pointer during drag, cancel and drop.",
+    "kind": "framework",
+    "group": "Interactive software, games and device clients",
+    "replay": [
+      "down",
+      "2",
+      "move",
+      "2",
+      "up",
+      "2"
+    ]
+  },
+  {
+    "slug": "undo_cursor",
+    "title": "Undo Cursor",
+    "description": "Bound undo traversal by the number of applied edits and clear history at a committed savepoint.",
+    "kind": "framework",
+    "group": "Interactive software, games and device clients",
+    "replay": [
+      "open",
+      "0",
+      "apply",
+      "0",
+      "apply",
+      "0",
+      "undo",
+      "0",
+      "save",
+      "0",
+      "close",
+      "0"
+    ]
+  },
+  {
+    "slug": "scene_stream",
+    "title": "Scene Stream",
+    "description": "Load a destination game scene before detaching the current scene and discard stale load callbacks.",
+    "kind": "framework",
+    "group": "Interactive software, games and device clients",
+    "replay": [
+      "go",
+      "5",
+      "go",
+      "6",
+      "loaded",
+      "6",
+      "active",
+      "6"
+    ]
+  },
+  {
+    "slug": "focus_trap",
+    "title": "Focus Trap",
+    "description": "Cycle keyboard focus around a modal boundary and release focus on dismissal.",
+    "kind": "framework",
+    "group": "Interactive software, games and device clients",
+    "replay": [
+      "modal",
+      "3",
+      "forward",
+      "2",
+      "back",
+      "0",
+      "forward",
+      "0",
+      "dismiss",
+      "0"
+    ]
+  },
+  {
+    "slug": "game_rounds",
+    "title": "Game Rounds",
+    "description": "Advance a fixed-length round counter through scoring, disputes and finalization.",
+    "kind": "framework",
+    "group": "Interactive software, games and device clients",
+    "replay": [
+      "rounds",
+      "2",
+      "score",
+      "0",
+      "challenge",
+      "0",
+      "score",
+      "0",
+      "accept",
+      "0",
+      "score",
+      "0",
+      "accept",
+      "0"
+    ]
+  },
+  {
+    "slug": "device_pairing",
+    "title": "Device Pairing",
+    "description": "Match a nonsecret device discovery ID across discovery, user selection and connection callbacks.",
+    "kind": "framework",
+    "group": "Interactive software, games and device clients",
+    "replay": [
+      "discover",
+      "7",
+      "select",
+      "7",
+      "timeout",
+      "0",
+      "select",
+      "7",
+      "connected",
+      "7"
+    ]
+  },
+  {
+    "slug": "offline_drafts",
+    "title": "Offline Drafts",
+    "description": "Accumulate offline edits and keep dirty status until the uploaded revision is acknowledged.",
+    "kind": "framework",
+    "group": "Interactive software, games and device clients",
+    "replay": [
+      "edit",
+      "3",
+      "online",
+      "0",
+      "edit",
+      "4",
+      "online",
+      "0",
+      "ack",
+      "4"
+    ]
+  },
+  {
+    "slug": "gesture_hold",
+    "title": "Gesture Hold",
+    "description": "Recognize a long press on a logical clock and suppress it after sufficient movement or early release.",
+    "kind": "framework",
+    "group": "Interactive software, games and device clients",
+    "replay": [
+      "down",
+      "50",
+      "tick",
+      "50",
+      "up",
+      "60"
+    ]
+  },
+  {
+    "slug": "animation_scrub",
+    "title": "Animation Scrub",
+    "description": "Fence asynchronous preview callbacks to the most recently selected animation frame.",
+    "kind": "framework",
+    "group": "Interactive software, games and device clients",
+    "replay": [
+      "seek",
+      "4",
+      "seek",
+      "7",
+      "loaded",
+      "7",
+      "play",
+      "0",
+      "pause",
+      "9"
+    ]
+  },
+  {
+    "slug": "level_checkpoint",
+    "title": "Level Checkpoint",
+    "description": "Track forward game progress while allowing respawns only at a previously committed checkpoint.",
+    "kind": "framework",
+    "group": "Interactive software, games and device clients",
+    "replay": [
+      "spawn",
+      "0",
+      "checkpoint",
+      "5",
+      "death",
+      "0",
+      "loaded",
+      "5",
+      "victory",
+      "9"
+    ]
+  },
+  {
+    "slug": "lower_bound_pos",
+    "title": "Lower Bound Pos",
+    "description": "Locate the first element greater than or equal to a key in an ascending numeric vector. Returns the length when insertion belongs at the end.",
+    "kind": "library",
+    "group": "Sequence and table processing"
+  },
+  {
+    "slug": "run_mode",
+    "title": "Run Mode",
+    "description": "Return the most frequent value in a sorted nonempty vector, choosing the smallest value on ties. Empty input returns zero.",
+    "kind": "library",
+    "group": "Sequence and table processing"
+  },
+  {
+    "slug": "common_prefix_len",
+    "title": "Common Prefix Len",
+    "description": "Find the length of the shared leading sequence of two numeric ID streams before producing a diff.",
+    "kind": "library",
+    "group": "Sequence and table processing"
+  },
+  {
+    "slug": "ordered_subsequence",
+    "title": "Ordered Subsequence",
+    "description": "Test whether a series of required events appears in order, allowing unrelated events in between.",
+    "kind": "library",
+    "group": "Sequence and table processing"
+  },
+  {
+    "slug": "sorted_overlap_count",
+    "title": "Sorted Overlap Count",
+    "description": "Count the multiset intersection of two sorted vectors while honoring repeated keys on both sides.",
+    "kind": "library",
+    "group": "Sequence and table processing"
+  },
+  {
+    "slug": "first_inversion",
+    "title": "First Inversion",
+    "description": "Return the zero-based index of the first row that breaks ascending order, or minus one when sorted.",
+    "kind": "library",
+    "group": "Sequence and table processing"
+  },
+  {
+    "slug": "stable_rank",
+    "title": "Stable Rank",
+    "description": "Return the zero-based ascending rank of one row, breaking ties by its original index. Invalid indices return minus one.",
+    "kind": "library",
+    "group": "Sequence and table processing"
+  },
+  {
+    "slug": "majority_index",
+    "title": "Majority Index",
+    "description": "Find an index containing a strict majority using cancellation and a verification pass. Return minus one if none exists.",
+    "kind": "library",
+    "group": "Sequence and table processing"
+  },
+  {
+    "slug": "max_slice_sum",
+    "title": "Max Slice Sum",
+    "description": "Find the largest contiguous sum in a numeric signal, allowing the empty slice with sum zero.",
+    "kind": "library",
+    "group": "Sequence and table processing"
+  },
+  {
+    "slug": "balance_index",
+    "title": "Balance Index",
+    "description": "Find the first index where the sum of earlier values equals the sum of later values. Return minus one if none exists.",
+    "kind": "library",
+    "group": "Sequence and table processing"
+  },
+  {
+    "slug": "zero_cross_count",
+    "title": "Zero Cross Count",
+    "description": "Count sign changes in sampled audio, ignoring zero-valued plateaus.",
+    "kind": "library",
+    "group": "Audio and image processing"
+  },
+  {
+    "slug": "signal_energy",
+    "title": "Signal Energy",
+    "description": "Sum squared amplitudes of a finite signal block for comparing energy across equal-length windows.",
+    "kind": "library",
+    "group": "Audio and image processing"
+  },
+  {
+    "slug": "peak_sample_index",
+    "title": "Peak Sample Index",
+    "description": "Locate the first sample of greatest absolute magnitude, preserving the index for waveform annotation. Empty input returns minus one.",
+    "kind": "library",
+    "group": "Audio and image processing"
+  },
+  {
+    "slug": "lag_product",
+    "title": "Lag Product",
+    "description": "Compute the unnormalized autocorrelation sum at a nonnegative integer lag. A missing overlap contributes zero.",
+    "kind": "library",
+    "group": "Audio and image processing"
+  },
+  {
+    "slug": "fir_point",
+    "title": "Fir Point",
+    "description": "Evaluate one causal FIR output using taps in lag order and zero padding at the start of a signal.",
+    "kind": "library",
+    "group": "Audio and image processing"
+  },
+  {
+    "slug": "median_three",
+    "title": "Median Three",
+    "description": "Remove isolated impulses from a three-sample window by selecting its median, including ties.",
+    "kind": "library",
+    "group": "Audio and image processing"
+  },
+  {
+    "slug": "pcm_sign_extend",
+    "title": "Pcm Sign Extend",
+    "description": "Interpret an unsigned 16-bit PCM word as a signed sample. Values outside the word range return minus 32769.",
+    "kind": "library",
+    "group": "Audio and image processing"
+  },
+  {
+    "slug": "pixel_luma",
+    "title": "Pixel Luma",
+    "description": "Compute integer BT.601-style luma using fixed weights 77, 150 and 29 with nearest rounding. RGB channels must be bytes.",
+    "kind": "library",
+    "group": "Audio and image processing"
+  },
+  {
+    "slug": "alpha_over_gray",
+    "title": "Alpha Over Gray",
+    "description": "Composite one straight-alpha grayscale sample over an opaque background with nearest byte rounding.",
+    "kind": "library",
+    "group": "Audio and image processing"
+  },
+  {
+    "slug": "row_stride_align",
+    "title": "Row Stride Align",
+    "description": "Calculate padded scanline storage in bytes for a packed pixel format at a byte alignment.",
+    "kind": "library",
+    "group": "Audio and image processing"
+  },
+  {
+    "slug": "turn_orientation",
+    "title": "Turn Orientation",
+    "description": "Determine the direction of a planar turn from six coordinates. Returns one for counterclockwise, zero for collinear, minus one for clockwise.",
+    "kind": "library",
+    "group": "Geometry, maps and layout"
+  },
+  {
+    "slug": "polygon_double_area",
+    "title": "Polygon Double Area",
+    "description": "Compute the absolute doubled area of a simple planar polygon from its vertex coordinates using the shoelace sum.",
+    "kind": "library",
+    "group": "Geometry, maps and layout"
+  },
+  {
+    "slug": "segment_distance_sq",
+    "title": "Segment Distance Sq",
+    "description": "Return squared Euclidean distance from a point to a closed segment, including the zero-length case.",
+    "kind": "library",
+    "group": "Geometry, maps and layout"
+  },
+  {
+    "slug": "polyline_taxicab",
+    "title": "Polyline Taxicab",
+    "description": "Measure total Manhattan travel along a rectilinear path. Mismatched coordinate arrays return minus one.",
+    "kind": "library",
+    "group": "Geometry, maps and layout"
+  },
+  {
+    "slug": "grid_cell_index",
+    "title": "Grid Cell Index",
+    "description": "Map an in-bounds integer cell into a zero-based row-major array with explicit dimension checks.",
+    "kind": "library",
+    "group": "Geometry, maps and layout"
+  },
+  {
+    "slug": "tile_parent_id",
+    "title": "Tile Parent Id",
+    "description": "Map a row-major square tile ID into its parent in an even-width tile level. Reject invalid IDs and odd widths.",
+    "kind": "library",
+    "group": "Geometry, maps and layout"
+  },
+  {
+    "slug": "longitude_delta",
+    "title": "Longitude Delta",
+    "description": "Find the shortest signed longitude change in degrees in the half-open interval from minus 180 to 180.",
+    "kind": "library",
+    "group": "Geometry, maps and layout"
+  },
+  {
+    "slug": "point_in_ring",
+    "title": "Point In Ring",
+    "description": "Apply an even-odd ray crossing test to an open or closed polygon ring. Supply a query off the boundary.",
+    "kind": "library",
+    "group": "Geometry, maps and layout"
+  },
+  {
+    "slug": "nearest_site",
+    "title": "Nearest Site",
+    "description": "Find the first closest planar site by squared Euclidean distance. Return minus one for empty or mismatched coordinate arrays.",
+    "kind": "library",
+    "group": "Geometry, maps and layout"
+  },
+  {
+    "slug": "periodic_index",
+    "title": "Periodic Index",
+    "description": "Wrap a signed pixel or lattice coordinate into a repeating axis of positive integer width.",
+    "kind": "library",
+    "group": "Geometry, maps and layout"
+  },
+  {
+    "slug": "absolute_error_mean",
+    "title": "Absolute Error Mean",
+    "description": "Summarize average absolute deviation between paired targets and predictions. Empty or unequal batches return minus one.",
+    "kind": "library",
+    "group": "Learning, forecasting and statistics"
+  },
+  {
+    "slug": "symmetric_ape",
+    "title": "Symmetric Ape",
+    "description": "Compute mean symmetric absolute percentage error on a 0 to 200 scale with zero contribution when both values are zero.",
+    "kind": "library",
+    "group": "Learning, forecasting and statistics"
+  },
+  {
+    "slug": "heldout_group",
+    "title": "Heldout Group",
+    "description": "Identify the nth distinct group in first-seen order for leave-one-group-out validation. Return its first row index or minus one.",
+    "kind": "library",
+    "group": "Learning, forecasting and statistics"
+  },
+  {
+    "slug": "balanced_fold_start",
+    "title": "Balanced Fold Start",
+    "description": "Locate the start row of a balanced contiguous validation fold, giving extra rows to earlier folds. Fold count itself returns the end sentinel.",
+    "kind": "library",
+    "group": "Learning, forecasting and statistics"
+  },
+  {
+    "slug": "pair_concordance",
+    "title": "Pair Concordance",
+    "description": "Count concordant minus discordant unordered pairs for two ranked measurements. Ties contribute zero.",
+    "kind": "library",
+    "group": "Learning, forecasting and statistics"
+  },
+  {
+    "slug": "isotonic_breaks",
+    "title": "Isotonic Breaks",
+    "description": "Count adjacent violations of a nondecreasing response curve before monotonic calibration.",
+    "kind": "library",
+    "group": "Learning, forecasting and statistics"
+  },
+  {
+    "slug": "gini_impurity",
+    "title": "Gini Impurity",
+    "description": "Compute class impurity from nonnegative class counts. An empty or zero-mass histogram yields zero.",
+    "kind": "library",
+    "group": "Learning, forecasting and statistics"
+  },
+  {
+    "slug": "positive_rank_auc",
+    "title": "Positive Rank Auc",
+    "description": "Compute binary ROC AUC by positive-negative score comparisons with half credit for ties. Undefined classes return minus one.",
+    "kind": "library",
+    "group": "Learning, forecasting and statistics"
+  },
+  {
+    "slug": "weighted_median_pos",
+    "title": "Weighted Median Pos",
+    "description": "Select the first sorted value index whose cumulative nonnegative weight reaches half the total. Zero total returns minus one.",
+    "kind": "library",
+    "group": "Learning, forecasting and statistics"
+  },
+  {
+    "slug": "residual_bias",
+    "title": "Residual Bias",
+    "description": "Measure signed mean prediction minus target for paired samples. An empty batch or mismatched lengths produces zero.",
+    "kind": "library",
+    "group": "Learning, forecasting and statistics"
+  },
+  {
+    "slug": "cart_discount",
+    "title": "Cart Discount",
+    "description": "Calculate a minor-unit discount capped by both an offer maximum and the subtotal. Rates are whole basis points rounded down.",
+    "kind": "library",
+    "group": "Commerce, allocation and measurement"
+  },
+  {
+    "slug": "cash_rounding",
+    "title": "Cash Rounding",
+    "description": "Round a nonnegative amount to the nearest cash increment, resolving exact halves upwards.",
+    "kind": "library",
+    "group": "Commerce, allocation and measurement"
+  },
+  {
+    "slug": "installment_piece",
+    "title": "Installment Piece",
+    "description": "Distribute minor units across equal installments, assigning one extra unit to each earliest installment until the remainder is exhausted.",
+    "kind": "library",
+    "group": "Commerce, allocation and measurement"
+  },
+  {
+    "slug": "break_even_units",
+    "title": "Break Even Units",
+    "description": "Calculate the first whole unit count whose positive contribution margin covers fixed overhead. Return minus one for a nonpositive margin.",
+    "kind": "library",
+    "group": "Commerce, allocation and measurement"
+  },
+  {
+    "slug": "tier_units",
+    "title": "Tier Units",
+    "description": "Count units charged inside one progressive pricing tier with excluded lower and included upper cumulative boundaries.",
+    "kind": "library",
+    "group": "Commerce, allocation and measurement"
+  },
+  {
+    "slug": "unit_pack_waste",
+    "title": "Unit Pack Waste",
+    "description": "Compute spare slots in the final shipping case when a nonnegative order is packed into equal-size cases.",
+    "kind": "library",
+    "group": "Commerce, allocation and measurement"
+  },
+  {
+    "slug": "inventory_days",
+    "title": "Inventory Days",
+    "description": "Find the first demand period that cannot be filled from current stock. Return the number of fully served periods.",
+    "kind": "library",
+    "group": "Commerce, allocation and measurement"
+  },
+  {
+    "slug": "meter_consumption",
+    "title": "Meter Consumption",
+    "description": "Compute consumption between two readings on a wrapping meter, assuming at most one wrap. Modulus is one beyond the largest reading.",
+    "kind": "library",
+    "group": "Commerce, allocation and measurement"
+  },
+  {
+    "slug": "shelf_life_pick",
+    "title": "Shelf Life Pick",
+    "description": "Choose the earliest nonexpired lot with sufficient stock for an unsplit order. Ties preserve input order.",
+    "kind": "library",
+    "group": "Commerce, allocation and measurement"
+  },
+  {
+    "slug": "bin_first_fit",
+    "title": "Bin First Fit",
+    "description": "Find the first container with remaining capacity for a nonnegative item. Return minus one if no container fits.",
+    "kind": "library",
+    "group": "Commerce, allocation and measurement"
+  },
+  {
+    "slug": "luhn_digits",
+    "title": "Luhn Digits",
+    "description": "Validate a sequence of decimal digits against the Luhn check digit, including its final digit.",
+    "kind": "library",
+    "group": "Data integrity, identifiers and formats"
+  },
+  {
+    "slug": "isbn10_check",
+    "title": "Isbn10 Check",
+    "description": "Validate ten ISBN-10 values in print order. Encode the final X as 10.",
+    "kind": "library",
+    "group": "Data integrity, identifiers and formats"
+  },
+  {
+    "slug": "ean13_digit",
+    "title": "Ean13 Digit",
+    "description": "Derive the EAN-13 check digit from exactly twelve decimal data digits. Invalid input returns minus one.",
+    "kind": "library",
+    "group": "Data integrity, identifiers and formats"
+  },
+  {
+    "slug": "fletcher16_bytes",
+    "title": "Fletcher16 Bytes",
+    "description": "Compute Fletcher-16 on byte values modulo 255. Invalid byte input returns minus one.",
+    "kind": "library",
+    "group": "Data integrity, identifiers and formats"
+  },
+  {
+    "slug": "uleb_width",
+    "title": "Uleb Width",
+    "description": "Determine the encoded byte length of a nonnegative integer in unsigned LEB128.",
+    "kind": "library",
+    "group": "Data integrity, identifiers and formats"
+  },
+  {
+    "slug": "zigzag_encode",
+    "title": "Zigzag Encode",
+    "description": "Map signed integers to their unsigned ZigZag representation for compact varints. Inputs must fit in signed 32 bits.",
+    "kind": "library",
+    "group": "Data integrity, identifiers and formats"
+  },
+  {
+    "slug": "base64_size",
+    "title": "Base64 Size",
+    "description": "Calculate the number of padded Base64 characters required for a known payload byte count.",
+    "kind": "library",
+    "group": "Data integrity, identifiers and formats"
+  },
+  {
+    "slug": "utf8_width",
+    "title": "Utf8 Width",
+    "description": "Return the byte width of a Unicode scalar encoded as UTF-8. Reject surrogate code points and values beyond Unicode.",
+    "kind": "library",
+    "group": "Data integrity, identifiers and formats"
+  },
+  {
+    "slug": "byte_order_u32",
+    "title": "Byte Order U32",
+    "description": "Decode four validated bytes beginning at an offset into an unsigned big-endian 32-bit value represented exactly in FP64.",
+    "kind": "library",
+    "group": "Data integrity, identifiers and formats"
+  },
+  {
+    "slug": "packbits_extent",
+    "title": "Packbits Extent",
+    "description": "Measure decoded length of a PackBits byte stream, checking run and literal boundaries. Header 128 is a no-op.",
+    "kind": "library",
+    "group": "Data integrity, identifiers and formats"
+  },
+  {
+    "slug": "ring_occupancy",
+    "title": "Ring Occupancy",
+    "description": "Count occupied slots in a one-empty-slot circular queue with wrapped read and write cursors.",
+    "kind": "library",
+    "group": "Systems, queues and reliability"
+  },
+  {
+    "slug": "serial_newer",
+    "title": "Serial Newer",
+    "description": "Compare unsigned 32-bit serial numbers under half-range ordering. Equal and exactly half-range pairs return false.",
+    "kind": "library",
+    "group": "Systems, queues and reliability"
+  },
+  {
+    "slug": "buddy_order",
+    "title": "Buddy Order",
+    "description": "Find the least buddy allocator order that holds a request in positive equal base blocks. Order zero uses one block.",
+    "kind": "library",
+    "group": "Systems, queues and reliability"
+  },
+  {
+    "slug": "cache_reuse_distance",
+    "title": "Cache Reuse Distance",
+    "description": "Count distinct addresses since the previous identical reference to estimate LRU stack distance. A cold reference returns minus one.",
+    "kind": "library",
+    "group": "Systems, queues and reliability"
+  },
+  {
+    "slug": "rendezvous_winner",
+    "title": "Rendezvous Winner",
+    "description": "Choose an available replica from precomputed rendezvous hash scores, resolving ties by lowest index. Positive flags indicate available replicas.",
+    "kind": "library",
+    "group": "Systems, queues and reliability"
+  },
+  {
+    "slug": "quorum_overlap",
+    "title": "Quorum Overlap",
+    "description": "Calculate the minimum overlap between two successful quorum sets in a universe of distinct nodes.",
+    "kind": "library",
+    "group": "Systems, queues and reliability"
+  },
+  {
+    "slug": "burst_backlog",
+    "title": "Burst Backlog",
+    "description": "Compute the peak queued work across synchronized arrivals followed by service at each time step. Return minus one for invalid counts.",
+    "kind": "library",
+    "group": "Systems, queues and reliability"
+  },
+  {
+    "slug": "missing_sequence",
+    "title": "Missing Sequence",
+    "description": "Find the first missing ID starting at an expected ID in an ascending stream that may contain duplicates.",
+    "kind": "library",
+    "group": "Systems, queues and reliability"
+  },
+  {
+    "slug": "striped_owner",
+    "title": "Striped Owner",
+    "description": "Map a logical block address to a disk in a round-robin stripe layout with configurable blocks per stripe.",
+    "kind": "library",
+    "group": "Systems, queues and reliability"
+  },
+  {
+    "slug": "deadline_miss_count",
+    "title": "Deadline Miss Count",
+    "description": "Count jobs missing absolute deadlines on one nonpreemptive worker in the supplied dispatch order.",
+    "kind": "library",
+    "group": "Systems, queues and reliability"
+  },
+  {
+    "slug": "weekday_mask_count",
+    "title": "Weekday Mask Count",
+    "description": "Count allowed weekdays in a half-open span using a seven-value flag vector and the supplied starting weekday from zero to six.",
+    "kind": "library",
+    "group": "Calendar, time and scheduling"
+  },
+  {
+    "slug": "month_span_days",
+    "title": "Month Span Days",
+    "description": "Return the Gregorian length of a named month for positive civil years. Invalid months and years return minus one.",
+    "kind": "library",
+    "group": "Calendar, time and scheduling"
+  },
+  {
+    "slug": "quarter_index",
+    "title": "Quarter Index",
+    "description": "Map a calendar month to a one-based fiscal quarter for a configurable starting month.",
+    "kind": "library",
+    "group": "Calendar, time and scheduling"
+  },
+  {
+    "slug": "next_cadence",
+    "title": "Next Cadence",
+    "description": "Find the first cadence tick at or after a time, anchored to an initial tick. Period must be positive.",
+    "kind": "library",
+    "group": "Calendar, time and scheduling"
+  },
+  {
+    "slug": "slot_conflict_count",
+    "title": "Slot Conflict Count",
+    "description": "Count half-open reservations overlapping a proposed half-open time slot. Ignore empty reservations.",
+    "kind": "library",
+    "group": "Calendar, time and scheduling"
+  },
+  {
+    "slug": "first_free_gap",
+    "title": "First Free Gap",
+    "description": "Find the first start time that fits a duration past sorted, possibly overlapping reservations. Ignore empty reservations.",
+    "kind": "library",
+    "group": "Calendar, time and scheduling"
+  },
+  {
+    "slug": "clock_unwrap",
+    "title": "Clock Unwrap",
+    "description": "Convert a wrapped time-of-day to the earliest absolute minute at or after a reference minute, using a fixed 1440-minute day.",
+    "kind": "library",
+    "group": "Calendar, time and scheduling"
+  },
+  {
+    "slug": "session_count",
+    "title": "Session Count",
+    "description": "Count activity sessions in a sorted event timeline. A gap strictly greater than the timeout starts a new session.",
+    "kind": "library",
+    "group": "Calendar, time and scheduling"
+  },
+  {
+    "slug": "coverage_minutes",
+    "title": "Coverage Minutes",
+    "description": "Sum occupied minutes over sorted nonoverlapping activity intervals clipped to a reporting window.",
+    "kind": "library",
+    "group": "Calendar, time and scheduling"
+  },
+  {
+    "slug": "periodic_overlap",
+    "title": "Periodic Overlap",
+    "description": "Measure minutes in a recurring daily window, including windows that cross midnight, within one specified minute-of-day interval. Equal daily endpoints mean an empty window.",
+    "kind": "library",
+    "group": "Calendar, time and scheduling"
+  },
+  {
+    "slug": "euclid_gcd",
+    "title": "Euclid Gcd",
+    "description": "Find the greatest common divisor of two nonnegative integral measurements using Euclid's remainder algorithm.",
+    "kind": "library",
+    "group": "Scientific and numerical methods"
+  },
+  {
+    "slug": "integer_sqrt",
+    "title": "Integer Sqrt",
+    "description": "Return the exact floor of the square root of a nonnegative integer using division-safe binary search.",
+    "kind": "library",
+    "group": "Scientific and numerical methods"
+  },
+  {
+    "slug": "horner_eval",
+    "title": "Horner Eval",
+    "description": "Evaluate polynomial coefficients supplied from highest to lowest degree. An empty polynomial evaluates to zero.",
+    "kind": "library",
+    "group": "Scientific and numerical methods"
+  },
+  {
+    "slug": "piecewise_interp",
+    "title": "Piecewise Interp",
+    "description": "Linearly interpolate between sorted strictly increasing knots, extending constant values past both ends. Supply matching nonempty arrays.",
+    "kind": "library",
+    "group": "Scientific and numerical methods"
+  },
+  {
+    "slug": "central_slope",
+    "title": "Central Slope",
+    "description": "Estimate a centered finite-difference slope at an interior sample of uniformly spaced data. Invalid positions or spacing return zero.",
+    "kind": "library",
+    "group": "Scientific and numerical methods"
+  },
+  {
+    "slug": "simpson_uniform",
+    "title": "Simpson Uniform",
+    "description": "Integrate an odd number of at least three equally spaced samples with composite Simpson weights. Invalid grids return zero.",
+    "kind": "library",
+    "group": "Scientific and numerical methods"
+  },
+  {
+    "slug": "dot_kahan",
+    "title": "Dot Kahan",
+    "description": "Accumulate a dot product with compensated summation for bounded finite inputs. Mismatched arrays return zero.",
+    "kind": "library",
+    "group": "Scientific and numerical methods"
+  },
+  {
+    "slug": "matrix_diag_sum",
+    "title": "Matrix Diag Sum",
+    "description": "Sum the principal diagonal of a rectangular row-major matrix after validating its flattened length.",
+    "kind": "library",
+    "group": "Scientific and numerical methods"
+  },
+  {
+    "slug": "newton_step",
+    "title": "Newton Step",
+    "description": "Apply one scalar Newton update to a root estimate with a caller-supplied derivative. Preserve the estimate for a zero derivative.",
+    "kind": "library",
+    "group": "Scientific and numerical methods"
+  },
+  {
+    "slug": "mean_abs_step",
+    "title": "Mean Abs Step",
+    "description": "Measure average absolute change between successive readings, yielding zero for a series with fewer than two observations.",
+    "kind": "library",
+    "group": "Scientific and numerical methods"
+  },
+  {
+    "slug": "tab_column",
+    "title": "Tab Column",
+    "description": "Advance a zero-based text column to the next tab stop for a positive tab width.",
+    "kind": "library",
+    "group": "Testing, documents and accessible interfaces"
+  },
+  {
+    "slug": "widow_split",
+    "title": "Widow Split",
+    "description": "Choose the largest paragraph prefix that fits while leaving a minimum count on each side. Zero means defer the paragraph to the next page.",
+    "kind": "library",
+    "group": "Testing, documents and accessible interfaces"
+  },
+  {
+    "slug": "utf16_units",
+    "title": "Utf16 Units",
+    "description": "Count UTF-16 code units for an array of Unicode scalar values and reject malformed scalar values.",
+    "kind": "library",
+    "group": "Testing, documents and accessible interfaces"
+  },
+  {
+    "slug": "rle_encoded_pairs",
+    "title": "Rle Encoded Pairs",
+    "description": "Count count-value runs required for a bounded run-length encoding, splitting long repeated runs at the configured maximum.",
+    "kind": "library",
+    "group": "Testing, documents and accessible interfaces"
+  },
+  {
+    "slug": "sequence_edit_distance",
+    "title": "Sequence Edit Distance",
+    "description": "Compute unit-cost Levenshtein distance between two token ID sequences using one dynamic programming row.",
+    "kind": "library",
+    "group": "Testing, documents and accessible interfaces"
+  },
+  {
+    "slug": "bracket_depth",
+    "title": "Bracket Depth",
+    "description": "Check a stream encoded as plus one for open and minus one for close and return maximum balanced nesting. Reject premature closes and unfinished groups.",
+    "kind": "library",
+    "group": "Testing, documents and accessible interfaces"
+  },
+  {
+    "slug": "test_streak",
+    "title": "Test Streak",
+    "description": "Find the longest consecutive run of failures in test results encoded as zero for pass and one for failure.",
+    "kind": "library",
+    "group": "Testing, documents and accessible interfaces"
+  },
+  {
+    "slug": "test_flips",
+    "title": "Test Flips",
+    "description": "Count observed pass-to-fail or fail-to-pass transitions across reruns of one test. Reject nonbinary results.",
+    "kind": "library",
+    "group": "Testing, documents and accessible interfaces"
+  },
+  {
+    "slug": "assert_close_count",
+    "title": "Assert Close Count",
+    "description": "Count coordinate deviations exceeding an absolute plus relative reference tolerance. Reject unequal vectors or negative tolerances.",
+    "kind": "library",
+    "group": "Testing, documents and accessible interfaces"
+  },
+  {
+    "slug": "focus_next_enabled",
+    "title": "Focus Next Enabled",
+    "description": "Return the next enabled control index in a circular tab order. Return minus one when every control is disabled or the starting index is invalid.",
+    "kind": "library",
+    "group": "Testing, documents and accessible interfaces"
+  }
+]

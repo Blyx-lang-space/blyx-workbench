@@ -1,0 +1,28 @@
+// Count coordinate deviations exceeding an absolute plus relative reference tolerance. Reject unequal vectors or negative tolerances.
+
+pub fn assert_close_count(actual: vector, reference: vector, atol: f64, rtol: f64) -> i64 {
+    if len(actual)!=len(reference) || atol<0.0 || rtol<0.0 {
+        return -1;
+    }
+    let mut errors = 0;
+    let mut i = 0;
+    while i<len(actual) {
+        let a = at(actual,i);
+        let b = at(reference,i);
+        let diff = if a>b {
+            a-b
+        } else {
+            b-a
+        };
+        let scale = if b<0.0 {
+            -b
+        } else {
+            b
+        };
+        if diff>atol+rtol*scale {
+            errors += 1;
+        }
+        i += 1;
+    }
+    errors
+}

@@ -1,0 +1,7 @@
+use vendor::peak_sample_index::peak_sample_index;
+
+fn main() {
+    println!(peak_sample_index([1,-4,3]) == 1);
+    println!(peak_sample_index([-4,4]) == 0);
+    println!(peak_sample_index([]) == -1);
+}

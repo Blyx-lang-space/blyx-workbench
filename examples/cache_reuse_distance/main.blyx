@@ -1,0 +1,5 @@
+use vendor::cache_reuse_distance::cache_reuse_distance;
+
+fn main() {
+    println!(cache_reuse_distance([1,2,2,3,1],4));
+}

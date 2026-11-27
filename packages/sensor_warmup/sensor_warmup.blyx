@@ -1,0 +1,62 @@
+// Hold measurements during a sensor warm-up countdown and restart calibration after a reset.
+use std::cli;
+
+pub fn sensor_warmup_start() -> vector { [0, 0, 0] }
+
+pub fn sensor_warmup_step(snapshot: vector, event: str, value: f64) -> vector {
+    if len(snapshot) != 3 { return []; }
+    let phase = at(snapshot, 0);
+    let saved = at(snapshot, 1);
+    let previous = at(snapshot, 2);
+    if !(phase >= 0.0 && phase < 3.0 && phase % 1.0 == 0.0 && previous >= 0.0 && previous < 5.0 && previous % 1.0 == 0.0 && saved >= 0.0 && saved <= 9007199254740991.0 && saved % 1.0 == 0.0) { return []; }
+    if !(value >= 0.0 && value <= 1000000000.0 && value % 1.0 == 0.0) { return [phase, saved, 0]; }
+    // idle
+    if phase == 0.0 {
+        if event == "power" && value>0.0 {
+            return [1, value, 1]; // discard_initial
+        }
+    }
+    // warming
+    if phase == 1.0 {
+        if event == "sample" && saved>1.0 {
+            return [1, saved-1.0, 2]; // discard_sample
+        }
+        if event == "sample" && saved==1.0 {
+            return [2, 0.0, 3]; // signal_ready
+        }
+    }
+    // ready
+    if phase == 2.0 {
+        if event == "sample" {
+            return [2, value, 4]; // store_sample
+        }
+        if event == "reset" && value>0.0 {
+            return [1, value, 1]; // discard_initial
+        }
+    }
+    [phase, saved, 0]
+}
+
+pub fn sensor_warmup_command(snapshot: vector) -> str {
+    if len(snapshot) != 3 { return "invalid"; }
+    let action = at(snapshot, 2);
+    if action == 0.0 { return "reject"; }
+    if action == 1.0 { return "discard_initial"; }
+    if action == 2.0 { return "discard_sample"; }
+    if action == 3.0 { return "signal_ready"; }
+    if action == 4.0 { return "store_sample"; }
+    "invalid"
+}
+
+// Stop at the first rejected event. No host effects run during replay.
+pub fn sensor_warmup_replay(events: arglist, values: vector) -> vector {
+    if args_len(events) != len(values) { return []; }
+    let mut state = sensor_warmup_start();
+    let mut i = 0;
+    while i < len(values) {
+        state = sensor_warmup_step(state, args_at(events, i), at(values, i));
+        if at(state, 2) == 0.0 { return []; }
+        i += 1;
+    }
+    state
+}

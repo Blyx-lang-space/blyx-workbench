@@ -1,0 +1,5 @@
+use vendor::bracket_depth::bracket_depth;
+
+fn main() {
+    println!(bracket_depth([1,1,-1,-1]));
+}

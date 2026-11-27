@@ -1,0 +1,7 @@
+use vendor::pixel_luma::pixel_luma;
+
+fn main() {
+    println!(pixel_luma(255,255,255) == 255);
+    println!(pixel_luma(255,0,0) == 77);
+    println!(pixel_luma(0,256,0) == -1);
+}

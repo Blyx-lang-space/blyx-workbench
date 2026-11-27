@@ -1,0 +1,5 @@
+use vendor::sorted_overlap_count::sorted_overlap_count;
+
+fn main() {
+    println!(sorted_overlap_count([1,2,2,2],[2,2,4]));
+}

@@ -1,0 +1,14 @@
+// Find the least buddy allocator order that holds a request in positive equal base blocks. Order zero uses one block.
+
+pub fn buddy_order(bytes: i64, block: i64) -> i64 {
+    if bytes<0 || block <= 0 {
+        return -1;
+    }
+    let mut cap = block;
+    let mut order = 0;
+    while cap<bytes {
+        cap = cap*2;
+        order += 1;
+    }
+    order
+}

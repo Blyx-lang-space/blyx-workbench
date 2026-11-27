@@ -1,0 +1,5 @@
+use vendor::isbn10_check::isbn10_check;
+
+fn main() {
+    println!(isbn10_check([0,3,0,6,4,0,6,1,5,2]));
+}

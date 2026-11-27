@@ -1,0 +1,12 @@
+// Distribute minor units across equal installments, assigning one extra unit to each earliest installment until the remainder is exhausted.
+
+pub fn installment_piece(amount: i64, count: i64, index: i64) -> i64 {
+    if amount<0 || count <= 0 || index<0 || index >= count {
+        return -1;
+    }
+    let base = amount/count;
+    if index<amount%count {
+        return base+1;
+    }
+    base
+}

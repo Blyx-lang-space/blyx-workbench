@@ -1,0 +1,5 @@
+use vendor::serial_newer::serial_newer;
+
+fn main() {
+    println!(serial_newer(1,4294967295));
+}

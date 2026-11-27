@@ -1,0 +1,18 @@
+// Count half-open reservations overlapping a proposed half-open time slot. Ignore empty reservations.
+
+pub fn slot_conflict_count(starts: vector, ends: vector, start: f64, finish: f64) -> i64 {
+    if len(starts)!=len(ends) || finish <= start {
+        return -1;
+    }
+    let mut count = 0;
+    let mut i = 0;
+    while i<len(starts) {
+        let a = at(starts,i);
+        let b = at(ends,i);
+        if a<b && a<finish && b>start {
+            count += 1;
+        }
+        i += 1;
+    }
+    count
+}

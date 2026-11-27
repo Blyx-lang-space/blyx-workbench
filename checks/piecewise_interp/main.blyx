@@ -1,0 +1,10 @@
+use vendor::piecewise_interp::piecewise_interp;
+
+fn main() {
+    let difference_0 = piecewise_interp([0,4,8],[1,5,9],2.0) - (3.0);
+    println!(difference_0 >= -0.000000001 && difference_0 <= 0.000000001);
+    let difference_1 = piecewise_interp([0,4],[1,2],8.0) - (2.0);
+    println!(difference_1 >= -0.000000001 && difference_1 <= 0.000000001);
+    let difference_2 = piecewise_interp([],[],1.0) - (0.0);
+    println!(difference_2 >= -0.000000001 && difference_2 <= 0.000000001);
+}

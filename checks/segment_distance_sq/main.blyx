@@ -1,0 +1,10 @@
+use vendor::segment_distance_sq::segment_distance_sq;
+
+fn main() {
+    let difference_0 = segment_distance_sq(1.0,3.0,0.0,0.0,2.0,0.0) - (9.0);
+    println!(difference_0 >= -0.000000001 && difference_0 <= 0.000000001);
+    let difference_1 = segment_distance_sq(4.0,0.0,0.0,0.0,2.0,0.0) - (4.0);
+    println!(difference_1 >= -0.000000001 && difference_1 <= 0.000000001);
+    let difference_2 = segment_distance_sq(3.0,4.0,0.0,0.0,0.0,0.0) - (25.0);
+    println!(difference_2 >= -0.000000001 && difference_2 <= 0.000000001);
+}

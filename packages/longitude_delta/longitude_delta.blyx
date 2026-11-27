@@ -1,0 +1,9 @@
+// Find the shortest signed longitude change in degrees in the half-open interval from minus 180 to 180.
+
+pub fn longitude_delta(start: f64, finish: f64) -> f64 {
+    let shifted = (finish-start+180.0)%360.0;
+    if shifted<0.0 {
+        return shifted+180.0;
+    }
+    shifted-180.0
+}

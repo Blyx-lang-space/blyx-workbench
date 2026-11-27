@@ -1,0 +1,5 @@
+use vendor::utf16_units::utf16_units;
+
+fn main() {
+    println!(utf16_units([65,128512]));
+}

@@ -1,0 +1,5 @@
+use vendor::majority_index::majority_index;
+
+fn main() {
+    println!(majority_index([7,7,2]));
+}

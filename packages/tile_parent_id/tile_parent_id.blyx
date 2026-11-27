@@ -1,0 +1,10 @@
+// Map a row-major square tile ID into its parent in an even-width tile level. Reject invalid IDs and odd widths.
+
+pub fn tile_parent_id(tile: i64, width: i64) -> i64 {
+    if width <= 1 || width%2 != 0 || tile<0 || tile >= width*width {
+        return -1;
+    }
+    let row = tile/width;
+    let col = tile%width;
+    (row/2)*(width/2)+col/2
+}

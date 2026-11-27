@@ -1,0 +1,10 @@
+use vendor::simpson_uniform::simpson_uniform;
+
+fn main() {
+    let difference_0 = simpson_uniform([0,1,4],1.0) - (2.6666666666666665);
+    println!(difference_0 >= -0.000000001 && difference_0 <= 0.000000001);
+    let difference_1 = simpson_uniform([3,3,3,3,3],1.0) - (12.0);
+    println!(difference_1 >= -0.000000001 && difference_1 <= 0.000000001);
+    let difference_2 = simpson_uniform([2,2],1.0) - (0.0);
+    println!(difference_2 >= -0.000000001 && difference_2 <= 0.000000001);
+}

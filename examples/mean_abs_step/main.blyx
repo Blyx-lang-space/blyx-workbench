@@ -1,0 +1,5 @@
+use vendor::mean_abs_step::mean_abs_step;
+
+fn main() {
+    println!(mean_abs_step([2,5,1]));
+}

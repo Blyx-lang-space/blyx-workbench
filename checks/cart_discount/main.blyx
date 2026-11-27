@@ -1,0 +1,7 @@
+use vendor::cart_discount::cart_discount;
+
+fn main() {
+    println!(cart_discount(999,1000,500) == 99);
+    println!(cart_discount(2000,5000,300) == 300);
+    println!(cart_discount(1,10001,1) == -1);
+}

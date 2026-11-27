@@ -1,0 +1,5 @@
+use vendor::gini_impurity::gini_impurity;
+
+fn main() {
+    println!(gini_impurity([2,2]));
+}

@@ -1,0 +1,5 @@
+use vendor::pair_concordance::pair_concordance;
+
+fn main() {
+    println!(pair_concordance([1,2,3],[3,2,1]));
+}

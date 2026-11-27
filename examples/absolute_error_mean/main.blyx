@@ -1,0 +1,5 @@
+use vendor::absolute_error_mean::absolute_error_mean;
+
+fn main() {
+    println!(absolute_error_mean([2,4],[4,2]));
+}

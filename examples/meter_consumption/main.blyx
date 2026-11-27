@@ -1,0 +1,5 @@
+use vendor::meter_consumption::meter_consumption;
+
+fn main() {
+    println!(meter_consumption(98,3,100));
+}

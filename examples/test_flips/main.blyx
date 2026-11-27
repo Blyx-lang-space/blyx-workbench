@@ -1,0 +1,5 @@
+use vendor::test_flips::test_flips;
+
+fn main() {
+    println!(test_flips([0,1,1,0,1]));
+}

@@ -1,0 +1,11 @@
+// Interpret an unsigned 16-bit PCM word as a signed sample. Values outside the word range return minus 32769.
+
+pub fn pcm_sign_extend(word: i64) -> i64 {
+    if word<0 || word>65535 {
+        return -32769;
+    }
+    if word >= 32768 {
+        return word-65536;
+    }
+    word
+}

@@ -1,0 +1,5 @@
+use vendor::lag_product::lag_product;
+
+fn main() {
+    println!(lag_product([1,2,3],1));
+}

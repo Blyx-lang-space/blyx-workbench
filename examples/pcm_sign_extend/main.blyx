@@ -1,0 +1,5 @@
+use vendor::pcm_sign_extend::pcm_sign_extend;
+
+fn main() {
+    println!(pcm_sign_extend(65535));
+}

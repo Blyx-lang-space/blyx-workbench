@@ -1,0 +1,8 @@
+// Map a calendar month to a one-based fiscal quarter for a configurable starting month.
+
+pub fn quarter_index(month: i64, fiscal_start: i64) -> i64 {
+    if month<1 || month>12 || fiscal_start<1 || fiscal_start>12 {
+        return -1;
+    }
+    ((month-fiscal_start+12)%12)/3+1
+}

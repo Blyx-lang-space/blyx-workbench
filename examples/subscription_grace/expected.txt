@@ -1,0 +1,6 @@
+open_term
+begin_grace
+set_grace_end
+reject
+pause_service
+restore_service

@@ -1,0 +1,8 @@
+// Map a logical block address to a disk in a round-robin stripe layout with configurable blocks per stripe.
+
+pub fn striped_owner(block: i64, stripe: i64, disks: i64) -> i64 {
+    if block<0 || stripe <= 0 || disks <= 0 {
+        return -1;
+    }
+    (block/stripe)%disks
+}

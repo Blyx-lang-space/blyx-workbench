@@ -1,0 +1,5 @@
+use vendor::pixel_luma::pixel_luma;
+
+fn main() {
+    println!(pixel_luma(255,255,255));
+}

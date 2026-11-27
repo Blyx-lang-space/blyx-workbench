@@ -1,0 +1,7 @@
+use vendor::session_count::session_count;
+
+fn main() {
+    println!(session_count([1,4,8,20],4.0) == 2);
+    println!(session_count([1,5],4.0) == 1);
+    println!(session_count([3,1],2.0) == -1);
+}

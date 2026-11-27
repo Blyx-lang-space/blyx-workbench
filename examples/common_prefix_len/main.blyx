@@ -1,0 +1,5 @@
+use vendor::common_prefix_len::common_prefix_len;
+
+fn main() {
+    println!(common_prefix_len([4,7,9],[4,7,8]));
+}

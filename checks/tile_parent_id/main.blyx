@@ -1,0 +1,7 @@
+use vendor::tile_parent_id::tile_parent_id;
+
+fn main() {
+    println!(tile_parent_id(15,4) == 3);
+    println!(tile_parent_id(4,4) == 0);
+    println!(tile_parent_id(9,3) == -1);
+}

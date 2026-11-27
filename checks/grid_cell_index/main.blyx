@@ -1,0 +1,7 @@
+use vendor::grid_cell_index::grid_cell_index;
+
+fn main() {
+    println!(grid_cell_index(2,1,4,3) == 6);
+    println!(grid_cell_index(0,0,1,1) == 0);
+    println!(grid_cell_index(4,0,4,3) == -1);
+}

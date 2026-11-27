@@ -1,0 +1,5 @@
+use vendor::shelf_life_pick::shelf_life_pick;
+
+fn main() {
+    println!(shelf_life_pick([8,7,9],[2,5,6],7.0,4.0));
+}

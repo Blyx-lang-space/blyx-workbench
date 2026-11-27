@@ -1,0 +1,7 @@
+use vendor::luhn_digits::luhn_digits;
+
+fn main() {
+    println!(luhn_digits([7,9,9,2,7,3,9,8,7,1,3]) == true);
+    println!(luhn_digits([7,9,9,2,7,3,9,8,7,1,4]) == false);
+    println!(luhn_digits([]) == false);
+}

@@ -1,0 +1,22 @@
+// Choose an available replica from precomputed rendezvous hash scores, resolving ties by lowest index. Positive flags indicate available replicas.
+
+pub fn rendezvous_winner(scores: vector, available: vector) -> i64 {
+    if len(scores)!=len(available) {
+        return -1;
+    }
+    let mut best = -1;
+    let mut i = 0;
+    while i<len(scores) {
+        if at(available,i)>0.0 {
+            if best<0 {
+                best = i;
+            } else {
+                if at(scores,i)>at(scores,best) {
+                    best = i;
+                }
+            }
+        }
+        i += 1;
+    }
+    best
+}

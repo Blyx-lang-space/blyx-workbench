@@ -1,0 +1,10 @@
+use vendor::gini_impurity::gini_impurity;
+
+fn main() {
+    let difference_0 = gini_impurity([2,2]) - (0.5);
+    println!(difference_0 >= -0.000000001 && difference_0 <= 0.000000001);
+    let difference_1 = gini_impurity([3,0]) - (0.0);
+    println!(difference_1 >= -0.000000001 && difference_1 <= 0.000000001);
+    let difference_2 = gini_impurity([-1]) - (-1.0);
+    println!(difference_2 >= -0.000000001 && difference_2 <= 0.000000001);
+}

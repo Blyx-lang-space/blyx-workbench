@@ -1,0 +1,39 @@
+use std::cli;
+use std::text;
+use vendor::edit_lease::edit_lease;
+
+fn main() {
+    let arguments = cli_args();
+    if args_len(arguments) > 0 {
+        if args_len(arguments) % 2 != 0 {
+            stderr_line("Expected event and value pairs");
+            process_exit(2);
+        }
+        let mut live = edit_lease_start();
+        let mut i = 0;
+        while i < args_len(arguments) {
+            let input = args_at(arguments, i + 1);
+            if !text_is_number(input) {
+                stderr_line("Expected a whole numeric event value");
+                process_exit(2);
+            }
+            live = edit_lease_step(live, args_at(arguments, i), text_number(input));
+            let command = edit_lease_command(live);
+            println!(command);
+            if command == "reject" { process_exit(1); }
+            i += 2;
+        }
+        return;
+    }
+    let mut state = edit_lease_start();
+    state = edit_lease_step(state, "acquire", 10.0);
+    println!(edit_lease_command(state));
+    state = edit_lease_step(state, "renew", 9.0);
+    println!(edit_lease_command(state));
+    state = edit_lease_step(state, "renew", 20.0);
+    println!(edit_lease_command(state));
+    state = edit_lease_step(state, "clock", 12.0);
+    println!(edit_lease_command(state));
+    state = edit_lease_step(state, "clock", 20.0);
+    println!(edit_lease_command(state));
+}

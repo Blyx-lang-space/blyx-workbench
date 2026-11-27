@@ -1,0 +1,17 @@
+// Find the first cadence tick at or after a time, anchored to an initial tick. Period must be positive.
+
+pub fn next_cadence(origin: i64, period: i64, time: i64) -> i64 {
+    if period <= 0 {
+        return -1;
+    }
+    if time <= origin {
+        return origin;
+    }
+    let elapsed = time-origin;
+    let extra = if elapsed%period == 0 {
+        0
+    } else {
+        1
+    };
+    origin+(elapsed/period+extra)*period
+}

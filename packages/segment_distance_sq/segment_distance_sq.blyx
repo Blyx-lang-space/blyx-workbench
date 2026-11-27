@@ -1,0 +1,20 @@
+// Return squared Euclidean distance from a point to a closed segment, including the zero-length case.
+
+pub fn segment_distance_sq(px: f64, py: f64, ax: f64, ay: f64, bx: f64, by: f64) -> f64 {
+    let dx = bx-ax;
+    let dy = by-ay;
+    let span = dx*dx+dy*dy;
+    let mut t = 0.0;
+    if span>0.0 {
+        t = ((px-ax)*dx+(py-ay)*dy)/span;
+    }
+    if t<0.0 {
+        t = 0.0;
+    }
+    if t>1.0 {
+        t = 1.0;
+    }
+    let x = px-ax-t*dx;
+    let y = py-ay-t*dy;
+    x*x+y*y
+}

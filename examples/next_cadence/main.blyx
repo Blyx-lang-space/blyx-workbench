@@ -1,0 +1,5 @@
+use vendor::next_cadence::next_cadence;
+
+fn main() {
+    println!(next_cadence(5,10,16));
+}

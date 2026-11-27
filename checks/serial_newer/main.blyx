@@ -1,0 +1,7 @@
+use vendor::serial_newer::serial_newer;
+
+fn main() {
+    println!(serial_newer(1,4294967295) == true);
+    println!(serial_newer(0,2147483648) == false);
+    println!(serial_newer(3,4) == false);
+}

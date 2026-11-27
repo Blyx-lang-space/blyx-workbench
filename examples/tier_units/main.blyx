@@ -1,0 +1,5 @@
+use vendor::tier_units::tier_units;
+
+fn main() {
+    println!(tier_units(25,10,20));
+}

@@ -1,0 +1,12 @@
+// Return the zero-based index of the first row that breaks ascending order, or minus one when sorted.
+
+pub fn first_inversion(items: vector) -> i64 {
+    let mut i = 1;
+    while i<len(items) {
+        if at(items,i)<at(items,i-1) {
+            return i;
+        }
+        i += 1;
+    }
+    return -1;
+}

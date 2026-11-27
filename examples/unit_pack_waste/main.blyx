@@ -1,0 +1,5 @@
+use vendor::unit_pack_waste::unit_pack_waste;
+
+fn main() {
+    println!(unit_pack_waste(13,6));
+}

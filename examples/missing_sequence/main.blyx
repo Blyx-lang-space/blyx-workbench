@@ -1,0 +1,5 @@
+use vendor::missing_sequence::missing_sequence;
+
+fn main() {
+    println!(missing_sequence([3,3,4,6],3.0));
+}

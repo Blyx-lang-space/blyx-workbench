@@ -1,0 +1,5 @@
+use vendor::assert_close_count::assert_close_count;
+
+fn main() {
+    println!(assert_close_count([12,8],[10,8],1.0,0.0));
+}

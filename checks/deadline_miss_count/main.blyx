@@ -1,0 +1,7 @@
+use vendor::deadline_miss_count::deadline_miss_count;
+
+fn main() {
+    println!(deadline_miss_count([3,4,2],[3,6,8]) == 2);
+    println!(deadline_miss_count([2],[2]) == 0);
+    println!(deadline_miss_count([],[2]) == -1);
+}

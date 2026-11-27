@@ -1,0 +1,10 @@
+use vendor::polygon_double_area::polygon_double_area;
+
+fn main() {
+    let difference_0 = polygon_double_area([0,2,2,0],[0,0,3,3]) - (12.0);
+    println!(difference_0 >= -0.000000001 && difference_0 <= 0.000000001);
+    let difference_1 = polygon_double_area([0,0,2],[0,3,0]) - (6.0);
+    println!(difference_1 >= -0.000000001 && difference_1 <= 0.000000001);
+    let difference_2 = polygon_double_area([],[]) - (0.0);
+    println!(difference_2 >= -0.000000001 && difference_2 <= 0.000000001);
+}

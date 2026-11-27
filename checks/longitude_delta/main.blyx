@@ -1,0 +1,10 @@
+use vendor::longitude_delta::longitude_delta;
+
+fn main() {
+    let difference_0 = longitude_delta(170.0,-170.0) - (20.0);
+    println!(difference_0 >= -0.000000001 && difference_0 <= 0.000000001);
+    let difference_1 = longitude_delta(-170.0,170.0) - (-20.0);
+    println!(difference_1 >= -0.000000001 && difference_1 <= 0.000000001);
+    let difference_2 = longitude_delta(0.0,180.0) - (-180.0);
+    println!(difference_2 >= -0.000000001 && difference_2 <= 0.000000001);
+}

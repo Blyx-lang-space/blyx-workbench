@@ -1,0 +1,5 @@
+use vendor::session_count::session_count;
+
+fn main() {
+    println!(session_count([1,4,8,20],4.0));
+}

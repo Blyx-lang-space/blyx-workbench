@@ -1,0 +1,7 @@
+use vendor::majority_index::majority_index;
+
+fn main() {
+    println!(majority_index([7,7,2]) == 0);
+    println!(majority_index([1,2]) == -1);
+    println!(majority_index([]) == -1);
+}

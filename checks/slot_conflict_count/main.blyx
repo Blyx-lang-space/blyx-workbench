@@ -1,0 +1,7 @@
+use vendor::slot_conflict_count::slot_conflict_count;
+
+fn main() {
+    println!(slot_conflict_count([0,5,8],[5,7,9],5.0,8.0) == 1);
+    println!(slot_conflict_count([],[],0.0,1.0) == 0);
+    println!(slot_conflict_count([],[],1.0,1.0) == -1);
+}

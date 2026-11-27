@@ -1,0 +1,23 @@
+// Count sign changes in sampled audio, ignoring zero-valued plateaus.
+
+pub fn zero_cross_count(samples: vector) -> i64 {
+    let mut sign = 0;
+    let mut count = 0;
+    let mut i = 0;
+    while i<len(samples) {
+        let x = at(samples,i);
+        if x != 0.0 {
+            let next = if x<0.0 {
+                -1
+            } else {
+                1
+            };
+            if sign != 0 && sign != next {
+                count += 1;
+            }
+            sign = next;
+        }
+        i += 1;
+    }
+    count
+}

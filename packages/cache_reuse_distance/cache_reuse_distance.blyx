@@ -1,0 +1,28 @@
+// Count distinct addresses since the previous identical reference to estimate LRU stack distance. A cold reference returns minus one.
+
+pub fn cache_reuse_distance(trace: vector, index: i64) -> i64 {
+    if index<0 || index >= len(trace) {
+        return -1;
+    }
+    let key = at(trace,index);
+    let mut prior = index-1;
+    while prior >= 0 && at(trace,prior)!=key {
+        prior -= 1;
+    }
+    if prior<0 {
+        return -1;
+    }
+    let mut count = 0;
+    let mut i = prior+1;
+    while i<index {
+        let mut j = prior+1;
+        while j<i && at(trace,j)!=at(trace,i) {
+            j += 1;
+        }
+        if j == i {
+            count += 1;
+        }
+        i += 1;
+    }
+    count
+}

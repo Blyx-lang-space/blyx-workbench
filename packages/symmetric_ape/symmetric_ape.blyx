@@ -1,0 +1,33 @@
+// Compute mean symmetric absolute percentage error on a 0 to 200 scale with zero contribution when both values are zero.
+
+pub fn symmetric_ape(actual: vector, predicted: vector) -> f64 {
+    if len(actual)==0 || len(actual)!=len(predicted) {
+        return -1.0;
+    }
+    let mut i = 0;
+    let mut total = 0.0;
+    while i<len(actual) {
+        let a = at(actual,i);
+        let b = at(predicted,i);
+        let aa = if a<0.0 {
+            -a
+        } else {
+            a
+        };
+        let bb = if b<0.0 {
+            -b
+        } else {
+            b
+        };
+        let d = if a>b {
+            a-b
+        } else {
+            b-a
+        };
+        if aa+bb>0.0 {
+            total += 200.0*d/(aa+bb);
+        }
+        i += 1;
+    }
+    total/at([len(actual)],0)
+}

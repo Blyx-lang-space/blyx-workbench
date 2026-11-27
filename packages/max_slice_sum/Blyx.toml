@@ -1,0 +1,3 @@
+[package]
+name = "max_slice_sum"
+version = "0.1.0"

@@ -1,0 +1,7 @@
+use vendor::quarter_index::quarter_index;
+
+fn main() {
+    println!(quarter_index(1,4) == 4);
+    println!(quarter_index(4,4) == 1);
+    println!(quarter_index(0,4) == -1);
+}

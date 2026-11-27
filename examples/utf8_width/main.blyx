@@ -1,0 +1,5 @@
+use vendor::utf8_width::utf8_width;
+
+fn main() {
+    println!(utf8_width(128512));
+}

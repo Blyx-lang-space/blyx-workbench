@@ -1,0 +1,5 @@
+use vendor::coverage_minutes::coverage_minutes;
+
+fn main() {
+    println!(coverage_minutes([1,6],[4,10],2.0,8.0));
+}

@@ -1,0 +1,5 @@
+use vendor::cash_rounding::cash_rounding;
+
+fn main() {
+    println!(cash_rounding(103,5));
+}

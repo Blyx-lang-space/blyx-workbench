@@ -1,0 +1,7 @@
+use vendor::next_cadence::next_cadence;
+
+fn main() {
+    println!(next_cadence(5,10,16) == 25);
+    println!(next_cadence(5,10,15) == 15);
+    println!(next_cadence(5,10,0) == 5);
+}

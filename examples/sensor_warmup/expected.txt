@@ -1,0 +1,4 @@
+discard_initial
+discard_sample
+signal_ready
+store_sample

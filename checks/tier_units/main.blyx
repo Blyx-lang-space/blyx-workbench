@@ -1,0 +1,7 @@
+use vendor::tier_units::tier_units;
+
+fn main() {
+    println!(tier_units(25,10,20) == 10);
+    println!(tier_units(14,10,20) == 4);
+    println!(tier_units(9,10,20) == 0);
+}

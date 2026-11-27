@@ -1,0 +1,5 @@
+use vendor::median_three::median_three;
+
+fn main() {
+    println!(median_three(2.0,30.0,3.0));
+}

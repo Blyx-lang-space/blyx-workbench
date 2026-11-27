@@ -1,0 +1,12 @@
+// Sum squared amplitudes of a finite signal block for comparing energy across equal-length windows.
+
+pub fn signal_energy(samples: vector) -> f64 {
+    let mut total = 0.0;
+    let mut i = 0;
+    while i<len(samples) {
+        let sample = at(samples,i);
+        total += sample*sample;
+        i += 1;
+    }
+    total
+}

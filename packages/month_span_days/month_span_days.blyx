@@ -1,0 +1,17 @@
+// Return the Gregorian length of a named month for positive civil years. Invalid months and years return minus one.
+
+pub fn month_span_days(year: i64, month: i64) -> i64 {
+    if year<1 || month<1 || month>12 {
+        return -1;
+    }
+    if month == 2 {
+        if year%400 == 0 || (year%4 == 0 && year%100 != 0) {
+            return 29;
+        }
+        return 28;
+    }
+    if month == 4 || month == 6 || month == 9 || month == 11 {
+        return 30;
+    }
+    31
+}

@@ -1,0 +1,16 @@
+name: Verify Blyx packages
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Install a checksum-verified compiler
+        run: |
+          curl --fail --location --retry 3 https://github.com/Rahulchaube1/blyxxxx/releases/download/v0.2.2/blyx-v0.2.2-x86_64-unknown-linux-gnu.tar.gz -o "$RUNNER_TEMP/blyxc.tgz"
+          echo "bcbd5fe88a9f8bee4151f00e451e2a5e1047ea9f22b37337861bf0cf1774c482  $RUNNER_TEMP/blyxc.tgz" | sha256sum -c -
+          tar -xzf "$RUNNER_TEMP/blyxc.tgz" -C "$RUNNER_TEMP"
+          compiler=$(find "$RUNNER_TEMP" -type f -name blyxc -print -quit)
+          python3 tools/check.py --compiler "$compiler"

@@ -1,0 +1,5 @@
+use vendor::simpson_uniform::simpson_uniform;
+
+fn main() {
+    println!(simpson_uniform([0,1,4],1.0));
+}

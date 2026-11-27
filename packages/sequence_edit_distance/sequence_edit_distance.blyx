@@ -1,0 +1,35 @@
+// Compute unit-cost Levenshtein distance between two token ID sequences using one dynamic programming row.
+use std::buffer;
+
+pub fn sequence_edit_distance(left: vector, right: vector) -> f64 {
+    let mut row = buffer_fill(len(right)+1,0.0);
+    let mut j = 0;
+    while j <= len(right) {
+        row = buffer_set(row,j,at([j],0));
+        j += 1;
+    }
+    let mut i = 1;
+    while i <= len(left) {
+        let mut diagonal = at(row,0);
+        row = buffer_set(row,0,at([i],0));
+        j = 1;
+        while j <= len(right) {
+            let above = at(row,j);
+            let mut best = diagonal;
+            if at(left,i-1)!=at(right,j-1) {
+                best += 1.0;
+            }
+            if above+1.0<best {
+                best = above+1.0;
+            }
+            if at(row,j-1)+1.0<best {
+                best = at(row,j-1)+1.0;
+            }
+            row = buffer_set(row,j,best);
+            diagonal = above;
+            j += 1;
+        }
+        i += 1;
+    }
+    at(row,len(right))
+}

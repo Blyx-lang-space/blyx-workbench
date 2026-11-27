@@ -1,0 +1,5 @@
+use vendor::packbits_extent::packbits_extent;
+
+fn main() {
+    println!(packbits_extent([1,8,9,254,7,128]));
+}

@@ -1,0 +1,5 @@
+use vendor::nearest_site::nearest_site;
+
+fn main() {
+    println!(nearest_site([0,2,9],[0,0,0],3.0,0.0));
+}

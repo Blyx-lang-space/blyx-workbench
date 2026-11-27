@@ -1,0 +1,25 @@
+// Measure total Manhattan travel along a rectilinear path. Mismatched coordinate arrays return minus one.
+
+pub fn polyline_taxicab(xs: vector, ys: vector) -> f64 {
+    if len(xs)!=len(ys) {
+        return -1.0;
+    }
+    let mut distance = 0.0;
+    let mut i = 1;
+    while i<len(xs) {
+        let dx = at(xs,i)-at(xs,i-1);
+        let dy = at(ys,i)-at(ys,i-1);
+        distance += if dx<0.0 {
+            -dx
+        } else {
+            dx
+        };
+        distance += if dy<0.0 {
+            -dy
+        } else {
+            dy
+        };
+        i += 1;
+    }
+    distance
+}

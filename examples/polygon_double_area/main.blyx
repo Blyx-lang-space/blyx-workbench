@@ -1,0 +1,5 @@
+use vendor::polygon_double_area::polygon_double_area;
+
+fn main() {
+    println!(polygon_double_area([0,2,2,0],[0,0,3,3]));
+}

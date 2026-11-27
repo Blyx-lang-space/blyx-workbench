@@ -1,0 +1,5 @@
+use vendor::installment_piece::installment_piece;
+
+fn main() {
+    println!(installment_piece(10,3,0));
+}

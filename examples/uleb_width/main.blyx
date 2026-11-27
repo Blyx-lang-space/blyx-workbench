@@ -1,0 +1,5 @@
+use vendor::uleb_width::uleb_width;
+
+fn main() {
+    println!(uleb_width(127));
+}

@@ -1,0 +1,19 @@
+// Summarize average absolute deviation between paired targets and predictions. Empty or unequal batches return minus one.
+
+pub fn absolute_error_mean(actual: vector, predicted: vector) -> f64 {
+    if len(actual)==0 || len(actual)!=len(predicted) {
+        return -1.0;
+    }
+    let mut total = 0.0;
+    let mut i = 0;
+    while i<len(actual) {
+        let d = at(actual,i)-at(predicted,i);
+        total += if d<0.0 {
+            -d
+        } else {
+            d
+        };
+        i += 1;
+    }
+    total/at([len(actual)],0)
+}

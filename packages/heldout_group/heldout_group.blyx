@@ -1,0 +1,20 @@
+// Identify the nth distinct group in first-seen order for leave-one-group-out validation. Return its first row index or minus one.
+
+pub fn heldout_group(groups: vector, fold: i64) -> i64 {
+    let mut distinct = 0;
+    let mut i = 0;
+    while i<len(groups) {
+        let mut j = 0;
+        while j<i && at(groups,j)!=at(groups,i) {
+            j += 1;
+        }
+        if i == j {
+            if distinct == fold {
+                return i;
+            }
+            distinct += 1;
+        }
+        i += 1;
+    }
+    return -1;
+}

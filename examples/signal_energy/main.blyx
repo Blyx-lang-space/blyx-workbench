@@ -1,0 +1,5 @@
+use vendor::signal_energy::signal_energy;
+
+fn main() {
+    println!(signal_energy([3,-4]));
+}

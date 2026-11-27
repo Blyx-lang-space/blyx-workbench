@@ -1,0 +1,5 @@
+use vendor::zigzag_encode::zigzag_encode;
+
+fn main() {
+    println!(zigzag_encode(-2));
+}

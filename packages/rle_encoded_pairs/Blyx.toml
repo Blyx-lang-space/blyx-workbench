@@ -1,0 +1,3 @@
+[package]
+name = "rle_encoded_pairs"
+version = "0.1.0"

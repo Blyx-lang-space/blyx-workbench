@@ -1,0 +1,5 @@
+use vendor::longitude_delta::longitude_delta;
+
+fn main() {
+    println!(longitude_delta(170.0,-170.0));
+}

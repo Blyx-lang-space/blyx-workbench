@@ -1,0 +1,5 @@
+use vendor::weekday_mask_count::weekday_mask_count;
+
+fn main() {
+    println!(weekday_mask_count(4,4,[1,1,1,1,1,0,0]));
+}

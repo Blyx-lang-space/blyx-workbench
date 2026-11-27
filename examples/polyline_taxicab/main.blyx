@@ -1,0 +1,5 @@
+use vendor::polyline_taxicab::polyline_taxicab;
+
+fn main() {
+    println!(polyline_taxicab([0,3,1],[2,2,5]));
+}

@@ -1,0 +1,5 @@
+use vendor::test_streak::test_streak;
+
+fn main() {
+    println!(test_streak([1,0,1,1,0]));
+}

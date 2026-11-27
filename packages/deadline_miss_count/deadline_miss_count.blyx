@@ -1,0 +1,21 @@
+// Count jobs missing absolute deadlines on one nonpreemptive worker in the supplied dispatch order.
+
+pub fn deadline_miss_count(duration: vector, deadline: vector) -> i64 {
+    if len(duration)!=len(deadline) {
+        return -1;
+    }
+    let mut clock = 0.0;
+    let mut missed = 0;
+    let mut i = 0;
+    while i<len(duration) {
+        if at(duration,i)<0.0 {
+            return -1;
+        }
+        clock += at(duration,i);
+        if clock>at(deadline,i) {
+            missed += 1;
+        }
+        i += 1;
+    }
+    missed
+}

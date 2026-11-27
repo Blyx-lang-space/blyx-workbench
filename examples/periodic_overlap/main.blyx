@@ -1,0 +1,5 @@
+use vendor::periodic_overlap::periodic_overlap;
+
+fn main() {
+    println!(periodic_overlap(0,60,1380,30));
+}

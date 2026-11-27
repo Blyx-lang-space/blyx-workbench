@@ -1,0 +1,5 @@
+use vendor::central_slope::central_slope;
+
+fn main() {
+    println!(central_slope([0,1,4],1,1.0));
+}

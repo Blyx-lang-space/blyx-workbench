@@ -1,0 +1,5 @@
+use vendor::burst_backlog::burst_backlog;
+
+fn main() {
+    println!(burst_backlog([4,4],[1,9]));
+}

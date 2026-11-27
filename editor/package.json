@@ -1,0 +1,30 @@
+{
+  "name": "blyx-workbench",
+  "displayName": "Blyx Workbench",
+  "version": "0.1.0",
+  "publisher": "RahulChaube",
+  "description": "Browse 100 Blyx workflow frameworks and 100 libraries by task. Read each package guide offline or copy its versioned Nest install command.",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "icon": "icon.png",
+  "main": "./extension.cjs",
+  "categories": [
+    "Programming Languages",
+    "Education"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rahulchaube1/blyx-workbench.git"
+  },
+  "homepage": "https://www.blyx-lang.space/articles/workbench",
+  "contributes": {
+    "commands": [
+      {
+        "command": "blyxWorkbench.browse",
+        "title": "Blyx Workbench: Browse Packages"
+      }
+    ]
+  }
+}

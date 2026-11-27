@@ -1,0 +1,5 @@
+use vendor::bin_first_fit::bin_first_fit;
+
+fn main() {
+    println!(bin_first_fit([2,9,6],5.0));
+}

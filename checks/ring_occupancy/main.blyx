@@ -1,0 +1,7 @@
+use vendor::ring_occupancy::ring_occupancy;
+
+fn main() {
+    println!(ring_occupancy(6,2,8) == 4);
+    println!(ring_occupancy(3,3,8) == 0);
+    println!(ring_occupancy(0,2,2) == -1);
+}

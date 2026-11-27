@@ -1,0 +1,7 @@
+use vendor::quorum_overlap::quorum_overlap;
+
+fn main() {
+    println!(quorum_overlap(5,3,3) == 1);
+    println!(quorum_overlap(5,2,2) == 0);
+    println!(quorum_overlap(5,6,1) == -1);
+}

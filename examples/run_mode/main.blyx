@@ -1,0 +1,5 @@
+use vendor::run_mode::run_mode;
+
+fn main() {
+    println!(run_mode([1,2,2,5,5]));
+}

@@ -1,0 +1,7 @@
+use vendor::test_flips::test_flips;
+
+fn main() {
+    println!(test_flips([0,1,1,0,1]) == 3);
+    println!(test_flips([0]) == 0);
+    println!(test_flips([5]) == -1);
+}

@@ -1,0 +1,7 @@
+use vendor::periodic_overlap::periodic_overlap;
+
+fn main() {
+    println!(periodic_overlap(0,60,1380,30) == 30);
+    println!(periodic_overlap(10,20,5,25) == 10);
+    println!(periodic_overlap(0,1440,9,9) == 0);
+}

@@ -1,0 +1,8 @@
+// Compute integer BT.601-style luma using fixed weights 77, 150 and 29 with nearest rounding. RGB channels must be bytes.
+
+pub fn pixel_luma(red: i64, green: i64, blue: i64) -> i64 {
+    if red<0 || red>255 || green<0 || green>255 || blue<0 || blue>255 {
+        return -1;
+    }
+    (77*red+150*green+29*blue+128)/256
+}

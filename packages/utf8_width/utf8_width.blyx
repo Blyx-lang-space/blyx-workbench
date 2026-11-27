@@ -1,0 +1,17 @@
+// Return the byte width of a Unicode scalar encoded as UTF-8. Reject surrogate code points and values beyond Unicode.
+
+pub fn utf8_width(scalar: i64) -> i64 {
+    if scalar<0 || scalar>1114111 || (scalar >= 55296 && scalar <= 57343) {
+        return -1;
+    }
+    if scalar<128 {
+        return 1;
+    }
+    if scalar<2048 {
+        return 2;
+    }
+    if scalar<65536 {
+        return 3;
+    }
+    4
+}

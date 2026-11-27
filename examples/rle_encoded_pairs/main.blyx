@@ -1,0 +1,5 @@
+use vendor::rle_encoded_pairs::rle_encoded_pairs;
+
+fn main() {
+    println!(rle_encoded_pairs([1,1,1,2,2],2));
+}

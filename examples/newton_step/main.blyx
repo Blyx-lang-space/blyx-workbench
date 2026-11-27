@@ -1,0 +1,5 @@
+use vendor::newton_step::newton_step;
+
+fn main() {
+    println!(newton_step(3.0,5.0,6.0));
+}

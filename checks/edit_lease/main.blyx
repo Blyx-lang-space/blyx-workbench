@@ -1,0 +1,32 @@
+use std::cli;
+use vendor::edit_lease::edit_lease;
+
+fn main() {
+    let mut state = edit_lease_start();
+    state = edit_lease_step(state, "acquire", 10.0);
+    println!(edit_lease_command(state));
+    state = edit_lease_step(state, "renew", 9.0);
+    println!(edit_lease_command(state));
+    state = edit_lease_step(state, "renew", 20.0);
+    println!(edit_lease_command(state));
+    state = edit_lease_step(state, "clock", 12.0);
+    println!(edit_lease_command(state));
+    state = edit_lease_step(state, "clock", 20.0);
+    println!(edit_lease_command(state));
+    println!(len(edit_lease_step([], "bad", 0.0)));
+    println!(edit_lease_command(edit_lease_step(edit_lease_start(), "unrecognized", 0.0)));
+    println!(len(edit_lease_replay(args_new(), [1])));
+    let mut events = args_new();
+    events = args_push(events, "acquire");
+    events = args_push(events, "renew");
+    events = args_push(events, "clock");
+    println!(edit_lease_command(edit_lease_replay(events, [10, 20, 20])));
+    let branch_0 = edit_lease_step([0, 0, 0], "acquire", 1.0);
+    println!(at(branch_0, 0) == 1.0 && at(branch_0, 1) == 1.0 && edit_lease_command(branch_0) == "grant_until");
+    let branch_1 = edit_lease_step([1, 0, 0], "renew", 1.0);
+    println!(at(branch_1, 0) == 1.0 && at(branch_1, 1) == 1.0 && edit_lease_command(branch_1) == "extend_until");
+    let branch_2 = edit_lease_step([1, 0, 0], "clock", 0.0);
+    println!(at(branch_2, 0) == 0.0 && at(branch_2, 1) == 0.0 && edit_lease_command(branch_2) == "expire");
+    let branch_3 = edit_lease_step([1, 0, 0], "release", 0.0);
+    println!(at(branch_3, 0) == 0.0 && at(branch_3, 1) == 0.0 && edit_lease_command(branch_3) == "unlock");
+}

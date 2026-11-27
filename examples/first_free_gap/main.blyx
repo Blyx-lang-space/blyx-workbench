@@ -1,0 +1,5 @@
+use vendor::first_free_gap::first_free_gap;
+
+fn main() {
+    println!(first_free_gap([0,4],[3,8],0.0,2.0));
+}

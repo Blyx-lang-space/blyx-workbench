@@ -1,0 +1,3 @@
+[package]
+name = "gini_impurity"
+version = "0.1.0"

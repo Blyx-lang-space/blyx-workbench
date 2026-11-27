@@ -1,0 +1,7 @@
+use vendor::heldout_group::heldout_group;
+
+fn main() {
+    println!(heldout_group([7,7,2,7,9],2) == 4);
+    println!(heldout_group([7,7],1) == -1);
+    println!(heldout_group([4],0) == 0);
+}

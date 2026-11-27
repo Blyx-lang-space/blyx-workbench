@@ -1,0 +1,42 @@
+use std::cli;
+use vendor::subscription_grace::subscription_grace;
+
+fn main() {
+    let mut state = subscription_grace_start();
+    state = subscription_grace_step(state, "start", 30.0);
+    println!(subscription_grace_command(state));
+    state = subscription_grace_step(state, "unpaid", 30.0);
+    println!(subscription_grace_command(state));
+    state = subscription_grace_step(state, "extend", 37.0);
+    println!(subscription_grace_command(state));
+    state = subscription_grace_step(state, "clock", 35.0);
+    println!(subscription_grace_command(state));
+    state = subscription_grace_step(state, "clock", 37.0);
+    println!(subscription_grace_command(state));
+    state = subscription_grace_step(state, "renew", 65.0);
+    println!(subscription_grace_command(state));
+    println!(len(subscription_grace_step([], "bad", 0.0)));
+    println!(subscription_grace_command(subscription_grace_step(subscription_grace_start(), "unrecognized", 0.0)));
+    println!(len(subscription_grace_replay(args_new(), [1])));
+    let mut events = args_new();
+    events = args_push(events, "start");
+    events = args_push(events, "unpaid");
+    events = args_push(events, "extend");
+    events = args_push(events, "clock");
+    events = args_push(events, "renew");
+    println!(subscription_grace_command(subscription_grace_replay(events, [30, 30, 37, 37, 65])));
+    let branch_0 = subscription_grace_step([0, 0, 0], "start", 1.0);
+    println!(at(branch_0, 0) == 1.0 && at(branch_0, 1) == 1.0 && subscription_grace_command(branch_0) == "open_term");
+    let branch_1 = subscription_grace_step([1, 0, 0], "renew", 1.0);
+    println!(at(branch_1, 0) == 1.0 && at(branch_1, 1) == 1.0 && subscription_grace_command(branch_1) == "extend_term");
+    let branch_2 = subscription_grace_step([1, 0, 0], "unpaid", 0.0);
+    println!(at(branch_2, 0) == 2.0 && at(branch_2, 1) == 0.0 && subscription_grace_command(branch_2) == "begin_grace");
+    let branch_3 = subscription_grace_step([2, 0, 0], "extend", 1.0);
+    println!(at(branch_3, 0) == 2.0 && at(branch_3, 1) == 1.0 && subscription_grace_command(branch_3) == "set_grace_end");
+    let branch_4 = subscription_grace_step([2, 0, 0], "clock", 0.0);
+    println!(at(branch_4, 0) == 3.0 && at(branch_4, 1) == 0.0 && subscription_grace_command(branch_4) == "pause_service");
+    let branch_5 = subscription_grace_step([3, 0, 0], "renew", 1.0);
+    println!(at(branch_5, 0) == 1.0 && at(branch_5, 1) == 1.0 && subscription_grace_command(branch_5) == "restore_service");
+    let branch_6 = subscription_grace_step([2, 0, 0], "renew", 1.0);
+    println!(at(branch_6, 0) == 1.0 && at(branch_6, 1) == 1.0 && subscription_grace_command(branch_6) == "restore_service");
+}

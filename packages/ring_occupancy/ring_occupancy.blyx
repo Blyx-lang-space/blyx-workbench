@@ -1,0 +1,8 @@
+// Count occupied slots in a one-empty-slot circular queue with wrapped read and write cursors.
+
+pub fn ring_occupancy(read_pos: i64, write_pos: i64, size: i64) -> i64 {
+    if size<2 || read_pos<0 || read_pos >= size || write_pos<0 || write_pos >= size {
+        return -1;
+    }
+    (write_pos-read_pos+size)%size
+}

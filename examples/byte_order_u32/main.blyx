@@ -1,0 +1,5 @@
+use vendor::byte_order_u32::byte_order_u32;
+
+fn main() {
+    println!(byte_order_u32([0,1,2,3],0));
+}

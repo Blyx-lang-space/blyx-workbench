@@ -1,0 +1,5 @@
+use vendor::rendezvous_winner::rendezvous_winner;
+
+fn main() {
+    println!(rendezvous_winner([9,8,2],[0,1,1]));
+}

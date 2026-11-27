@@ -1,0 +1,30 @@
+// Find an index containing a strict majority using cancellation and a verification pass. Return minus one if none exists.
+
+pub fn majority_index(items: vector) -> i64 {
+    let mut candidate = 0;
+    let mut votes = 0;
+    let mut i = 0;
+    while i<len(items) {
+        if votes == 0 {
+            candidate = i;
+        }
+        if at(items,candidate)==at(items,i) {
+            votes += 1;
+        } else {
+            votes -= 1;
+        }
+        i += 1;
+    }
+    let mut count = 0;
+    i = 0;
+    while i<len(items) {
+        if at(items,i)==at(items,candidate) {
+            count += 1;
+        }
+        i += 1;
+    }
+    if count>len(items)/2 {
+        return candidate;
+    }
+    return -1;
+}

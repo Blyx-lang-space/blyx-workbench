@@ -1,0 +1,5 @@
+use vendor::quorum_overlap::quorum_overlap;
+
+fn main() {
+    println!(quorum_overlap(5,3,3));
+}

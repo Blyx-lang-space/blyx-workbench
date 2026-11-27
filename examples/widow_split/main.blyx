@@ -1,0 +1,5 @@
+use vendor::widow_split::widow_split;
+
+fn main() {
+    println!(widow_split(7,6,2));
+}

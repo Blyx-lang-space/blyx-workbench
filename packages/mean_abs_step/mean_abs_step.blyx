@@ -1,0 +1,19 @@
+// Measure average absolute change between successive readings, yielding zero for a series with fewer than two observations.
+
+pub fn mean_abs_step(samples: vector) -> f64 {
+    if len(samples)<2 {
+        return 0.0;
+    }
+    let mut total = 0.0;
+    let mut i = 1;
+    while i<len(samples) {
+        let d = at(samples,i)-at(samples,i-1);
+        total += if d<0.0 {
+            -d
+        } else {
+            d
+        };
+        i += 1;
+    }
+    total/at([len(samples)-1],0)
+}

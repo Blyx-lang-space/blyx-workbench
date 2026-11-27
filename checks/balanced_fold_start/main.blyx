@@ -1,0 +1,7 @@
+use vendor::balanced_fold_start::balanced_fold_start;
+
+fn main() {
+    println!(balanced_fold_start(10,3,1) == 4);
+    println!(balanced_fold_start(10,3,3) == 10);
+    println!(balanced_fold_start(2,3,0) == -1);
+}

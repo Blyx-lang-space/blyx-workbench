@@ -1,0 +1,7 @@
+use vendor::periodic_index::periodic_index;
+
+fn main() {
+    println!(periodic_index(-1,8) == 7);
+    println!(periodic_index(17,8) == 1);
+    println!(periodic_index(5,0) == -1);
+}

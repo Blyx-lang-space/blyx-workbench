@@ -1,0 +1,7 @@
+use vendor::striped_owner::striped_owner;
+
+fn main() {
+    println!(striped_owner(11,2,3) == 2);
+    println!(striped_owner(12,2,3) == 0);
+    println!(striped_owner(2,0,3) == -1);
+}

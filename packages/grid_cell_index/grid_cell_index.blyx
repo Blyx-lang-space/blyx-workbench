@@ -1,0 +1,8 @@
+// Map an in-bounds integer cell into a zero-based row-major array with explicit dimension checks.
+
+pub fn grid_cell_index(x: i64, y: i64, width: i64, height: i64) -> i64 {
+    if width <= 0 || height <= 0 || x<0 || y<0 || x >= width || y >= height {
+        return -1;
+    }
+    y*width+x
+}

@@ -1,0 +1,7 @@
+use vendor::meter_consumption::meter_consumption;
+
+fn main() {
+    println!(meter_consumption(98,3,100) == 5);
+    println!(meter_consumption(5,8,100) == 3);
+    println!(meter_consumption(100,1,100) == -1);
+}

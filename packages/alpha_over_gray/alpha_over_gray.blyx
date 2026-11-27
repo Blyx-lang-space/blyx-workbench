@@ -1,0 +1,8 @@
+// Composite one straight-alpha grayscale sample over an opaque background with nearest byte rounding.
+
+pub fn alpha_over_gray(foreground: i64, background: i64, alpha: i64) -> i64 {
+    if foreground<0 || foreground>255 || background<0 || background>255 || alpha<0 || alpha>255 {
+        return -1;
+    }
+    (foreground*alpha+background*(255-alpha)+127)/255
+}

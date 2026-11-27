@@ -1,0 +1,5 @@
+use vendor::horner_eval::horner_eval;
+
+fn main() {
+    println!(horner_eval([2,-3,4],2.0));
+}

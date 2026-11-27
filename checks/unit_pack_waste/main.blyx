@@ -1,0 +1,7 @@
+use vendor::unit_pack_waste::unit_pack_waste;
+
+fn main() {
+    println!(unit_pack_waste(13,6) == 5);
+    println!(unit_pack_waste(12,6) == 0);
+    println!(unit_pack_waste(0,0) == -1);
+}

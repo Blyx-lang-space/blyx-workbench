@@ -1,0 +1,20 @@
+// Compute class impurity from nonnegative class counts. An empty or zero-mass histogram yields zero.
+
+pub fn gini_impurity(counts: vector) -> f64 {
+    let mut total = 0.0;
+    let mut squares = 0.0;
+    let mut i = 0;
+    while i<len(counts) {
+        let n = at(counts,i);
+        if n<0.0 {
+            return -1.0;
+        }
+        total += n;
+        squares += n*n;
+        i += 1;
+    }
+    if total == 0.0 {
+        return 0.0;
+    }
+    1.0-squares/(total*total)
+}

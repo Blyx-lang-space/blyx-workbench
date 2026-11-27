@@ -1,0 +1,10 @@
+use vendor::sequence_edit_distance::sequence_edit_distance;
+
+fn main() {
+    let difference_0 = sequence_edit_distance([1,2,3],[2,3,4]) - (2.0);
+    println!(difference_0 >= -0.000000001 && difference_0 <= 0.000000001);
+    let difference_1 = sequence_edit_distance([],[1,2,3]) - (3.0);
+    println!(difference_1 >= -0.000000001 && difference_1 <= 0.000000001);
+    let difference_2 = sequence_edit_distance([4,4],[4,4]) - (0.0);
+    println!(difference_2 >= -0.000000001 && difference_2 <= 0.000000001);
+}

@@ -1,0 +1,26 @@
+// Select the first sorted value index whose cumulative nonnegative weight reaches half the total. Zero total returns minus one.
+
+pub fn weighted_median_pos(weights: vector) -> i64 {
+    let mut sum = 0.0;
+    let mut i = 0;
+    while i<len(weights) {
+        if at(weights,i)<0.0 {
+            return -1;
+        }
+        sum += at(weights,i);
+        i += 1;
+    }
+    if sum == 0.0 {
+        return -1;
+    }
+    i = 0;
+    let mut prefix = 0.0;
+    while i<len(weights) {
+        prefix += at(weights,i);
+        if prefix*2.0 >= sum {
+            return i;
+        }
+        i += 1;
+    }
+    return -1;
+}

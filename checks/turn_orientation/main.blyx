@@ -1,0 +1,7 @@
+use vendor::turn_orientation::turn_orientation;
+
+fn main() {
+    println!(turn_orientation(0.0,0.0,1.0,0.0,0.0,1.0) == 1);
+    println!(turn_orientation(0.0,0.0,0.0,1.0,1.0,0.0) == -1);
+    println!(turn_orientation(0.0,0.0,1.0,1.0,2.0,2.0) == 0);
+}

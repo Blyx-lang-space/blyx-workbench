@@ -1,0 +1,5 @@
+use vendor::periodic_index::periodic_index;
+
+fn main() {
+    println!(periodic_index(-1,8));
+}

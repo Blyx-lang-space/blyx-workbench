@@ -1,0 +1,36 @@
+use std::cli;
+use vendor::proxy_encode::proxy_encode;
+
+fn main() {
+    let mut state = proxy_encode_start();
+    state = proxy_encode_step(state, "ingest", 2.0);
+    println!(proxy_encode_command(state));
+    state = proxy_encode_step(state, "built", 2.0);
+    println!(proxy_encode_command(state));
+    state = proxy_encode_step(state, "mismatch", 0.0);
+    println!(proxy_encode_command(state));
+    state = proxy_encode_step(state, "built", 2.0);
+    println!(proxy_encode_command(state));
+    state = proxy_encode_step(state, "match", 0.0);
+    println!(proxy_encode_command(state));
+    println!(len(proxy_encode_step([], "bad", 0.0)));
+    println!(proxy_encode_command(proxy_encode_step(proxy_encode_start(), "unrecognized", 0.0)));
+    println!(len(proxy_encode_replay(args_new(), [1])));
+    let mut events = args_new();
+    events = args_push(events, "ingest");
+    events = args_push(events, "built");
+    events = args_push(events, "mismatch");
+    events = args_push(events, "built");
+    events = args_push(events, "match");
+    println!(proxy_encode_command(proxy_encode_replay(events, [2, 2, 0, 2, 0])));
+    let branch_0 = proxy_encode_step([0, 0, 0], "ingest", 1.0);
+    println!(at(branch_0, 0) == 1.0 && at(branch_0, 1) == 1.0 && proxy_encode_command(branch_0) == "start_proxy");
+    let branch_1 = proxy_encode_step([1, 0, 0], "built", 0.0);
+    println!(at(branch_1, 0) == 2.0 && at(branch_1, 1) == 0.0 && proxy_encode_command(branch_1) == "compare_duration");
+    let branch_2 = proxy_encode_step([2, 0, 0], "mismatch", 0.0);
+    println!(at(branch_2, 0) == 1.0 && at(branch_2, 1) == 0.0 && proxy_encode_command(branch_2) == "rebuild_proxy");
+    let branch_3 = proxy_encode_step([2, 0, 0], "match", 0.0);
+    println!(at(branch_3, 0) == 3.0 && at(branch_3, 1) == 0.0 && proxy_encode_command(branch_3) == "attach_proxy");
+    let branch_4 = proxy_encode_step([3, 0, 0], "replace", 1.0);
+    println!(at(branch_4, 0) == 1.0 && at(branch_4, 1) == 1.0 && proxy_encode_command(branch_4) == "start_proxy");
+}

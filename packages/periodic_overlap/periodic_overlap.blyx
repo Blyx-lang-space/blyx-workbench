@@ -1,0 +1,16 @@
+// Measure minutes in a recurring daily window, including windows that cross midnight, within one specified minute-of-day interval. Equal daily endpoints mean an empty window.
+
+pub fn periodic_overlap(begin: i64, finish: i64, window_start: i64, window_end: i64) -> i64 {
+    if begin<0 || finish>1440 || begin>finish || window_start<0 || window_start >= 1440 || window_end<0 || window_end >= 1440 {
+        return -1;
+    }
+    let mut total = 0;
+    let mut t = begin;
+    while t<finish {
+        if (window_start<window_end && t >= window_start && t<window_end) || (window_start>window_end && (t >= window_start || t<window_end)) {
+            total += 1;
+        }
+        t += 1;
+    }
+    total
+}

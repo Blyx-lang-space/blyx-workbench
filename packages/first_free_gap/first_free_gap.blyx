@@ -1,0 +1,21 @@
+// Find the first start time that fits a duration past sorted, possibly overlapping reservations. Ignore empty reservations.
+
+pub fn first_free_gap(starts: vector, ends: vector, earliest: f64, duration: f64) -> f64 {
+    if len(starts)!=len(ends) || duration <= 0.0 {
+        return -1.0;
+    }
+    let mut candidate = earliest;
+    let mut i = 0;
+    while i<len(starts) {
+        let a = at(starts,i);
+        let b = at(ends,i);
+        if b>a && b>candidate {
+            if candidate+duration <= a {
+                return candidate;
+            }
+            candidate = b;
+        }
+        i += 1;
+    }
+    candidate
+}

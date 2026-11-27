@@ -1,0 +1,5 @@
+use vendor::grid_cell_index::grid_cell_index;
+
+fn main() {
+    println!(grid_cell_index(2,1,4,3));
+}

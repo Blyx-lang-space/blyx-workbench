@@ -1,0 +1,5 @@
+use vendor::lower_bound_pos::lower_bound_pos;
+
+fn main() {
+    println!(lower_bound_pos([1,2,2,8],2.0));
+}

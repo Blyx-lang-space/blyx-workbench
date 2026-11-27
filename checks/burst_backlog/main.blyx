@@ -1,0 +1,10 @@
+use vendor::burst_backlog::burst_backlog;
+
+fn main() {
+    let difference_0 = burst_backlog([4,4],[1,9]) - (7.0);
+    println!(difference_0 >= -0.000000001 && difference_0 <= 0.000000001);
+    let difference_1 = burst_backlog([],[]) - (0.0);
+    println!(difference_1 >= -0.000000001 && difference_1 <= 0.000000001);
+    let difference_2 = burst_backlog([1],[]) - (-1.0);
+    println!(difference_2 >= -0.000000001 && difference_2 <= 0.000000001);
+}

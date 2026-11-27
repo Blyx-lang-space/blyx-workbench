@@ -1,0 +1,3 @@
+[package]
+name = "piecewise_interp"
+version = "0.1.0"

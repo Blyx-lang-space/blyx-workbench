@@ -1,0 +1,10 @@
+use vendor::first_free_gap::first_free_gap;
+
+fn main() {
+    let difference_0 = first_free_gap([0,4],[3,8],0.0,2.0) - (8.0);
+    println!(difference_0 >= -0.000000001 && difference_0 <= 0.000000001);
+    let difference_1 = first_free_gap([4],[8],1.0,3.0) - (1.0);
+    println!(difference_1 >= -0.000000001 && difference_1 <= 0.000000001);
+    let difference_2 = first_free_gap([],[],5.0,2.0) - (5.0);
+    println!(difference_2 >= -0.000000001 && difference_2 <= 0.000000001);
+}

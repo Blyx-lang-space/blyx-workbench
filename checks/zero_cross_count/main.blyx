@@ -1,0 +1,7 @@
+use vendor::zero_cross_count::zero_cross_count;
+
+fn main() {
+    println!(zero_cross_count([-1,0,1,0,-1]) == 2);
+    println!(zero_cross_count([0,0]) == 0);
+    println!(zero_cross_count([2,0,3]) == 0);
+}

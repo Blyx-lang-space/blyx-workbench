@@ -1,0 +1,5 @@
+use vendor::buddy_order::buddy_order;
+
+fn main() {
+    println!(buddy_order(513,256));
+}

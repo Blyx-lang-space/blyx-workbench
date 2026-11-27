@@ -1,0 +1,5 @@
+use vendor::focus_next_enabled::focus_next_enabled;
+
+fn main() {
+    println!(focus_next_enabled([1,0,1],2));
+}

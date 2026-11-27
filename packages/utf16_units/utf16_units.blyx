@@ -1,0 +1,18 @@
+// Count UTF-16 code units for an array of Unicode scalar values and reject malformed scalar values.
+
+pub fn utf16_units(scalars: vector) -> i64 {
+    let mut units = 0;
+    let mut i = 0;
+    while i<len(scalars) {
+        let p = at(scalars,i);
+        if p<0.0 || p>1114111.0 || p%1.0 != 0.0 || (p >= 55296.0 && p <= 57343.0) {
+            return -1;
+        }
+        units += 1;
+        if p >= 65536.0 {
+            units += 1;
+        }
+        i += 1;
+    }
+    units
+}

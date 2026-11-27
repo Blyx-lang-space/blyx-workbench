@@ -1,0 +1,5 @@
+use vendor::symmetric_ape::symmetric_ape;
+
+fn main() {
+    println!(symmetric_ape([0,2],[0,0]));
+}

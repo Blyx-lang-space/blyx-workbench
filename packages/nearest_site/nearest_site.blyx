@@ -1,0 +1,21 @@
+// Find the first closest planar site by squared Euclidean distance. Return minus one for empty or mismatched coordinate arrays.
+
+pub fn nearest_site(xs: vector, ys: vector, x: f64, y: f64) -> i64 {
+    if len(xs)!=len(ys) || len(xs)==0 {
+        return -1;
+    }
+    let mut best = 0;
+    let mut distance = -1.0;
+    let mut i = 0;
+    while i<len(xs) {
+        let dx = at(xs,i)-x;
+        let dy = at(ys,i)-y;
+        let d = dx*dx+dy*dy;
+        if distance<0.0 || d<distance {
+            best = i;
+            distance = d;
+        }
+        i += 1;
+    }
+    best
+}

@@ -1,0 +1,7 @@
+use vendor::buddy_order::buddy_order;
+
+fn main() {
+    println!(buddy_order(513,256) == 2);
+    println!(buddy_order(256,256) == 0);
+    println!(buddy_order(1,0) == -1);
+}
