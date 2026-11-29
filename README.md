@@ -4,6 +4,9 @@ Install any of these 100 workflow frameworks or 100 libraries individually. Each
 
 Each of the 200 packages now has its own public GitHub repository and release. [Open the directory of individual projects](CATALOG.md).
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-workbench](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-workbench.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-workbench)
+
 ## Reject an out-of-date approval
 
 An editor approves revision 3 after the author has submitted revision 4. The review framework keeps the newer draft in review. Try the built-in trace, then supply events of your own. Install the Nest client and Blyx CLI with their native-build prerequisites first. [Nest installation](https://nest.blyx-lang.space/install.html) · [Blyx compiler](https://www.blyx-lang.space/download)
