@@ -2,7 +2,7 @@
 
 Install any of these 100 workflow frameworks or 100 libraries individually. Each package contains its own Blyx implementation, API guide, license and example. The framework packages run domain-specific event protocols. The library packages provide reusable calculation and validation functions. [Browse frameworks](https://www.blyx-lang.space/frameworks) · [Browse libraries](https://www.blyx-lang.space/libraries) · [Blyx Nest](https://nest.blyx-lang.space)
 
-Each of the 200 packages now has its own public GitHub repository and release. [Open the directory of individual projects](CATALOG.md).
+Each package has its own repository in the Blyx organization. The directory links to the current source and tagged release for all 100 frameworks and 100 libraries. The examples in this repository reproduce their original 0.1.0 releases. To install the current Edition Review framework in an existing project, for example, run `nest add edition_review@0.3.0`. [Open the directory of individual projects](CATALOG.md).
 
 <!-- blyx-repository-traffic -->
 [![GitHub views, clones, stars and forks for blyx-workbench](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-workbench.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-workbench)
